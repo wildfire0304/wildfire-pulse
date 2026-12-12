@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2026-12-12T08:22:27.866Z",
-  "durationMs": 55929,
+  "generatedAt": "2026-12-12T08:29:30.251Z",
+  "durationMs": 61720,
   "sources": {
     "quotes": {
       "ok": true,
@@ -17,7 +17,7 @@
     "earnings": {
       "ok": true,
       "provider": "Nasdaq Public Earnings Calendar",
-      "upcomingCount": 29,
+      "upcomingCount": 27,
       "resultsCount": 30
     },
     "news": {
@@ -19770,101 +19770,6 @@
         ]
       },
       {
-        "date": "2026-12-15",
-        "symbol": "BHP",
-        "name": "BHP Group Limited",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 190301733000,
-        "marketCapStr": "$1903.0亿",
-        "time": "待定",
-        "fiscalQuarter": "Sep/2026",
-        "epsForecast": "—",
-        "noOfEsts": 0,
-        "attentionScore": 45,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "symbol": "HEI",
-        "name": "Heico Corporation",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 49460146000,
-        "marketCapStr": "$494.6亿",
-        "time": "盘后",
-        "fiscalQuarter": "Oct/2026",
-        "epsForecast": "$1.62",
-        "noOfEsts": 6,
-        "attentionScore": 45,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "symbol": "HEI.A",
-        "name": "Heico Corporation",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 49460146000,
-        "marketCapStr": "$494.6亿",
-        "time": "盘后",
-        "fiscalQuarter": "Oct/2026",
-        "epsForecast": "—",
-        "noOfEsts": 3,
-        "attentionScore": 39,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "symbol": "NDSN",
-        "name": "Nordson Corporation",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 17672851500,
-        "marketCapStr": "$176.7亿",
-        "time": "盘后",
-        "fiscalQuarter": "Oct/2026",
-        "epsForecast": "$3.46",
-        "noOfEsts": 4,
-        "attentionScore": 31,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "symbol": "WOR",
-        "name": "Worthington Enterprises, Inc.",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 2772336380,
-        "marketCapStr": "$27.7亿",
-        "time": "盘后",
-        "fiscalQuarter": "Nov/2026",
-        "epsForecast": "$0.70",
-        "noOfEsts": 2,
-        "attentionScore": 18,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
         "date": "2026-12-16",
         "symbol": "LEN",
         "name": "Lennar Corporation",
@@ -20189,6 +20094,63 @@
       },
       {
         "date": "2026-12-18",
+        "symbol": "BRN",
+        "name": "Barnwell Industries, Inc.",
+        "cnName": null,
+        "inWatchlist": false,
+        "marketCapNum": 10916669,
+        "marketCapStr": "$11百万",
+        "time": "待定",
+        "fiscalQuarter": "Sep/2026",
+        "epsForecast": "—",
+        "noOfEsts": 10,
+        "attentionScore": 24,
+        "focus3": [
+          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
+          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
+          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "symbol": "YCBD",
+        "name": "cbdMD, Inc.",
+        "cnName": null,
+        "inWatchlist": false,
+        "marketCapNum": 4902377,
+        "marketCapStr": "$5百万",
+        "time": "待定",
+        "fiscalQuarter": "Sep/2026",
+        "epsForecast": "—",
+        "noOfEsts": 10,
+        "attentionScore": 24,
+        "focus3": [
+          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
+          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
+          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "symbol": "SGRX",
+        "name": "SANGRIX INC.",
+        "cnName": null,
+        "inWatchlist": false,
+        "marketCapNum": 903709,
+        "marketCapStr": "$903709",
+        "time": "待定",
+        "fiscalQuarter": "Sep/2026",
+        "epsForecast": "—",
+        "noOfEsts": 10,
+        "attentionScore": 24,
+        "focus3": [
+          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
+          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
+          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
+        ]
+      },
+      {
+        "date": "2026-12-18",
         "symbol": "WGO",
         "name": "Winnebago Industries, Inc.",
         "cnName": null,
@@ -20380,44 +20342,6 @@
         ]
       },
       {
-        "date": "2026-12-15",
-        "symbol": "BHP",
-        "name": "BHP Group Limited",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 190301733000,
-        "marketCapStr": "$1903.0亿",
-        "time": "待定",
-        "fiscalQuarter": "Sep/2026",
-        "epsForecast": "—",
-        "noOfEsts": 0,
-        "attentionScore": 45,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "symbol": "HEI",
-        "name": "Heico Corporation",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 49460146000,
-        "marketCapStr": "$494.6亿",
-        "time": "盘后",
-        "fiscalQuarter": "Oct/2026",
-        "epsForecast": "$1.62",
-        "noOfEsts": 6,
-        "attentionScore": 45,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
         "date": "2026-12-18",
         "symbol": "DRI",
         "name": "Darden Restaurants, Inc.",
@@ -20430,6 +20354,44 @@
         "epsForecast": "$2.26",
         "noOfEsts": 10,
         "attentionScore": 42,
+        "focus3": [
+          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
+          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
+          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "symbol": "LEN",
+        "name": "Lennar Corporation",
+        "cnName": null,
+        "inWatchlist": false,
+        "marketCapNum": 18042353700,
+        "marketCapStr": "$180.4亿",
+        "time": "盘后",
+        "fiscalQuarter": "Nov/2026",
+        "epsForecast": "$1.44",
+        "noOfEsts": 7,
+        "attentionScore": 37,
+        "focus3": [
+          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
+          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
+          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "GIS",
+        "name": "General Mills, Inc.",
+        "cnName": null,
+        "inWatchlist": false,
+        "marketCapNum": 17061866500,
+        "marketCapStr": "$170.6亿",
+        "time": "盘前",
+        "fiscalQuarter": "Nov/2026",
+        "epsForecast": "$0.96",
+        "noOfEsts": 7,
+        "attentionScore": 37,
         "focus3": [
           "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
           "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
@@ -21152,28 +21114,6 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - CryptoRank",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFRzc09LdnA2N09HRUUxVU9nbVFyVGUwNWp5TGpEdFFyUkh3QVNyUTVDaXdTT2R6Q3pIZHBaY1JKb2FiWHc3Q0JLR2o5UTM2LU4yUzUyNjZvZkpPUmtvQ3VnaURDb2gtWkVKUkE0WGRqbnhBdzdKNDNfaFlPX1hsNXhsdjFfR08wZGk2S3BGQTBJWXFqbmZaU2d0OG9VdlpNX1dFWlJOak9aQk5pWEluWElvX0RNQQ?oc=5",
-        "description": "Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? &nbsp;&nbsp; CryptoRank",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-12T04:56:58.000Z",
-        "date": "2026-12-12",
-        "category": "财报与个股",
-        "tickers": [],
-        "plainCue": "财报期价格波动放大，口诀：当季实际业绩代表过去，下季指引（Guidance）决定明天。"
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Stocktwits",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVzJvM1VETFFERTdRWnptQlgwQ2tZNlNNVFVzeV91N2N3VWlXSWpVUjNEMUFQNF92TDNPdjljQnVJdFQ2Z0JuSFRyZEdNMjkzTjU0cTBGUWE2WjVablRGSFRmYzZSXzFCTENTcVhTOVBhbXI2elBqNTdrODBtd2ViTUlDRFJCWVpmNC1wdE5xQThXQXpmME91UzBseEFKNk1JeGlXeU1mTG83eWpEWnFCZ2RQWTBpVXdmTVdoTFdsTWR0UHpFMU9sSlVBcG1RUHZRZGVGT3d2YVlGLVdFZ05MMV9UTl9nU3o3ZTBXSV9KX05MQ3BUM3VXM1FtVUFWbENjZlB1UGpGOA?oc=5",
-        "description": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ &nbsp;&nbsp; Stocktwits",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-12T04:33:50.000Z",
-        "date": "2026-12-12",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
         "title": "Senate passes funding bill, averting government shutdown with hours to spare",
         "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
         "description": "The government funding bill will extend funding at current levels through March 2027.",
@@ -21265,6 +21205,17 @@
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       },
       {
+        "title": "Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - Coinpaper",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHZIdjExTnlYcG5kUzI1Y1VZbzBUVHM5UlQzTU9HU2l4aXR2RzItOHRteHF6eEZfS3gwbTN0RWR1czgxTzAxMDlhajJIcFdsczJGQ01ocndwaERxNkFXZ1VNWHNtNERXRUR2U1RPZG1iLVJoWEs0LWduMkJ6VjJQV2V4eWlhLUg0S0l4ZkNUNkpoSFVTNmhmZ0N2ZmgxZ0xacWw5NWlCUGc?oc=5",
+        "description": "Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? &nbsp;&nbsp; Coinpaper",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-11T22:48:11.000Z",
+        "date": "2026-12-11",
+        "category": "财报与个股",
+        "tickers": [],
+        "plainCue": "财报期价格波动放大，口诀：当季实际业绩代表过去，下季指引（Guidance）决定明天。"
+      },
+      {
         "title": "Bitcoin's 2022-Era Signal Flashes Again as McGlone Warns of 20% S&P 500 Slide - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sZGtpdmxzR3dhczB3cDZiVVpEX3lJbW5JbENoSXYwRmo1cDVTRUxqQ3U1M3JYbFc2T1VGYlAyOFQ0aTNzWlBlWkVPQndLVF9oS3JlOXN4U2RnYXNYOUoyaldadWwwX01TUFNnWE9UYlY2R1E5X1E?oc=5",
         "description": "Bitcoin's 2022-Era Signal Flashes Again as McGlone Warns of 20% S&P 500 Slide &nbsp;&nbsp; BigGo Finance",
@@ -21333,6 +21284,17 @@
         "category": "市场综合",
         "tickers": [],
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "S&P 500 gains 0.32% as falling oil eases pressure after Fed hike - JournalArta",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkxNUXpCWW1oSWtVR3VOdUhXQVFLU3k5TmdxNUREamlUQnU5NGxGOUNhcFlMUEdlYzM4X1lvT1M3cFhNdDJBcC1UaGxBOGlQSFBDM19RNjNUdGZHa3Zmb3o5bzFveTBxam5GbTVHakhlbEpLZ1dNdy02SjBwY0Vwckswa1B6XzVZekJ4blJxV0gwcnZDalpONWh5bExGMTJnQ0JV?oc=5",
+        "description": "S&P 500 gains 0.32% as falling oil eases pressure after Fed hike &nbsp;&nbsp; JournalArta",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-11T21:19:38.000Z",
+        "date": "2026-12-11",
+        "category": "宏观与美联储",
+        "tickers": [],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       },
       {
         "title": "Nasdaq, S&P 500 rebound as tech stocks recover and oil prices fall - The Economic Times",
@@ -21550,6 +21512,17 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
+        "title": "S&P 500 had 474 stocks fall Thursday, the most in a day this year - Rich Picks Daily",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzlJYXE3SEh1c0V4YTJpZWxIUm1UREgtRXdET1hyLW14V1pfaG41YmhDUzM2TFA2aUR3UXZpMUFGX1lCOVpmek1EV2Z2R2UzSVhzOF9vdTU1T01ObnlsNEFUd0FHcnNHTGd0bmhPcHhDY01TQ0M2UHNMYzZlSkJWakI3VzBwZHNQNWtpVDhvcw?oc=5",
+        "description": "S&P 500 had 474 stocks fall Thursday, the most in a day this year &nbsp;&nbsp; Rich Picks Daily",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-11T16:00:47.000Z",
+        "date": "2026-12-11",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
         "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
         "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
         "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
@@ -21561,6 +21534,17 @@
           "MSFT"
         ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "Bitcoin's 2022 Repeat Threatens U.S. Stocks With 20% Correction - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnJFYm9fMG5MY2x6RVhfLXVpZnRNMWVhZ0FtckwzWWZHSGVaTGlmeDhWRkFBSC1HOVVCcDJXMHI3dC1CSGFITVl4bkk2Z1ZET1psaEdvN2R6VG1vakNYVmFpQi1UajlpRDJFancyM1NvSjlxLTYwNEJ5ZFAyVFM4YjhaYXkzZmkwWWtWQnVqa2hYTFpfQWtDaklma0NfUHZoNEgwbl9tOXg0ZVdFREU3eXpSMXFld0JxUDFr?oc=5",
+        "description": "Bitcoin's 2022 Repeat Threatens U.S. Stocks With 20% Correction &nbsp;&nbsp; TradingView",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-11T15:23:50.000Z",
+        "date": "2026-12-11",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
       },
       {
         "title": "BTIG sees more downside for S&P 500 as complacency returns - TradingView",
@@ -21596,28 +21580,6 @@
           "NVDA"
         ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff - CEO Economy",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUI2RE9vZHlTV2U1dE10Z0NTZV9FNFZQR3hrS1FlX1E0dWVnUmhvUVI2RVNxdFBHM1VNRjlEanNTWW1KbTRrVWdBLTh1aVBSdG1mUF9GSWtzVnFaRjV4TXZiMGl3MGw0WTJ5MDduUEtWYlR3MXVQck1SWmVwWmpoVkJpdU92MXF4dzBRNHlHQWNqVWtvSEhiMEh0RkxueHloNUFZ?oc=5",
-        "description": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff &nbsp;&nbsp; CEO Economy",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-11T14:43:14.000Z",
-        "date": "2026-12-11",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
-        "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
-        "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-        "description": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-11T14:28:19.000Z",
-        "date": "2026-12-11",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       }
     ]
   }
