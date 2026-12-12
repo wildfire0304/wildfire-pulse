@@ -217,48 +217,47 @@ export function renderTreemapHTML(items = [], mode = 'change1d', groupKey = 'sec
   for (const s of valid) {
     const g = s[groupKey] || '其他';
     if (!groupMap.has(g)) groupMap.set(g, []);
-    groupMap.get(g).push({ ...s, _weight: Math.max(8, s.capTier || s.weight || 10) });
+    groupMap.get(g).push({ ...s, _weight: Math.max(25, Math.sqrt(s.capTier || s.weight || 10) * 18) });
   }
 
-  const groups = [...groupMap.entries()].map(([name, list]) => ({
-    name,
-    list,
-    _weight: list.reduce((sum, x) => sum + x._weight, 0)
-  }));
+  const groups = [...groupMap.entries()]
+    .map(([name, list]) => ({
+      name,
+      list: list.sort((a, b) => (b.capTier || b.weight || 0) - (a.capTier || a.weight || 0)),
+      totalCap: list.reduce((sum, x) => sum + (x.capTier || x.weight || 10), 0)
+    }))
+    .sort((a, b) => b.totalCap - a.totalCap);
 
-  const W = 1200;
-  const H = valid.length > 80 ? 740 : 520;
-  const groupRects = squarifyLayout(groups, 0, 0, W, H);
-
-  return `<div class="finviz-map" style="position:relative;width:100%;aspect-ratio:${W}/${H};min-height:460px;background:var(--border);border-radius:12px;overflow:hidden;border:1px solid var(--border-strong);">
-    ${groupRects
-      .map(({ item: grp, x, y, w, h }) => {
-        const headerH = h > 56 ? 20 : 0;
-        const innerRects = squarifyLayout(grp.list, 0, headerH, w, Math.max(1, h - headerH));
-        const leftPct = (x / W) * 100;
-        const topPct = (y / H) * 100;
-        const widthPct = (w / W) * 100;
-        const heightPct = (h / H) * 100;
-
-        return `<div class="fv-group" style="position:absolute;left:${leftPct.toFixed(3)}%;top:${topPct.toFixed(3)}%;width:${widthPct.toFixed(3)}%;height:${heightPct.toFixed(3)}%;border:1.5px solid var(--bg);box-sizing:border-box;overflow:hidden;">
-          ${headerH ? `<div class="fv-group-title">${grp.name}</div>` : ''}
-          ${innerRects
-            .map(({ item: s, x: ix, y: iy, w: iw, h: ih }) => {
-              const bg = heatColor(s[mode], mode);
-              const l = (ix / w) * 100;
-              const t = (iy / h) * 100;
-              const wi = (iw / w) * 100;
-              const hi = (ih / h) * 100;
-              const showFull = iw > 78 && ih > 52;
-              const showMid = iw > 42 && ih > 28;
-              const symSize = iw > 110 && ih > 72 ? 15 : iw > 62 ? 12 : 9.5;
-              return `<div class="fv-cell" data-open-stock="${s.symbol}" style="position:absolute;left:${l.toFixed(2)}%;top:${t.toFixed(2)}%;width:${wi.toFixed(2)}%;height:${hi.toFixed(2)}%;background:${bg};" title="${s.symbol} ${s.name} · $${s.price} · 今日 ${fmtPct(s.change1d)} · 回撤 ${fmtPct(s.drawdown52w)}">
-                <span class="fv-sym" style="font-size:${symSize}px;">${s.symbol}</span>
-                ${showMid ? `<span class="fv-val">${fmtPct(s[mode])}</span>` : ''}
-                ${showFull ? `<span class="fv-sub">${s.name} · $${s.price}</span>` : ''}
-              </div>`;
-            })
-            .join('')}
+  return `<div class="fv-sectors-grid">
+    ${groups
+      .map((grp) => {
+        const W = 480;
+        const H = grp.list.length >= 24 ? 340 : grp.list.length >= 14 ? 270 : 210;
+        const rects = squarifyLayout(grp.list, 0, 0, W, H);
+        return `<div class="fv-sector-card">
+          <div class="fv-sector-head">
+            <span>${grp.name}</span>
+            <span class="muted" style="font-weight:500;">${grp.list.length} 只</span>
+          </div>
+          <div class="fv-sector-canvas" style="position:relative;width:100%;aspect-ratio:${W}/${H};">
+            ${rects
+              .map(({ item: s, x, y, w, h }) => {
+                const bg = heatColor(s[mode], mode);
+                const l = (x / W) * 100;
+                const t = (y / H) * 100;
+                const wi = (w / W) * 100;
+                const hi = (h / H) * 100;
+                const showSub = w > 95 && h > 56;
+                const showVal = w > 48 && h > 34;
+                const symSize = w > 110 && h > 64 ? 14 : w > 64 && h > 38 ? 11.5 : 9.5;
+                return `<div class="fv-cell" data-open-stock="${s.symbol}" style="position:absolute;left:${l.toFixed(2)}%;top:${t.toFixed(2)}%;width:${wi.toFixed(2)}%;height:${hi.toFixed(2)}%;background:${bg};" title="${s.symbol} ${s.name} · $${s.price} · 今日 ${fmtPct(s.change1d)} · 回撤 ${fmtPct(s.drawdown52w)}">
+                  <span class="fv-sym" style="font-size:${symSize}px;">${s.symbol}</span>
+                  ${showVal ? `<span class="fv-val">${fmtPct(s[mode])}</span>` : ''}
+                  ${showSub ? `<span class="fv-sub">${s.name}</span>` : ''}
+                </div>`;
+              })
+              .join('')}
+          </div>
         </div>`;
       })
       .join('')}
