@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2026-12-12T08:05:57.887Z",
-  "durationMs": 39291,
+  "generatedAt": "2026-12-12T08:11:15.281Z",
+  "durationMs": 46208,
   "sources": {
     "quotes": {
       "ok": true,
@@ -39,7 +39,7 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "SNP",
-      "marketTime": "2026-12-11T21:39:52.000Z",
+      "marketTime": "2026-12-11T21:00:00.000Z",
       "price": 7066.17,
       "prevClose": 7046.57,
       "change1d": 0.28,
@@ -181,8 +181,8 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "DJI",
-      "marketTime": "2026-12-11T21:40:00.000Z",
-      "price": 48993.88,
+      "marketTime": "2026-12-11T21:00:00.000Z",
+      "price": 48993.9,
       "prevClose": 49148.59,
       "change1d": -0.31,
       "change5d": -3.48,
@@ -252,7 +252,7 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "WCB",
-      "marketTime": "2026-12-11T21:30:07.000Z",
+      "marketTime": "2026-12-11T21:00:00.000Z",
       "price": 2646.16,
       "prevClose": 2653.03,
       "change1d": -0.26,
@@ -323,7 +323,7 @@
       "tradingDaysCount": 255,
       "currency": "USD",
       "exchange": "CXI",
-      "marketTime": "2026-12-11T21:15:01.000Z",
+      "marketTime": "2026-12-11T21:15:00.000Z",
       "price": 23.25,
       "prevClose": 26.23,
       "change1d": -11.36,
@@ -4649,8 +4649,8 @@
         "time": "待定",
         "fiscalQuarter": "Sep/2026",
         "epsForecast": "—",
-        "noOfEsts": 0,
-        "attentionScore": 45,
+        "noOfEsts": 3,
+        "attentionScore": 50,
         "focus3": [
           "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
           "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
@@ -5192,6 +5192,25 @@
         ]
       },
       {
+        "date": "2026-12-15",
+        "symbol": "BHP",
+        "name": "BHP Group Limited",
+        "cnName": null,
+        "inWatchlist": false,
+        "marketCapNum": 190301733000,
+        "marketCapStr": "$1903.0亿",
+        "time": "待定",
+        "fiscalQuarter": "Sep/2026",
+        "epsForecast": "—",
+        "noOfEsts": 3,
+        "attentionScore": 50,
+        "focus3": [
+          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
+          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
+          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
+        ]
+      },
+      {
         "date": "2026-12-17",
         "symbol": "CTAS",
         "name": "Cintas Corporation",
@@ -5242,25 +5261,6 @@
         "epsForecast": "$1.29",
         "noOfEsts": 7,
         "attentionScore": 47,
-        "focus3": [
-          "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
-          "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
-          "电话会中对需求周期、关税/利率及 AI 投入回报的表态"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "symbol": "BHP",
-        "name": "BHP Group Limited",
-        "cnName": null,
-        "inWatchlist": false,
-        "marketCapNum": 190301733000,
-        "marketCapStr": "$1903.0亿",
-        "time": "待定",
-        "fiscalQuarter": "Sep/2026",
-        "epsForecast": "—",
-        "noOfEsts": 0,
-        "attentionScore": 45,
         "focus3": [
           "营收与 EPS 是否同时跑赢华尔街一致预期（双 Beat）",
           "管理层对下季度营收与毛利率的指引（Guidance）是上修还是保守",
@@ -6430,6 +6430,17 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
+        "title": "S&P 500 had 474 stocks fall Thursday, the most in a day this year - Rich Picks Daily",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzlJYXE3SEh1c0V4YTJpZWxIUm1UREgtRXdET1hyLW14V1pfaG41YmhDUzM2TFA2aUR3UXZpMUFGX1lCOVpmek1EV2Z2R2UzSVhzOF9vdTU1T01ObnlsNEFUd0FHcnNHTGd0bmhPcHhDY01TQ0M2UHNMYzZlSkJWakI3VzBwZHNQNWtpVDhvcw?oc=5",
+        "description": "S&P 500 had 474 stocks fall Thursday, the most in a day this year &nbsp;&nbsp; Rich Picks Daily",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-11T16:00:47.000Z",
+        "date": "2026-12-11",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
         "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
         "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
         "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
@@ -6474,19 +6485,6 @@
         "category": "财报与个股",
         "tickers": [],
         "plainCue": "财报期价格波动放大，口诀：当季实际业绩代表过去，下季指引（Guidance）决定明天。"
-      },
-      {
-        "title": "Nvidia CEO &apos;Jensen Huang was focused on one thing: cash over country,&apos; Rep. Gottheimer says",
-        "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-        "description": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-        "source": "CNBC 科技",
-        "publishedAt": "2026-12-11T14:46:51.000Z",
-        "date": "2026-12-11",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "NVDA"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       }
     ]
   }
