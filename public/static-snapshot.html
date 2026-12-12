@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="snapshot-generated" content="2026-12-11T12:11:55.173Z" />
+  <title>Wildfire Pulse · 紧急静态快照｜美股恐慌、回撤与财报</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0f1420; color: #e8ecf4; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.65; font-size: 14px; }
+    a { color: #7cc4ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topnav { position: sticky; top: 0; z-index: 20; background: rgba(15,20,32,.92); backdrop-filter: blur(8px); border-bottom: 1px solid #26314a; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+    .brand { font-weight: 700; color: #fff; margin-right: 8px; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 20px 16px 60px; }
+    .notice { background: #2a2118; border: 1px solid #8a6d3b; color: #f3d9a4; padding: 12px 14px; border-radius: 10px; margin-bottom: 20px; }
+    h1 { font-size: 23px; margin: 0 0 12px; }
+    h2 { font-size: 18px; margin: 28px 0 12px; padding-left: 10px; border-left: 4px solid #e5484d; }
+    .card { background: #171e2e; border: 1px solid #26314a; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; background: #171e2e; border: 1px solid #26314a; border-radius: 10px; overflow: hidden; margin-bottom: 14px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid #222c42; text-align: left; }
+    th { color: #9aa7bd; font-weight: 600; background: #121826; }
+    .up { color: #34d399; }
+    .down { color: #f87171; }
+    .muted { color: #9aa7bd; font-size: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: #222c42; color: #cbd5e1; margin-right: 6px; }
+    .foot { margin-top: 36px; padding-top: 16px; border-top: 1px solid #26314a; color: #9aa7bd; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <nav class="topnav">
+    <span class="brand">🔥 Wildfire Pulse · 紧急静态版</span>
+    <a href="#indices">大盘与恐慌</a>
+    <a href="#sectors">板块回撤</a>
+    <a href="#stocks">个股深跌榜</a>
+    <a href="#earnings">财报日历</a>
+    <a href="#results">财报复盘</a>
+    <a href="#news">最新快讯</a>
+    <a href="./" style="margin-left:auto;color:#f3d9a4;">返回交互主站 →</a>
+  </nav>
+  <main class="wrap">
+    <h1>Wildfire Pulse（野火看盘）· 零依赖静态快照</h1>
+    <div class="notice">
+      本页由数据管道在 <strong>2026-12-11T12:11:55.173Z</strong> 自动编译，不依赖任何外部 JS/CSS/API，弱网或离线状态下仍可秒开阅读。只摆公开事实，不构成任何投资建议。
+    </div>
+
+    <h2 id="indices">大盘基准与恐慌水位</h2>
+    <div class="card">
+      <div><strong>CNN 恐慌贪婪指数：</strong>24.1（极度恐慌） &nbsp;|&nbsp; <strong>Wildfire 自检恐慌分：</strong>37.4（偏恐慌）</div>
+      <div class="muted" style="margin-top:4px;">Wildfire 自检恐慌分 = VIX水位(28%) + 站上MA50宽度(24%) + 标的RSI中位数(18%) + 标普125日动量(15%) + 12板块回撤健康度(15%)</div>
+    </div>
+    <div class="grid">
+      <div class="card" style="margin:0;">
+            <div class="muted">SPX · 标普 500</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">7046.57</div>
+            <div class="down">日涨跌 -2.91% · 52周回撤 -10.17%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">COMP · 纳斯达克综合</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">23334.34</div>
+            <div class="down">日涨跌 -3.03% · 52周回撤 -15.83%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">DJI · 道琼斯工业</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">49148.59</div>
+            <div class="down">日涨跌 -3.13% · 52周回撤 -10.22%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">RUT · 罗素 2000</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">2653.03</div>
+            <div class="down">日涨跌 -2.99% · 52周回撤 -13.57%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">VIX · VIX 恐慌指数</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">24.95</div>
+            <div class="down">日涨跌 -4.87% · 52周回撤 -37.67%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">US10Y · 10年期美债收益率</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">4.93</div>
+            <div class="down">日涨跌 -0.16% · 52周回撤 -8.11%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">DXY · 美元指数</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">105.16</div>
+            <div class="down">日涨跌 -0.48% · 52周回撤 -0.57%</div>
+          </div><div class="card" style="margin:0;">
+            <div class="muted">GOLD · COMEX 黄金</div>
+            <div style="font-size:20px;font-weight:700;margin:4px 0;">3756.6</div>
+            <div class="up">日涨跌 +0.29% · 52周回撤 -32.75%</div>
+          </div>
+    </div>
+
+    <h2 id="sectors">12 大美股板块 ETF 回撤榜（按距 52 周高点排序）</h2>
+    <table>
+      <thead><tr><th>代码</th><th>板块</th><th>现价</th><th>今日</th><th>近5日</th><th>距52周高点</th><th>RSI(14)</th></tr></thead>
+      <tbody>
+        <tr>
+              <td><strong>SMH</strong></td>
+              <td>半导体与AI算力</td>
+              <td>$413.49</td>
+              <td class="down">-5.11%</td>
+              <td class="down">-11.87%</td>
+              <td class="down"><strong>-38.45%</strong></td>
+              <td>39</td>
+            </tr><tr>
+              <td><strong>XLK</strong></td>
+              <td>科技软件硬件</td>
+              <td>$154.2</td>
+              <td class="down">-4.15%</td>
+              <td class="down">-7.71%</td>
+              <td class="down"><strong>-24.13%</strong></td>
+              <td>39</td>
+            </tr><tr>
+              <td><strong>XLI</strong></td>
+              <td>工业与航天国防</td>
+              <td>$162.46</td>
+              <td class="down">-3.63%</td>
+              <td class="down">-5.71%</td>
+              <td class="down"><strong>-13.67%</strong></td>
+              <td>42.6</td>
+            </tr><tr>
+              <td><strong>XLE</strong></td>
+              <td>传统油气能源</td>
+              <td>$61.79</td>
+              <td class="down">-1.64%</td>
+              <td class="down">-1.66%</td>
+              <td class="down"><strong>-11.92%</strong></td>
+              <td>43.3</td>
+            </tr><tr>
+              <td><strong>XLU</strong></td>
+              <td>公用事业与电力</td>
+              <td>$42.88</td>
+              <td class="down">-1.92%</td>
+              <td class="down">-3.96%</td>
+              <td class="down"><strong>-10.29%</strong></td>
+              <td>42.4</td>
+            </tr><tr>
+              <td><strong>XLC</strong></td>
+              <td>通信与互联网</td>
+              <td>$109.53</td>
+              <td class="down">-1.63%</td>
+              <td class="up">+0.83%</td>
+              <td class="down"><strong>-9.03%</strong></td>
+              <td>54.4</td>
+            </tr><tr>
+              <td><strong>XLF</strong></td>
+              <td>金融与银行</td>
+              <td>$54.67</td>
+              <td class="down">-2.72%</td>
+              <td class="down">-3.41%</td>
+              <td class="down"><strong>-8.94%</strong></td>
+              <td>37.2</td>
+            </tr><tr>
+              <td><strong>XLB</strong></td>
+              <td>基础材料化工</td>
+              <td>$49.75</td>
+              <td class="down">-3.92%</td>
+              <td class="down">-4.69%</td>
+              <td class="down"><strong>-8.93%</strong></td>
+              <td>41.2</td>
+            </tr><tr>
+              <td><strong>XLY</strong></td>
+              <td>可选消费</td>
+              <td>$114.36</td>
+              <td class="down">-2.01%</td>
+              <td class="down">-5.31%</td>
+              <td class="down"><strong>-8.52%</strong></td>
+              <td>40.5</td>
+            </tr><tr>
+              <td><strong>XLRE</strong></td>
+              <td>房地产 REITs</td>
+              <td>$43.37</td>
+              <td class="down">-1.88%</td>
+              <td class="down">-1.18%</td>
+              <td class="down"><strong>-6.64%</strong></td>
+              <td>46.7</td>
+            </tr><tr>
+              <td><strong>XLV</strong></td>
+              <td>医疗与减肥药</td>
+              <td>$179.64</td>
+              <td class="down">-2.27%</td>
+              <td class="down">-1.58%</td>
+              <td class="down"><strong>-6.59%</strong></td>
+              <td>43.9</td>
+            </tr><tr>
+              <td><strong>XLP</strong></td>
+              <td>必选日常消费</td>
+              <td>$89.91</td>
+              <td class="down">-1.62%</td>
+              <td class="down">-1.95%</td>
+              <td class="down"><strong>-4.10%</strong></td>
+              <td>46</td>
+            </tr>
+      </tbody>
+    </table>
+
+    <h2 id="stocks">核心 34 股回撤最深前 15 只（含 SPCX / ANT / INTC）</h2>
+    <table>
+      <thead><tr><th>代码</th><th>名称</th><th>赛道</th><th>现价</th><th>今日</th><th>距高点回撤</th><th>距MA200</th></tr></thead>
+      <tbody>
+        <tr>
+              <td><strong>ARM</strong></td>
+              <td>Arm</td>
+              <td class="muted">芯片IP架构</td>
+              <td>$152.12</td>
+              <td class="down">-5.60%</td>
+              <td class="down"><strong>-66.40%</strong></td>
+              <td class="down">-35.84%</td>
+            </tr><tr>
+              <td><strong>COIN</strong></td>
+              <td>Coinbase</td>
+              <td class="muted">加密资产交易所</td>
+              <td>$100.59</td>
+              <td class="down">-6.33%</td>
+              <td class="down"><strong>-63.84%</strong></td>
+              <td class="down">-40.30%</td>
+            </tr><tr>
+              <td><strong>INTC</strong></td>
+              <td>英特尔</td>
+              <td class="muted">IDM芯片制造</td>
+              <td>$53.28</td>
+              <td class="down">-7.42%</td>
+              <td class="down"><strong>-62.57%</strong></td>
+              <td class="down">-39.65%</td>
+            </tr><tr>
+              <td><strong>ORCL</strong></td>
+              <td>甲骨文</td>
+              <td class="muted">云与AI集群</td>
+              <td>$96.76</td>
+              <td class="down">-2.61%</td>
+              <td class="down"><strong>-61.33%</strong></td>
+              <td class="down">-35.47%</td>
+            </tr><tr>
+              <td><strong>SMCI</strong></td>
+              <td>超微电脑</td>
+              <td class="muted">AI液冷服务器</td>
+              <td>$22.37</td>
+              <td class="down">-6.28%</td>
+              <td class="down"><strong>-56.48%</strong></td>
+              <td class="down">-29.78%</td>
+            </tr><tr>
+              <td><strong>MRVL</strong></td>
+              <td>迈威尔科技</td>
+              <td class="muted">光互连与定制芯片</td>
+              <td>$145.17</td>
+              <td class="down">-5.66%</td>
+              <td class="down"><strong>-55.99%</strong></td>
+              <td class="down">-24.76%</td>
+            </tr><tr>
+              <td><strong>NOW</strong></td>
+              <td>ServiceNow</td>
+              <td class="muted">企业级SaaS</td>
+              <td>$79.95</td>
+              <td class="down">-4.80%</td>
+              <td class="down"><strong>-54.31%</strong></td>
+              <td class="down">-28.74%</td>
+            </tr><tr>
+              <td><strong>NVDA</strong></td>
+              <td>英伟达</td>
+              <td class="muted">AI算力芯片</td>
+              <td>$125.57</td>
+              <td class="down">-5.46%</td>
+              <td class="down"><strong>-48.40%</strong></td>
+              <td class="down">-37.38%</td>
+            </tr><tr>
+              <td><strong>NFLX</strong></td>
+              <td>奈飞</td>
+              <td class="muted">流媒体龙头</td>
+              <td>$59.99</td>
+              <td class="up">+0.08%</td>
+              <td class="down"><strong>-44.94%</strong></td>
+              <td class="down">-23.77%</td>
+            </tr><tr>
+              <td><strong>MU</strong></td>
+              <td>美光科技</td>
+              <td class="muted">HBM高带宽存储</td>
+              <td>$709.77</td>
+              <td class="down">-3.97%</td>
+              <td class="down"><strong>-43.44%</strong></td>
+              <td class="down">-10.27%</td>
+            </tr><tr>
+              <td><strong>GEV</strong></td>
+              <td>GE Vernova</td>
+              <td class="muted">燃气轮机与电网</td>
+              <td>$691.76</td>
+              <td class="down">-6.71%</td>
+              <td class="down"><strong>-42.16%</strong></td>
+              <td class="down">-27.01%</td>
+            </tr><tr>
+              <td><strong>SPCX</strong></td>
+              <td>SpaceX</td>
+              <td class="muted">商业航天与星链</td>
+              <td>$139.22</td>
+              <td class="up">+0.90%</td>
+              <td class="down"><strong>-38.30%</strong></td>
+              <td class="up">次新</td>
+            </tr><tr>
+              <td><strong>AMD</strong></td>
+              <td>超威半导体</td>
+              <td class="muted">AI算力芯片</td>
+              <td>$407.45</td>
+              <td class="down">-6.94%</td>
+              <td class="down"><strong>-38.13%</strong></td>
+              <td class="down">-8.38%</td>
+            </tr><tr>
+              <td><strong>ASML</strong></td>
+              <td>阿斯麦</td>
+              <td class="muted">光刻设备垄断</td>
+              <td>$1247.01</td>
+              <td class="down">-4.75%</td>
+              <td class="down"><strong>-37.65%</strong></td>
+              <td class="down">-21.74%</td>
+            </tr><tr>
+              <td><strong>CRM</strong></td>
+              <td>赛富时</td>
+              <td class="muted">企业级SaaS</td>
+              <td>$169.42</td>
+              <td class="down">-3.06%</td>
+              <td class="down"><strong>-37.04%</strong></td>
+              <td class="down">-14.31%</td>
+            </tr>
+      </tbody>
+    </table>
+
+    <h2 id="earnings">近期重点财报日历（未来交易日）</h2>
+    <table>
+      <thead><tr><th>日期</th><th>代码</th><th>公司</th><th>时段</th><th>市值</th><th>预期EPS</th><th>关注分</th></tr></thead>
+      <tbody>
+        <tr>
+              <td>2026-12-14</td>
+              <td><strong>ORCL</strong></td>
+              <td>甲骨文 (Oracle Corporation)</td>
+              <td>盘后</td>
+              <td>$3004.1亿</td>
+              <td>$1.56</td>
+              <td>83</td>
+            </tr><tr>
+              <td>2026-12-14</td>
+              <td><strong>ABVX</strong></td>
+              <td>Abivax SA</td>
+              <td>盘后</td>
+              <td>$63.9亿</td>
+              <td>($1.27)</td>
+              <td>18</td>
+            </tr><tr>
+              <td>2026-12-14</td>
+              <td><strong>KMTS</strong></td>
+              <td>Kestra Medical Technologies, Ltd.</td>
+              <td>盘后</td>
+              <td>$16.2亿</td>
+              <td>($0.61)</td>
+              <td>15</td>
+            </tr><tr>
+              <td>2026-12-14</td>
+              <td><strong>ELVA</strong></td>
+              <td>Electrovaya Inc.</td>
+              <td>盘后</td>
+              <td>$1.9亿</td>
+              <td>$0</td>
+              <td>13</td>
+            </tr><tr>
+              <td>2026-12-15</td>
+              <td><strong>BHP</strong></td>
+              <td>BHP Group Limited</td>
+              <td>待定</td>
+              <td>$1946.0亿</td>
+              <td>—</td>
+              <td>50</td>
+            </tr><tr>
+              <td>2026-12-15</td>
+              <td><strong>HEI</strong></td>
+              <td>Heico Corporation</td>
+              <td>盘后</td>
+              <td>$502.5亿</td>
+              <td>$1.62</td>
+              <td>45</td>
+            </tr><tr>
+              <td>2026-12-15</td>
+              <td><strong>HEI.A</strong></td>
+              <td>Heico Corporation</td>
+              <td>盘后</td>
+              <td>$502.5亿</td>
+              <td>—</td>
+              <td>39</td>
+            </tr><tr>
+              <td>2026-12-15</td>
+              <td><strong>NDSN</strong></td>
+              <td>Nordson Corporation</td>
+              <td>盘后</td>
+              <td>$184.6亿</td>
+              <td>$3.46</td>
+              <td>31</td>
+            </tr><tr>
+              <td>2026-12-15</td>
+              <td><strong>WOR</strong></td>
+              <td>Worthington Enterprises, Inc.</td>
+              <td>盘后</td>
+              <td>$28.7亿</td>
+              <td>$0.70</td>
+              <td>18</td>
+            </tr><tr>
+              <td>2026-12-16</td>
+              <td><strong>LEN</strong></td>
+              <td>Lennar Corporation</td>
+              <td>盘后</td>
+              <td>$188.5亿</td>
+              <td>$1.44</td>
+              <td>37</td>
+            </tr><tr>
+              <td>2026-12-16</td>
+              <td><strong>TTC</strong></td>
+              <td>Toro Company (The)</td>
+              <td>盘前</td>
+              <td>$100.3亿</td>
+              <td>$0.97</td>
+              <td>31</td>
+            </tr><tr>
+              <td>2026-12-16</td>
+              <td><strong>JBL</strong></td>
+              <td>Jabil Inc.</td>
+              <td>盘前</td>
+              <td>$247.3亿</td>
+              <td>$3.54</td>
+              <td>29</td>
+            </tr><tr>
+              <td>2026-12-16</td>
+              <td><strong>LEN.B</strong></td>
+              <td>Lennar Corporation</td>
+              <td>盘后</td>
+              <td>$188.5亿</td>
+              <td>—</td>
+              <td>26</td>
+            </tr><tr>
+              <td>2026-12-16</td>
+              <td><strong>ABM</strong></td>
+              <td>ABM Industries Incorporated</td>
+              <td>盘前</td>
+              <td>$32.3亿</td>
+              <td>$1.24</td>
+              <td>19</td>
+            </tr><tr>
+              <td>2026-12-22</td>
+              <td><strong>PAYX</strong></td>
+              <td>Paychex, Inc.</td>
+              <td>盘前</td>
+              <td>$401.1亿</td>
+              <td>$1.29</td>
+              <td>47</td>
+            </tr>
+      </tbody>
+    </table>
+
+    <h2 id="results">近期财报结果复盘（已公布）</h2>
+    <table>
+      <thead><tr><th>日期</th><th>代码</th><th>公司</th><th>实际EPS</th><th>预期EPS</th><th>超预期幅度</th><th>结论</th></tr></thead>
+      <tbody>
+        <tr>
+              <td>2026-12-10</td>
+              <td><strong>COST</strong></td>
+              <td>好市多 (Costco Wholesale Corporation)</td>
+              <td>$4.93</td>
+              <td>$4.92</td>
+              <td class="up">+0.20%</td>
+              <td>符合预期</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>CIEN</strong></td>
+              <td>Ciena Corporation</td>
+              <td>$1.60</td>
+              <td>$1.77</td>
+              <td class="down">-9.60%</td>
+              <td>不及预期</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>BIRK</strong></td>
+              <td>Birkenstock Holding plc</td>
+              <td>$0.60</td>
+              <td>$0.51</td>
+              <td class="up">+17.65%</td>
+              <td>超预期</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>PL</strong></td>
+              <td>Planet Labs PBC</td>
+              <td>($0.05)</td>
+              <td>($0.08)</td>
+              <td class="up">+37.50%</td>
+              <td>超预期</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>FIZZ</strong></td>
+              <td>National Beverage Corp.</td>
+              <td>$0.36</td>
+              <td>—</td>
+              <td class="up">—</td>
+              <td>已披露</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>KEN</strong></td>
+              <td>Kenon Holdings Ltd.</td>
+              <td>$1.13</td>
+              <td>—</td>
+              <td class="up">—</td>
+              <td>已披露</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>UEC</strong></td>
+              <td>Uranium Energy Corp.</td>
+              <td>($0.09)</td>
+              <td>($0.04)</td>
+              <td class="down">-125.00%</td>
+              <td>不及预期</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>RH</strong></td>
+              <td>RH</td>
+              <td>($0.16)</td>
+              <td>$0.67</td>
+              <td class="down">-123.88%</td>
+              <td>不及预期</td>
+            </tr><tr>
+              <td>2026-12-10</td>
+              <td><strong>SFIX</strong></td>
+              <td>Stitch Fix, Inc.</td>
+              <td>($0.03)</td>
+              <td>($0.07)</td>
+              <td class="up">+57.14%</td>
+              <td>超预期</td>
+            </tr><tr>
+              <td>2026-12-09</td>
+              <td><strong>AVGO</strong></td>
+              <td>博通 (Broadcom Inc.)</td>
+              <td>$3.60</td>
+              <td>$3.45</td>
+              <td class="up">+4.35%</td>
+              <td>超预期</td>
+            </tr><tr>
+              <td>2026-12-09</td>
+              <td><strong>ADBE</strong></td>
+              <td>Adobe Inc.</td>
+              <td>$5.14</td>
+              <td>$5.11</td>
+              <td class="up">+0.59%</td>
+              <td>符合预期</td>
+            </tr><tr>
+              <td>2026-12-09</td>
+              <td><strong>CHWY</strong></td>
+              <td>Chewy, Inc.</td>
+              <td>$0.19</td>
+              <td>$0.19</td>
+              <td class="up">—</td>
+              <td>已披露</td>
+            </tr>
+      </tbody>
+    </table>
+
+    <h2 id="news">最新美股快讯（前 20 条）</h2>
+    <div class="card">
+          <div><span class="pill">AI与前沿科技</span><span class="muted">CNBC 要闻 · 2026-12-11 12:05 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html" target="_blank" rel="noreferrer">Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing</a></div>
+          <div class="muted">AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。</div>
+        </div><div class="card">
+          <div><span class="pill">金融与债市</span><span class="muted">CNBC 要闻 · 2026-12-11 12:03 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html" target="_blank" rel="noreferrer">Default risk: Private credit&amp;apos;s $107 billion refinancing test looms as interest rates climb</a></div>
+          <div class="muted">反映华尔街流动性、信用利差与机构风险偏好变化。</div>
+        </div><div class="card">
+          <div><span class="pill">市场综合</span><span class="muted">CNBC 要闻 · 2026-12-11 12:00 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html" target="_blank" rel="noreferrer">Last-mile delivery companies gain ground as retailers diversify carriers</a></div>
+          <div class="muted">只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。</div>
+        </div><div class="card">
+          <div><span class="pill">AI与前沿科技</span><span class="muted">CNBC 要闻 · 2026-12-11 11:57 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html" target="_blank" rel="noreferrer">Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates</a></div>
+          <div class="muted">AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。</div>
+        </div><div class="card">
+          <div><span class="pill">财报与个股</span><span class="muted">CNBC 要闻 · 2026-12-11 11:34 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html" target="_blank" rel="noreferrer">‘Tis the season for cord adding. Why are some TV viewers plugging back in now?</a></div>
+          <div class="muted">财报期价格波动放大，口诀：当季实际业绩代表过去，下季指引（Guidance）决定明天。</div>
+        </div><div class="card">
+          <div><span class="pill">AI与前沿科技</span><span class="muted">CNBC 要闻 · 2026-12-11 11:20 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html" target="_blank" rel="noreferrer">Stock futures little changed after AI funding fears ripple through global markets: Live updates</a></div>
+          <div class="muted">AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。</div>
+        </div><div class="card">
+          <div><span class="pill">市场综合</span><span class="muted">CNBC 要闻 · 2026-12-11 10:58 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html" target="_blank" rel="noreferrer">Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds</a></div>
+          <div class="muted">只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。</div>
+        </div><div class="card">
+          <div><span class="pill">消费与地缘</span><span class="muted">CNBC 要闻 · 2026-12-11 10:43 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html" target="_blank" rel="noreferrer">Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation</a></div>
+          <div class="muted">关联美国消费韧性、大宗商品价格或地缘供给冲击。</div>
+        </div><div class="card">
+          <div><span class="pill">财报与个股</span><span class="muted">CNBC 要闻 · 2026-12-11 10:32 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html" target="_blank" rel="noreferrer">IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery</a></div>
+          <div class="muted">财报期价格波动放大，口诀：当季实际业绩代表过去，下季指引（Guidance）决定明天。</div>
+        </div><div class="card">
+          <div><span class="pill">宏观与美联储</span><span class="muted">Google News 美股 · 2026-12-11 10:15 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VEpTNWhsVWZWNmdBSzZiaUZHeUJ6OG51bXBhSXRTM3JsQlBvSVp1RWVwZVBIZTBLT2ZiNTl6Y2xJMGxSWW9XTV9uSnEtTk52Vzlrb0Y0WDVuTFpsamx0RUZ1QWxSem1xTzk5TE9CTjBjdHpUX0E?oc=5" target="_blank" rel="noreferrer">S&amp;P 500 Falls 2.9% as Inflation and AI Fears Hit Stocks - Gotrade</a></div>
+          <div class="muted">涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。</div>
+        </div><div class="card">
+          <div><span class="pill">宏观与美联储</span><span class="muted">Google News 美股 · 2026-12-11 09:33 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGh4RmlTeEpHWnBMVzBqcGU0bW1OOFcwNFJHbzRnY3g1U212R3dMQ2RPVkZOSUlScHNjdTd0bWRtMzdiMXJ1Z2FKWEVma3BVLVlzWENsVXUzdkFCQVR1UXljM1BDMGRNSGFFNk15YldvY2JXVzFPeC15VW9pSVhuY0VaMkZGTEZuLTZwMlVuQkRubUtDMjAzUXZiM3pyQVMwSmlwRzdUOTZmdw?oc=5" target="_blank" rel="noreferrer">S&amp;P 500 declines sharply on accelerating US core inflation - www.equiti.com</a></div>
+          <div class="muted">涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。</div>
+        </div><div class="card">
+          <div><span class="pill">宏观与美联储</span><span class="muted">Google News 美股 · 2026-12-11 09:05 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVJFUGZzSnE3c0VWZ3Q2ZFVBdkIweXFacnhXQVdFYmJZZTNOTTBPdjRIQ1V5dGpXR2JxbnNxbmk4WVJqZ3dtU1phS2JQdUNCdW1UU1g1UnkxeVMzYmhSRmJpTlI2UXhLdjVQMm1SNVZfMEFvTDlkeFluTk40QjdscWpuR3E3X05YTnFTSGJKdEEza1RtSFlISTYxTkFxVzM4TlI2Q3Zia19tZzcyZjMzTXlfUkhvMWVIZGNQal9wdmxmanVMMXBHXzFzT1VRbUpvLW1reFpB?oc=5" target="_blank" rel="noreferrer">President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - The Motley Fool</a></div>
+          <div class="muted">涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。</div>
+        </div><div class="card">
+          <div><span class="pill">市场综合</span><span class="muted">CNBC 要闻 · 2026-12-11 09:00 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html" target="_blank" rel="noreferrer">Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks</a></div>
+          <div class="muted">只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。</div>
+        </div><div class="card">
+          <div><span class="pill">市场综合</span><span class="muted">CNBC 要闻 · 2026-12-11 07:02 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html" target="_blank" rel="noreferrer">Indian investors pull out from domestic stock market as foreign capital makes record comeback</a></div>
+          <div class="muted">只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。</div>
+        </div><div class="card">
+          <div><span class="pill">AI与前沿科技</span><span class="muted">CNBC 要闻 · 2026-12-11 06:02 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html" target="_blank" rel="noreferrer">Quantumania: How quantum computers work and why they could threaten digital security</a></div>
+          <div class="muted">AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。</div>
+        </div><div class="card">
+          <div><span class="pill">AI与前沿科技</span><span class="muted">CNBC 要闻 · 2026-12-11 06:00 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html" target="_blank" rel="noreferrer">Forward-deployed engineers: The six-figure AI job companies can’t fill</a></div>
+          <div class="muted">AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。</div>
+        </div><div class="card">
+          <div><span class="pill">宏观与美联储</span><span class="muted">Google News 美股 · 2026-12-11 03:51 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnozZXZXeEU5SnRRR3VIMkhSLW5xeHNXYjkzX0ZaVlFqMnRyVmVoNElOU2NYUjNrLXlSTnhfYmx1aHIwMkRjQUpVaTh1OTVxUWN6QllTVWNIcXZ4bVprME9aQnBZZVFoelBaQzgtUDNmQTItNElYTWlZd1RZbXBEUHQwNS03eFJ5VE94Y0ZKX3czbENXelVKN2VCQUVJc3FQeklDOFgzMEJaQkNkeWpwUkhqUGo2ZTlLLTZKSmFR?oc=5" target="_blank" rel="noreferrer">The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Scripps News</a></div>
+          <div class="muted">涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。</div>
+        </div><div class="card">
+          <div><span class="pill">宏观与美联储</span><span class="muted">Google News 美股 · 2026-12-11 03:24 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5" target="_blank" rel="noreferrer">Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey</a></div>
+          <div class="muted">涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。</div>
+        </div><div class="card">
+          <div><span class="pill">宏观与美联储</span><span class="muted">Google News 美股 · 2026-12-11 03:13 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5" target="_blank" rel="noreferrer">US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo</a></div>
+          <div class="muted">涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。</div>
+        </div><div class="card">
+          <div><span class="pill">市场综合</span><span class="muted">Google News 美股 · 2026-12-11 02:55 UTC</span></div>
+          <div style="margin:6px 0 4px;font-weight:600;"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1sb2xlaTJaWWhVWWlVU2JiOFBhWFVHQzkzOGlyZ0Rsc0NaZVpCU1d1OUhFcmwwbEllaUJuUS1pWVNsTUdBWGh1VE91enJPNkE3eTRwd3lTYXpQOFlMT0NwS0gtZmhWVXBKNlJKblllU1NIN2VoVFE?oc=5" target="_blank" rel="noreferrer">KKR: 2027 Market Shifts &quot;From Escalator to Staircase&quot; — S&amp;P 500 Target of 8,200 Still Leaves &quot;Less Room for Error&quot; - BigGo Finance</a></div>
+          <div class="muted">只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。</div>
+        </div>
+
+    <div class="foot">
+      Wildfire Pulse（野火看盘）美股投研台 · 数据来源：Yahoo Finance / CNN Fear &amp; Greed / Nasdaq Calendar / CNBC &amp; Google News RSS。
+    </div>
+  </main>
+</body>
+</html>

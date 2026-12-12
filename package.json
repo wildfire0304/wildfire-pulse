@@ -1,0 +1,12 @@
+{
+  "name": "wildfire-pulse",
+  "version": "1.0.0",
+  "description": "Wildfire Pulse（野火看盘）— 美股恐慌、回撤与事件投研看板（支持本地运行与零成本静态分享）",
+  "type": "module",
+  "scripts": {
+    "start": "NODE_USE_ENV_PROXY=1 node server.mjs",
+    "fetch": "NODE_USE_ENV_PROXY=1 node scripts/fetch-market-data.mjs",
+    "snapshot": "node scripts/build-static-snapshot.mjs",
+    "update": "NODE_USE_ENV_PROXY=1 node scripts/fetch-market-data.mjs && node scripts/build-static-snapshot.mjs"
+  }
+}

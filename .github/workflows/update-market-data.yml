@@ -1,0 +1,52 @@
+name: Update US Market Data & Deploy Pages
+
+on:
+  schedule:
+    # 美股交易时段（UTC 13:00-22:59 周一至周五）每30分钟更新一次
+    - cron: '*/30 13-22 * * 1-5'
+    # 收盘后补拉定版（UTC 23:30 周一至周五）
+    - cron: '30 23 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch live US market data & compile static snapshot
+        run: npm run update
+
+      - name: Commit updated snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/market-snapshot.json public/static-snapshot.html
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update US market snapshot [skip ci]"
+            git push
+          fi
+
+      - name: Upload artifact for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
