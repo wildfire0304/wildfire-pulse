@@ -132,40 +132,133 @@ export function heatColor(val, mode = 'change1d') {
   const v = Number(val) || 0;
   if (mode === 'drawdown52w') {
     if (v <= -35) return '#7f1d1d';
-    if (v <= -25) return '#b91c1c';
+    if (v <= -25) return '#991b1b';
     if (v <= -15) return '#dc2626';
     if (v <= -8) return '#ea580c';
     if (v <= -3) return '#475569';
     return '#047857';
   }
-  if (v >= 3) return '#047857';
-  if (v >= 1.2) return '#059669';
-  if (v > 0.15) return '#10b981';
-  if (v >= -0.15) return '#475569';
-  if (v > -1.2) return '#ef4444';
+  if (v >= 3) return '#065f46';
+  if (v >= 1.5) return '#059669';
+  if (v > 0.2) return '#10b981';
+  if (v >= -0.2) return '#475569';
+  if (v > -1.5) return '#ef4444';
   if (v > -3) return '#dc2626';
   return '#991b1b';
 }
 
-export function renderTreemapHTML(stocks = [], mode = 'change1d') {
-  const valid = stocks.filter((s) => s.ok).sort((a, b) => (b.capTier || 100) - (a.capTier || 100));
-  return `<div class="treemap-grid">
-    ${valid
-      .map((s) => {
-        const cap = s.capTier || 100;
-        const colSpan = cap >= 2000 ? 3 : 2;
-        const rowSpan = cap >= 900 ? 2 : 1;
-        const metric = s[mode];
-        const bg = heatColor(metric, mode);
-        return `<div class="tm-cell" data-open-stock="${s.symbol}" style="grid-column: span ${colSpan}; grid-row: span ${rowSpan}; background:${bg};" title="${s.symbol} ${s.name} · 现价 $${s.price} · 高点回撤 ${fmtPct(s.drawdown52w)}">
-          <div>
-            <div class="tm-sym">${s.symbol}</div>
-            <div class="tm-name">${s.name}</div>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:6px;">
-            <span class="tm-metric">${fmtPct(metric)}</span>
-            <span style="font-size:11px;opacity:0.86;">$${s.price}</span>
-          </div>
+// 经典 Squarified Treemap 算法：按市值/权重比例自动切分矩形，还原 Finviz 热力图质感
+function squarifyLayout(items, x, y, w, h) {
+  const valid = items.filter((d) => d._weight > 0).sort((a, b) => b._weight - a._weight);
+  const total = valid.reduce((s, d) => s + d._weight, 0);
+  if (!valid.length || total <= 0 || w <= 0 || h <= 0) return [];
+
+  const area = w * h;
+  const scaled = valid.map((d) => ({ ...d, _area: (d._weight / total) * area }));
+  const rects = [];
+
+  function worstRatio(row, side) {
+    if (!row.length || side <= 0) return Infinity;
+    const sum = row.reduce((s, d) => s + d._area, 0);
+    let maxA = 0;
+    let minA = Infinity;
+    for (const d of row) {
+      if (d._area > maxA) maxA = d._area;
+      if (d._area < minA) minA = d._area;
+    }
+    const s2 = side * side;
+    return Math.max((s2 * maxA) / (sum * sum), (sum * sum) / (s2 * minA));
+  }
+
+  function layoutRow(row, rx, ry, rw, rh) {
+    const sum = row.reduce((s, d) => s + d._area, 0);
+    if (rw >= rh) {
+      const colW = sum / rh;
+      let cy = ry;
+      for (const d of row) {
+        const ch = d._area / colW;
+        rects.push({ item: d, x: rx, y: cy, w: colW, h: ch });
+        cy += ch;
+      }
+      return { x: rx + colW, y: ry, w: rw - colW, h: rh };
+    } else {
+      const rowH = sum / rw;
+      let cx = rx;
+      for (const d of row) {
+        const cw = d._area / rowH;
+        rects.push({ item: d, x: cx, y: ry, w: cw, h: rowH });
+        cx += cw;
+      }
+      return { x: rx, y: ry + rowH, w: rw, h: rh - rowH };
+    }
+  }
+
+  let cx = x, cy = y, cw = w, ch = h;
+  let row = [];
+  for (const d of scaled) {
+    const side = Math.min(cw, ch);
+    if (!row.length || worstRatio([...row, d], side) <= worstRatio(row, side)) {
+      row.push(d);
+    } else {
+      const next = layoutRow(row, cx, cy, cw, ch);
+      cx = next.x; cy = next.y; cw = next.w; ch = next.h;
+      row = [d];
+    }
+  }
+  if (row.length) layoutRow(row, cx, cy, cw, ch);
+  return rects;
+}
+
+export function renderTreemapHTML(items = [], mode = 'change1d', groupKey = 'sector') {
+  const valid = items.filter((s) => s.ok);
+  if (!valid.length) return '<div class="muted" style="padding:24px;text-align:center;">暂无热力图数据</div>';
+
+  const groupMap = new Map();
+  for (const s of valid) {
+    const g = s[groupKey] || '其他';
+    if (!groupMap.has(g)) groupMap.set(g, []);
+    groupMap.get(g).push({ ...s, _weight: Math.max(8, s.capTier || s.weight || 10) });
+  }
+
+  const groups = [...groupMap.entries()].map(([name, list]) => ({
+    name,
+    list,
+    _weight: list.reduce((sum, x) => sum + x._weight, 0)
+  }));
+
+  const W = 1200;
+  const H = valid.length > 80 ? 740 : 520;
+  const groupRects = squarifyLayout(groups, 0, 0, W, H);
+
+  return `<div class="finviz-map" style="position:relative;width:100%;aspect-ratio:${W}/${H};min-height:460px;background:var(--border);border-radius:12px;overflow:hidden;border:1px solid var(--border-strong);">
+    ${groupRects
+      .map(({ item: grp, x, y, w, h }) => {
+        const headerH = h > 56 ? 20 : 0;
+        const innerRects = squarifyLayout(grp.list, 0, headerH, w, Math.max(1, h - headerH));
+        const leftPct = (x / W) * 100;
+        const topPct = (y / H) * 100;
+        const widthPct = (w / W) * 100;
+        const heightPct = (h / H) * 100;
+
+        return `<div class="fv-group" style="position:absolute;left:${leftPct.toFixed(3)}%;top:${topPct.toFixed(3)}%;width:${widthPct.toFixed(3)}%;height:${heightPct.toFixed(3)}%;border:1.5px solid var(--bg);box-sizing:border-box;overflow:hidden;">
+          ${headerH ? `<div class="fv-group-title">${grp.name}</div>` : ''}
+          ${innerRects
+            .map(({ item: s, x: ix, y: iy, w: iw, h: ih }) => {
+              const bg = heatColor(s[mode], mode);
+              const l = (ix / w) * 100;
+              const t = (iy / h) * 100;
+              const wi = (iw / w) * 100;
+              const hi = (ih / h) * 100;
+              const showFull = iw > 78 && ih > 52;
+              const showMid = iw > 42 && ih > 28;
+              const symSize = iw > 110 && ih > 72 ? 15 : iw > 62 ? 12 : 9.5;
+              return `<div class="fv-cell" data-open-stock="${s.symbol}" style="position:absolute;left:${l.toFixed(2)}%;top:${t.toFixed(2)}%;width:${wi.toFixed(2)}%;height:${hi.toFixed(2)}%;background:${bg};" title="${s.symbol} ${s.name} · $${s.price} · 今日 ${fmtPct(s.change1d)} · 回撤 ${fmtPct(s.drawdown52w)}">
+                <span class="fv-sym" style="font-size:${symSize}px;">${s.symbol}</span>
+                ${showMid ? `<span class="fv-val">${fmtPct(s[mode])}</span>` : ''}
+                ${showFull ? `<span class="fv-sub">${s.name} · $${s.price}</span>` : ''}
+              </div>`;
+            })
+            .join('')}
         </div>`;
       })
       .join('')}

@@ -32,6 +32,7 @@ const state = {
   activeTab: 'overview',
   drawdownScope: 'sectors',
   drawdownSort: 'drawdown52w',
+  heatmapScope: 'stocks',
   heatmapMode: 'change1d',
   earningsMode: 'upcoming',
   earningsQuery: '',
@@ -625,22 +626,32 @@ function renderDrawdown() {
 }
 
 function renderHeatmap() {
+  const isStocks = state.heatmapScope === 'stocks';
+  const items = isStocks ? state.snap.stocks || [] : state.snap.sectors || [];
+  const groupKey = isStocks ? 'sector' : 'category';
   return `
     <div class="page-head">
       <div>
-        <h1>核心美股热力图</h1>
-        <p>按市值阶梯铺排色块，点击任意标的卡片查看恐慌与均线点位</p>
+        <h1>${isStocks ? '200 只热门美股热力图' : '50 只热门 ETF 热力图'}</h1>
+        <p>Finviz 风格分组矩形热力图：按市值/权重等比例切分色块，点击任意标的查看详情</p>
       </div>
     </div>
 
-    <div class="chip-bar">
-      <button class="chip ${state.heatmapMode === 'change1d' ? 'active' : ''}" data-hm-mode="change1d">今日涨跌 (1D)</button>
-      <button class="chip ${state.heatmapMode === 'change5d' ? 'active' : ''}" data-hm-mode="change5d">近 5 日涨跌 (5D)</button>
-      <button class="chip ${state.heatmapMode === 'drawdown52w' ? 'active' : ''}" data-hm-mode="drawdown52w">距高点回撤深度</button>
+    <div class="chip-bar" style="justify-content:space-between;align-items:center;">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="chip ${isStocks ? 'active' : ''}" data-hm-scope="stocks">200 只核心美股</button>
+        <button class="chip ${!isStocks ? 'active' : ''}" data-hm-scope="etfs">50 只热门 ETF</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="chip ${state.heatmapMode === 'change1d' ? 'active' : ''}" data-hm-mode="change1d">今日涨跌 (1D)</button>
+        <button class="chip ${state.heatmapMode === 'change5d' ? 'active' : ''}" data-hm-mode="change5d">近 5 日 (5D)</button>
+        <button class="chip ${state.heatmapMode === 'change20d' ? 'active' : ''}" data-hm-mode="change20d">近 20 日 (20D)</button>
+        <button class="chip ${state.heatmapMode === 'drawdown52w' ? 'active' : ''}" data-hm-mode="drawdown52w">距高点回撤</button>
+      </div>
     </div>
 
-    <div class="card">
-      ${renderTreemapHTML(state.snap.stocks || [], state.heatmapMode)}
+    <div class="card" style="padding:10px;">
+      ${renderTreemapHTML(items, state.heatmapMode, groupKey)}
     </div>
   `;
 }
@@ -1065,6 +1076,13 @@ function bindDynamicEvents() {
   document.querySelectorAll('[data-dd-sort]').forEach((el) => {
     el.addEventListener('click', () => {
       state.drawdownSort = el.getAttribute('data-dd-sort');
+      renderCurrentView();
+    });
+  });
+
+  document.querySelectorAll('[data-hm-scope]').forEach((el) => {
+    el.addEventListener('click', () => {
+      state.heatmapScope = el.getAttribute('data-hm-scope');
       renderCurrentView();
     });
   });
