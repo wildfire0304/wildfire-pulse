@@ -189,7 +189,7 @@ export async function buildStaticSnapshot(snapshotInput = null) {
       .join('')}
 
     <div class="foot">
-      Wildfire Pulse（野火看盘）美股投研台 · 数据来源：Yahoo Finance / CNN Fear &amp; Greed / Nasdaq Calendar / CNBC &amp; Google News RSS。
+      Wildfire Pulse（野火看盘）美股看板 · 数据来源：Yahoo Finance / CNN Fear &amp; Greed / Nasdaq Calendar / CNBC &amp; Google News RSS。
     </div>
   </main>
 </body>
