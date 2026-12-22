@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2026-12-21T21:34:30.015Z",
-  "durationMs": 96041,
+  "generatedAt": "2026-12-22T03:10:09.048Z",
+  "durationMs": 95610,
   "sources": {
     "quotes": {
       "ok": true,
@@ -39,7 +39,7 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "SNP",
-      "marketTime": "2026-12-21T21:20:01.000Z",
+      "marketTime": "2026-12-21T21:43:54.000Z",
       "price": 7349.16,
       "prevClose": 7301.33,
       "change1d": 0.66,
@@ -58,7 +58,7 @@
       "distMa125": -2.59,
       "distMa200": -0.45,
       "rsi14": 53.9,
-      "volume": 2970373000,
+      "volume": 2973489000,
       "volRatio20": 0.54,
       "panicMeta": {
         "level": "pullback",
@@ -110,7 +110,7 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "NIM",
-      "marketTime": "2026-12-21T21:32:52.000Z",
+      "marketTime": "2026-12-21T22:15:59.000Z",
       "price": 25017.28,
       "prevClose": 24888.18,
       "change1d": 0.52,
@@ -129,8 +129,8 @@
       "distMa125": -2.83,
       "distMa200": -1.06,
       "rsi14": 56.7,
-      "volume": 7814741000,
-      "volRatio20": 0.81,
+      "volume": 7944042000,
+      "volRatio20": 0.82,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -181,7 +181,7 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "DJI",
-      "marketTime": "2026-12-21T21:20:01.000Z",
+      "marketTime": "2026-12-21T21:43:59.000Z",
       "price": 49799.83,
       "prevClose": 49574.63,
       "change1d": 0.45,
@@ -200,8 +200,8 @@
       "distMa125": -4.12,
       "distMa200": -2.05,
       "rsi14": 48.1,
-      "volume": 578432552,
-      "volRatio20": 0.84,
+      "volume": 579098283,
+      "volRatio20": 0.85,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -252,7 +252,7 @@
       "tradingDaysCount": 251,
       "currency": "USD",
       "exchange": "WCB",
-      "marketTime": "2026-12-21T21:03:30.000Z",
+      "marketTime": "2026-12-21T21:32:00.000Z",
       "price": 2695.66,
       "prevClose": 2687.17,
       "change1d": 0.32,
@@ -462,28 +462,28 @@
       "unit": "pts",
       "_group": "index",
       "ok": true,
-      "tradingDaysCount": 251,
+      "tradingDaysCount": 252,
       "currency": "USD",
       "exchange": "NYB",
-      "marketTime": "2026-12-21T21:22:52.000Z",
-      "price": 106.2,
-      "prevClose": 106.29,
-      "change1d": -0.09,
-      "change5d": 0.26,
-      "change20d": 2.3,
+      "marketTime": "2026-12-22T02:58:32.000Z",
+      "price": 106.28,
+      "prevClose": 106.16,
+      "change1d": 0.12,
+      "change5d": 0.53,
+      "change20d": 1.88,
       "high52w": 106.65,
       "low52w": 95.55,
-      "drawdown52w": -0.43,
-      "rangePos52w": 95.9,
-      "ma20": 105.09,
-      "ma50": 103.46,
-      "ma125": 101.64,
-      "ma200": 100.74,
-      "distMa20": 1.06,
-      "distMa50": 2.64,
-      "distMa125": 4.48,
-      "distMa200": 5.42,
-      "rsi14": 66.9,
+      "drawdown52w": -0.35,
+      "rangePos52w": 96.6,
+      "ma20": 105.18,
+      "ma50": 103.54,
+      "ma125": 101.68,
+      "ma200": 100.77,
+      "distMa20": 1.04,
+      "distMa50": 2.65,
+      "distMa125": 4.52,
+      "distMa200": 5.46,
+      "rsi14": 67.3,
       "volume": 0,
       "volRatio20": null,
       "panicMeta": {
@@ -492,7 +492,6 @@
         "tone": "success"
       },
       "sparkline": [
-        101.65,
         102.23,
         102.91,
         103.17,
@@ -521,7 +520,8 @@
         106.62,
         106.05,
         106.29,
-        106.2
+        106.16,
+        106.28
       ]
     },
     {
@@ -533,37 +533,36 @@
       "unit": "usd",
       "_group": "index",
       "ok": true,
-      "tradingDaysCount": 251,
+      "tradingDaysCount": 252,
       "currency": "USD",
       "exchange": "CMX",
-      "marketTime": "2026-12-21T21:22:46.000Z",
-      "price": 3636.3,
-      "prevClose": 3677.9,
-      "change1d": -1.13,
-      "change5d": -1.44,
-      "change20d": 3.44,
+      "marketTime": "2026-12-22T02:58:30.000Z",
+      "price": 3626,
+      "prevClose": 3635.9,
+      "change1d": -0.27,
+      "change5d": -3,
+      "change20d": -0.7,
       "high52w": 5586.2,
       "low52w": 3425.2,
-      "drawdown52w": -34.91,
-      "rangePos52w": 9.8,
-      "ma20": 3695.22,
-      "ma50": 3881.91,
-      "ma125": 4118.33,
-      "ma200": 4303.93,
-      "distMa20": -1.59,
-      "distMa50": -6.33,
-      "distMa125": -11.7,
-      "distMa200": -15.51,
-      "rsi14": 41,
-      "volume": 87300,
-      "volRatio20": 0.58,
+      "drawdown52w": -35.09,
+      "rangePos52w": 9.3,
+      "ma20": 3693.93,
+      "ma50": 3870.61,
+      "ma125": 4114.95,
+      "ma200": 4296.54,
+      "distMa20": -1.84,
+      "distMa50": -6.32,
+      "distMa125": -11.88,
+      "distMa200": -15.61,
+      "rsi14": 40.4,
+      "volume": 12750,
+      "volRatio20": 0.09,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
         "tone": "danger"
       },
       "sparkline": [
-        4114.5,
         4030.2,
         4000.5,
         3885.3,
@@ -592,7 +591,8 @@
         3638.8,
         3734.6,
         3677.9,
-        3636.3
+        3635.9,
+        3626
       ]
     }
   ],
@@ -628,8 +628,8 @@
       "distMa125": -2.77,
       "distMa200": -0.64,
       "rsi14": 53.1,
-      "volume": 46951293,
-      "volRatio20": 0.81,
+      "volume": 49893600,
+      "volRatio20": 0.86,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -699,8 +699,8 @@
       "distMa125": -3.38,
       "distMa200": -1.39,
       "rsi14": 56.2,
-      "volume": 42647443,
-      "volRatio20": 0.84,
+      "volume": 43504100,
+      "volRatio20": 0.85,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -770,8 +770,8 @@
       "distMa125": -4.16,
       "distMa200": -2.14,
       "rsi14": 47.7,
-      "volume": 1900509,
-      "volRatio20": 0.63,
+      "volume": 2478600,
+      "volRatio20": 0.81,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -841,8 +841,8 @@
       "distMa125": -6.03,
       "distMa200": -4.49,
       "rsi14": 48.2,
-      "volume": 23013631,
-      "volRatio20": 0.9,
+      "volume": 23636300,
+      "volRatio20": 0.92,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -912,7 +912,7 @@
       "distMa125": -2.39,
       "distMa200": -0.27,
       "rsi14": 54.1,
-      "volume": 4499134,
+      "volume": 4508400,
       "volRatio20": 1.04,
       "panicMeta": {
         "level": "pullback",
@@ -983,7 +983,7 @@
       "distMa125": -0.45,
       "distMa200": 2.05,
       "rsi14": 49.8,
-      "volume": 9846761,
+      "volume": 9864900,
       "volRatio20": 0.99,
       "panicMeta": {
         "level": "near-high",
@@ -1054,8 +1054,8 @@
       "distMa125": -18.87,
       "distMa200": -17.34,
       "rsi14": 54.2,
-      "volume": 77321604,
-      "volRatio20": 0.75,
+      "volume": 78312000,
+      "volRatio20": 0.76,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -1125,8 +1125,8 @@
       "distMa125": -2.64,
       "distMa200": -14.59,
       "rsi14": 41.6,
-      "volume": 39003912,
-      "volRatio20": 0.63,
+      "volume": 39465800,
+      "volRatio20": 0.64,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -1196,8 +1196,8 @@
       "distMa125": -6.3,
       "distMa200": -2.72,
       "rsi14": 55.3,
-      "volume": 9437990,
-      "volRatio20": 0.69,
+      "volume": 9859500,
+      "volRatio20": 0.72,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -1267,8 +1267,8 @@
       "distMa125": -14.1,
       "distMa200": -11.85,
       "rsi14": 52.7,
-      "volume": 7822901,
-      "volRatio20": 0.74,
+      "volume": 8162500,
+      "volRatio20": 0.77,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -1338,8 +1338,8 @@
       "distMa125": -12.31,
       "distMa200": -9.47,
       "rsi14": 54.5,
-      "volume": 39798721,
-      "volRatio20": 0.95,
+      "volume": 40683400,
+      "volRatio20": 0.97,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -1409,8 +1409,8 @@
       "distMa125": -2.28,
       "distMa200": 1.07,
       "rsi14": 46.2,
-      "volume": 37001021,
-      "volRatio20": 0.88,
+      "volume": 37677100,
+      "volRatio20": 0.9,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -1480,8 +1480,8 @@
       "distMa125": 3.25,
       "distMa200": 9.04,
       "rsi14": 43.1,
-      "volume": 9150706,
-      "volRatio20": 0.78,
+      "volume": 9250600,
+      "volRatio20": 0.79,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -1551,8 +1551,8 @@
       "distMa125": 1.79,
       "distMa200": 1.82,
       "rsi14": 52.1,
-      "volume": 5478569,
-      "volRatio20": 0.7,
+      "volume": 6082600,
+      "volRatio20": 0.78,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -1622,8 +1622,8 @@
       "distMa125": 5.13,
       "distMa200": 3.53,
       "rsi14": 64.9,
-      "volume": 10434732,
-      "volRatio20": 1.57,
+      "volume": 10441600,
+      "volRatio20": 1.58,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -1693,7 +1693,7 @@
       "distMa125": -3.67,
       "distMa200": -3.26,
       "rsi14": 52.4,
-      "volume": 7011691,
+      "volume": 7051700,
       "volRatio20": 0.78,
       "panicMeta": {
         "level": "correction",
@@ -1764,8 +1764,8 @@
       "distMa125": 1.01,
       "distMa200": 2.35,
       "rsi14": 38.2,
-      "volume": 15908809,
-      "volRatio20": 0.91,
+      "volume": 16200000,
+      "volRatio20": 0.92,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -1835,7 +1835,7 @@
       "distMa125": -2.05,
       "distMa200": 0.39,
       "rsi14": 46.8,
-      "volume": 31276018,
+      "volume": 31377600,
       "volRatio20": 1.01,
       "panicMeta": {
         "level": "correction",
@@ -1906,8 +1906,8 @@
       "distMa125": -0.87,
       "distMa200": -2.75,
       "rsi14": 47.6,
-      "volume": 15294183,
-      "volRatio20": 0.67,
+      "volume": 15446700,
+      "volRatio20": 0.68,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -1977,8 +1977,8 @@
       "distMa125": 0.49,
       "distMa200": 0.8,
       "rsi14": 52.6,
-      "volume": 6438067,
-      "volRatio20": 0.85,
+      "volume": 6615800,
+      "volRatio20": 0.88,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -2048,8 +2048,8 @@
       "distMa125": -4.53,
       "distMa200": -4.26,
       "rsi14": 40.7,
-      "volume": 9164888,
-      "volRatio20": 0.74,
+      "volume": 9214400,
+      "volRatio20": 0.75,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -2119,8 +2119,8 @@
       "distMa125": 3.4,
       "distMa200": 8.88,
       "rsi14": 59.6,
-      "volume": 5698606,
-      "volRatio20": 0.65,
+      "volume": 6046300,
+      "volRatio20": 0.69,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -2190,8 +2190,8 @@
       "distMa125": 19.68,
       "distMa200": 32.39,
       "rsi14": 69.4,
-      "volume": 4259893,
-      "volRatio20": 1.3,
+      "volume": 4273600,
+      "volRatio20": 1.31,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -2261,7 +2261,7 @@
       "distMa125": -7.25,
       "distMa200": -10.42,
       "rsi14": 57,
-      "volume": 3022648,
+      "volume": 3024700,
       "volRatio20": 2.3,
       "panicMeta": {
         "level": "bear",
@@ -2332,8 +2332,8 @@
       "distMa125": -3.03,
       "distMa200": -0.68,
       "rsi14": 59.5,
-      "volume": 2617240,
-      "volRatio20": 0.66,
+      "volume": 2640900,
+      "volRatio20": 0.67,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -2403,7 +2403,7 @@
       "distMa125": 0.34,
       "distMa200": -0.3,
       "rsi14": 60,
-      "volume": 1774307,
+      "volume": 1779300,
       "volRatio20": 0.95,
       "panicMeta": {
         "level": "correction",
@@ -2474,8 +2474,8 @@
       "distMa125": 1.38,
       "distMa200": 7.76,
       "rsi14": 52.5,
-      "volume": 6538743,
-      "volRatio20": 0.8,
+      "volume": 6773000,
+      "volRatio20": 0.83,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -2545,8 +2545,8 @@
       "distMa125": -15.94,
       "distMa200": -14.21,
       "rsi14": 22.6,
-      "volume": 18768416,
-      "volRatio20": 0.73,
+      "volume": 19399300,
+      "volRatio20": 0.76,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -2616,8 +2616,8 @@
       "distMa125": -7.49,
       "distMa200": -7.66,
       "rsi14": 37.8,
-      "volume": 1858011,
-      "volRatio20": 1.01,
+      "volume": 1889200,
+      "volRatio20": 1.03,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -2687,7 +2687,7 @@
       "distMa125": -3.21,
       "distMa200": -1.45,
       "rsi14": 42.6,
-      "volume": 4310412,
+      "volume": 4330100,
       "volRatio20": 0.97,
       "panicMeta": {
         "level": "correction",
@@ -2758,7 +2758,7 @@
       "distMa125": -15.73,
       "distMa200": -24.26,
       "rsi14": 51.5,
-      "volume": 1016752,
+      "volume": 1017100,
       "volRatio20": 1.02,
       "panicMeta": {
         "level": "extreme",
@@ -2829,8 +2829,8 @@
       "distMa125": -21.06,
       "distMa200": -29.53,
       "rsi14": 49.7,
-      "volume": 4912321,
-      "volRatio20": 1.12,
+      "volume": 4984900,
+      "volRatio20": 1.14,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -2900,7 +2900,7 @@
       "distMa125": -4.29,
       "distMa200": -1.06,
       "rsi14": 49.1,
-      "volume": 1204720,
+      "volume": 1204700,
       "volRatio20": 0.49,
       "panicMeta": {
         "level": "correction",
@@ -2971,8 +2971,8 @@
       "distMa125": -10.97,
       "distMa200": -11.04,
       "rsi14": 31.4,
-      "volume": 1970819,
-      "volRatio20": 0.88,
+      "volume": 2048300,
+      "volRatio20": 0.92,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3042,8 +3042,8 @@
       "distMa125": -35.86,
       "distMa200": -36.72,
       "rsi14": 26.6,
-      "volume": 60405497,
-      "volRatio20": 0.71,
+      "volume": 60997000,
+      "volRatio20": 0.72,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3113,7 +3113,7 @@
       "distMa125": -29.54,
       "distMa200": -29.72,
       "rsi14": 36.8,
-      "volume": 7355960,
+      "volume": 7431300,
       "volRatio20": 0.73,
       "panicMeta": {
         "level": "extreme",
@@ -3184,7 +3184,7 @@
       "distMa125": -2.06,
       "distMa200": -3.99,
       "rsi14": 42.3,
-      "volume": 29993131,
+      "volume": 30099600,
       "volRatio20": 0.8,
       "panicMeta": {
         "level": "correction",
@@ -3255,8 +3255,8 @@
       "distMa125": -1.18,
       "distMa200": -2.39,
       "rsi14": 43.7,
-      "volume": 8067277,
-      "volRatio20": 0.7,
+      "volume": 8092600,
+      "volRatio20": 0.71,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -3326,7 +3326,7 @@
       "distMa125": -2.54,
       "distMa200": -3.34,
       "rsi14": 43,
-      "volume": 33998693,
+      "volume": 34118300,
       "volRatio20": 0.85,
       "panicMeta": {
         "level": "pullback",
@@ -3397,8 +3397,8 @@
       "distMa125": -1.85,
       "distMa200": -3.23,
       "rsi14": 41.2,
-      "volume": 24913468,
-      "volRatio20": 0.92,
+      "volume": 28652000,
+      "volRatio20": 1.05,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -3468,8 +3468,8 @@
       "distMa125": -11.71,
       "distMa200": -15.65,
       "rsi14": 40.9,
-      "volume": 6937913,
-      "volRatio20": 0.72,
+      "volume": 7239600,
+      "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3539,8 +3539,8 @@
       "distMa125": -26.27,
       "distMa200": -34.07,
       "rsi14": 39.2,
-      "volume": 15241569,
-      "volRatio20": 0.66,
+      "volume": 15568500,
+      "volRatio20": 0.67,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3610,8 +3610,8 @@
       "distMa125": 0.12,
       "distMa200": 2.53,
       "rsi14": 49.4,
-      "volume": 1388891,
-      "volRatio20": 0.55,
+      "volume": 1463600,
+      "volRatio20": 0.58,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -3681,8 +3681,8 @@
       "distMa125": -21.85,
       "distMa200": -23.33,
       "rsi14": 42.6,
-      "volume": 2005045,
-      "volRatio20": 0.64,
+      "volume": 2021900,
+      "volRatio20": 0.65,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3752,8 +3752,8 @@
       "distMa125": -9.35,
       "distMa200": -11.38,
       "rsi14": 44.8,
-      "volume": 14266680,
-      "volRatio20": 0.57,
+      "volume": 15839800,
+      "volRatio20": 0.63,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3823,7 +3823,7 @@
       "distMa125": 0.29,
       "distMa200": 3.26,
       "rsi14": 45.3,
-      "volume": 31785832,
+      "volume": 31950500,
       "volRatio20": 1.1,
       "panicMeta": {
         "level": "pullback",
@@ -3894,8 +3894,8 @@
       "distMa125": -10.15,
       "distMa200": -14.74,
       "rsi14": 51.3,
-      "volume": 16084145,
-      "volRatio20": 0.74,
+      "volume": 18033500,
+      "volRatio20": 0.83,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -3965,8 +3965,8 @@
       "distMa125": -8.38,
       "distMa200": -10.57,
       "rsi14": 41.7,
-      "volume": 21339239,
-      "volRatio20": 0.96,
+      "volume": 22985600,
+      "volRatio20": 1.03,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -4036,7 +4036,7 @@
       "distMa125": -4.42,
       "distMa200": -2.67,
       "rsi14": 51.3,
-      "volume": 2719231,
+      "volume": 2719700,
       "volRatio20": 0.63,
       "panicMeta": {
         "level": "correction",
@@ -4107,7 +4107,7 @@
       "distMa125": -9.81,
       "distMa200": -9.56,
       "rsi14": 47.1,
-      "volume": 18087604,
+      "volume": 18141100,
       "volRatio20": 0.58,
       "panicMeta": {
         "level": "correction",
@@ -4184,8 +4184,8 @@
       "distMa125": 3.49,
       "distMa200": 9.95,
       "rsi14": 49.4,
-      "volume": 37694477,
-      "volRatio20": 0.8,
+      "volume": 38697300,
+      "volRatio20": 0.82,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -4259,8 +4259,8 @@
       "distMa125": -4.03,
       "distMa200": 2.03,
       "rsi14": 46,
-      "volume": 26877872,
-      "volRatio20": 0.92,
+      "volume": 28457500,
+      "volRatio20": 0.97,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -4336,8 +4336,8 @@
       "distMa125": null,
       "distMa200": null,
       "rsi14": 72.2,
-      "volume": 227962478,
-      "volRatio20": 1.15,
+      "volume": 230554300,
+      "volRatio20": 1.16,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -4403,7 +4403,7 @@
       "distMa125": -8.41,
       "distMa200": -18.57,
       "rsi14": 59.7,
-      "volume": 26932094,
+      "volume": 27067300,
       "volRatio20": 0.68,
       "panicMeta": {
         "level": "extreme",
@@ -4478,7 +4478,7 @@
       "distMa125": 23,
       "distMa200": 30.95,
       "rsi14": 68.8,
-      "volume": 21065265,
+      "volume": 21190900,
       "volRatio20": 1.03,
       "panicMeta": {
         "level": "near-high",
@@ -4553,7 +4553,7 @@
       "distMa125": -24.57,
       "distMa200": -20.9,
       "rsi14": 22.8,
-      "volume": 9139026,
+      "volume": 9162200,
       "volRatio20": 0.89,
       "panicMeta": {
         "level": "extreme",
@@ -4628,7 +4628,7 @@
       "distMa125": 19,
       "distMa200": 24.25,
       "rsi14": 76.4,
-      "volume": 32684265,
+      "volume": 32699100,
       "volRatio20": 1.07,
       "panicMeta": {
         "level": "near-high",
@@ -4703,8 +4703,8 @@
       "distMa125": -32.5,
       "distMa200": -29.15,
       "rsi14": 32.4,
-      "volume": 17298804,
-      "volRatio20": 0.89,
+      "volume": 20298300,
+      "volRatio20": 1.04,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -4778,8 +4778,8 @@
       "distMa125": 15.66,
       "distMa200": 14.56,
       "rsi14": 64.8,
-      "volume": 4494271,
-      "volRatio20": 0.62,
+      "volume": 5181100,
+      "volRatio20": 0.71,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -4853,7 +4853,7 @@
       "distMa125": 10.6,
       "distMa200": 14.06,
       "rsi14": 40.4,
-      "volume": 4560024,
+      "volume": 4561600,
       "volRatio20": 0.73,
       "panicMeta": {
         "level": "bear",
@@ -4928,8 +4928,8 @@
       "distMa125": -10.62,
       "distMa200": -17.16,
       "rsi14": 41.1,
-      "volume": 4019177,
-      "volRatio20": 0.98,
+      "volume": 4714500,
+      "volRatio20": 1.14,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -5003,8 +5003,8 @@
       "distMa125": -15.97,
       "distMa200": -16.1,
       "rsi14": 36,
-      "volume": 4313978,
-      "volRatio20": 0.73,
+      "volume": 4337500,
+      "volRatio20": 0.74,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -5078,7 +5078,7 @@
       "distMa125": 33.84,
       "distMa200": 59.76,
       "rsi14": 70.9,
-      "volume": 7368212,
+      "volume": 7450200,
       "volRatio20": 0.85,
       "panicMeta": {
         "level": "near-high",
@@ -5153,7 +5153,7 @@
       "distMa125": 13.73,
       "distMa200": 34.8,
       "rsi14": 57.6,
-      "volume": 9919451,
+      "volume": 9938900,
       "volRatio20": 0.7,
       "panicMeta": {
         "level": "correction",
@@ -5228,8 +5228,8 @@
       "distMa125": 22.35,
       "distMa200": 32.24,
       "rsi14": 69.7,
-      "volume": 7501875,
-      "volRatio20": 0.93,
+      "volume": 8016300,
+      "volRatio20": 1,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -5303,8 +5303,8 @@
       "distMa125": 36.85,
       "distMa200": 22.84,
       "rsi14": 72.9,
-      "volume": 4779190,
-      "volRatio20": 0.84,
+      "volume": 4928800,
+      "volRatio20": 0.87,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -5378,7 +5378,7 @@
       "distMa125": -2.44,
       "distMa200": 15.66,
       "rsi14": 54.1,
-      "volume": 4174780,
+      "volume": 4175600,
       "volRatio20": 0.57,
       "panicMeta": {
         "level": "bear",
@@ -5453,7 +5453,7 @@
       "distMa125": -12.31,
       "distMa200": -2.27,
       "rsi14": 57.6,
-      "volume": 3134034,
+      "volume": 3134600,
       "volRatio20": 0.51,
       "panicMeta": {
         "level": "extreme",
@@ -5528,7 +5528,7 @@
       "distMa125": 30.24,
       "distMa200": 46.31,
       "rsi14": 65.1,
-      "volume": 4442952,
+      "volume": 4452600,
       "volRatio20": 0.72,
       "panicMeta": {
         "level": "near-high",
@@ -5603,8 +5603,8 @@
       "distMa125": 21.58,
       "distMa200": 39.31,
       "rsi14": 70.3,
-      "volume": 5249847,
-      "volRatio20": 0.78,
+      "volume": 5404800,
+      "volRatio20": 0.8,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -5678,7 +5678,7 @@
       "distMa125": 44.64,
       "distMa200": 61.79,
       "rsi14": 63.5,
-      "volume": 1421334,
+      "volume": 1422100,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "pullback",
@@ -5753,7 +5753,7 @@
       "distMa125": -6.81,
       "distMa200": 3.94,
       "rsi14": 39.3,
-      "volume": 2005070,
+      "volume": 2005200,
       "volRatio20": 0.76,
       "panicMeta": {
         "level": "extreme",
@@ -5828,8 +5828,8 @@
       "distMa125": -15.58,
       "distMa200": 2.92,
       "rsi14": 38.3,
-      "volume": 2066439,
-      "volRatio20": 0.71,
+      "volume": 2074200,
+      "volRatio20": 0.72,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -5903,7 +5903,7 @@
       "distMa125": -21.13,
       "distMa200": -15.53,
       "rsi14": 45.5,
-      "volume": 1286923,
+      "volume": 1287500,
       "volRatio20": 0.58,
       "panicMeta": {
         "level": "extreme",
@@ -5978,7 +5978,7 @@
       "distMa125": -26.02,
       "distMa200": -26.48,
       "rsi14": 29.7,
-      "volume": 863988,
+      "volume": 864800,
       "volRatio20": 0.71,
       "panicMeta": {
         "level": "extreme",
@@ -6053,7 +6053,7 @@
       "distMa125": -7.53,
       "distMa200": -7.63,
       "rsi14": 33.7,
-      "volume": 2853920,
+      "volume": 2855700,
       "volRatio20": 1.35,
       "panicMeta": {
         "level": "extreme",
@@ -6128,8 +6128,8 @@
       "distMa125": 9.77,
       "distMa200": 7.1,
       "rsi14": 58.6,
-      "volume": 1283305,
-      "volRatio20": 0.58,
+      "volume": 1339700,
+      "volRatio20": 0.61,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -6203,7 +6203,7 @@
       "distMa125": -1.28,
       "distMa200": -2.19,
       "rsi14": 56.5,
-      "volume": 1470101,
+      "volume": 1471100,
       "volRatio20": 0.61,
       "panicMeta": {
         "level": "bear",
@@ -6278,7 +6278,7 @@
       "distMa125": -18.77,
       "distMa200": -3.51,
       "rsi14": 52.2,
-      "volume": 4438277,
+      "volume": 4459200,
       "volRatio20": 0.44,
       "panicMeta": {
         "level": "extreme",
@@ -6353,8 +6353,8 @@
       "distMa125": -7.69,
       "distMa200": 7.63,
       "rsi14": 53.7,
-      "volume": 9472439,
-      "volRatio20": 0.43,
+      "volume": 12711100,
+      "volRatio20": 0.57,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -6428,8 +6428,8 @@
       "distMa125": 6.09,
       "distMa200": 18.1,
       "rsi14": 56.7,
-      "volume": 9934849,
-      "volRatio20": 0.65,
+      "volume": 9973800,
+      "volRatio20": 0.66,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -6503,7 +6503,7 @@
       "distMa125": 10.16,
       "distMa200": 17.19,
       "rsi14": 41.5,
-      "volume": 613972,
+      "volume": 614000,
       "volRatio20": 0.73,
       "panicMeta": {
         "level": "correction",
@@ -6578,7 +6578,7 @@
       "distMa125": -33.03,
       "distMa200": -38.15,
       "rsi14": 36.8,
-      "volume": 692448,
+      "volume": 692700,
       "volRatio20": 1.08,
       "panicMeta": {
         "level": "extreme",
@@ -6653,8 +6653,8 @@
       "distMa125": 17.85,
       "distMa200": 22.46,
       "rsi14": 64.3,
-      "volume": 754006,
-      "volRatio20": 0.64,
+      "volume": 892200,
+      "volRatio20": 0.76,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -6728,8 +6728,8 @@
       "distMa125": -0.92,
       "distMa200": 4.01,
       "rsi14": 53.9,
-      "volume": 13116062,
-      "volRatio20": 0.79,
+      "volume": 13467700,
+      "volRatio20": 0.81,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -6803,8 +6803,8 @@
       "distMa125": -23.48,
       "distMa200": -27.79,
       "rsi14": 50.3,
-      "volume": 4551075,
-      "volRatio20": 0.58,
+      "volume": 4608900,
+      "volRatio20": 0.59,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -6878,8 +6878,8 @@
       "distMa125": 25.63,
       "distMa200": 54.83,
       "rsi14": 58.4,
-      "volume": 2323783,
-      "volRatio20": 0.58,
+      "volume": 2349200,
+      "volRatio20": 0.59,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -6953,8 +6953,8 @@
       "distMa125": 17.52,
       "distMa200": 32.65,
       "rsi14": 48.5,
-      "volume": 3099083,
-      "volRatio20": 0.89,
+      "volume": 3232300,
+      "volRatio20": 0.93,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -7028,8 +7028,8 @@
       "distMa125": -6.42,
       "distMa200": -5.38,
       "rsi14": 45.6,
-      "volume": 2674713,
-      "volRatio20": 0.65,
+      "volume": 2759500,
+      "volRatio20": 0.67,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -7103,7 +7103,7 @@
       "distMa125": -20.15,
       "distMa200": -11.38,
       "rsi14": 43.5,
-      "volume": 3573565,
+      "volume": 3574600,
       "volRatio20": 1.63,
       "panicMeta": {
         "level": "extreme",
@@ -7178,7 +7178,7 @@
       "distMa125": 8.43,
       "distMa200": 17.62,
       "rsi14": 56.2,
-      "volume": 4063557,
+      "volume": 4063800,
       "volRatio20": 0.8,
       "panicMeta": {
         "level": "pullback",
@@ -7253,7 +7253,7 @@
       "distMa125": 29.24,
       "distMa200": 52.38,
       "rsi14": 60.3,
-      "volume": 17796844,
+      "volume": 17810600,
       "volRatio20": 1.81,
       "panicMeta": {
         "level": "near-high",
@@ -7328,7 +7328,7 @@
       "distMa125": -28.61,
       "distMa200": -28.83,
       "rsi14": 46.2,
-      "volume": 233774066,
+      "volume": 235451500,
       "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
@@ -7403,8 +7403,8 @@
       "distMa125": 11.3,
       "distMa200": 8.46,
       "rsi14": 69.4,
-      "volume": 27544598,
-      "volRatio20": 0.76,
+      "volume": 28925500,
+      "volRatio20": 0.79,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -7478,7 +7478,7 @@
       "distMa125": -12.72,
       "distMa200": -10.92,
       "rsi14": 50.3,
-      "volume": 10306952,
+      "volume": 10450800,
       "volRatio20": 0.68,
       "panicMeta": {
         "level": "extreme",
@@ -7553,8 +7553,8 @@
       "distMa125": -13.77,
       "distMa200": -11.51,
       "rsi14": 53.1,
-      "volume": 1274731,
-      "volRatio20": 0.72,
+      "volume": 1324300,
+      "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -7628,7 +7628,7 @@
       "distMa125": -1.54,
       "distMa200": 11.24,
       "rsi14": 56.2,
-      "volume": 19710849,
+      "volume": 19914900,
       "volRatio20": 0.66,
       "panicMeta": {
         "level": "bear",
@@ -7703,7 +7703,7 @@
       "distMa125": -3.97,
       "distMa200": -4.39,
       "rsi14": 51.3,
-      "volume": 9011015,
+      "volume": 9020700,
       "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
@@ -7778,7 +7778,7 @@
       "distMa125": 5.93,
       "distMa200": 9.58,
       "rsi14": 56.2,
-      "volume": 4850695,
+      "volume": 4857000,
       "volRatio20": 0.56,
       "panicMeta": {
         "level": "correction",
@@ -7853,8 +7853,8 @@
       "distMa125": -30.19,
       "distMa200": -28.36,
       "rsi14": 46.1,
-      "volume": 6878415,
-      "volRatio20": 0.85,
+      "volume": 6939000,
+      "volRatio20": 0.86,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -7928,7 +7928,7 @@
       "distMa125": -19,
       "distMa200": -17.46,
       "rsi14": 58.5,
-      "volume": 4407722,
+      "volume": 4446500,
       "volRatio20": 0.73,
       "panicMeta": {
         "level": "extreme",
@@ -8003,8 +8003,8 @@
       "distMa125": -10.9,
       "distMa200": -0.57,
       "rsi14": 54.1,
-      "volume": 28235411,
-      "volRatio20": 0.68,
+      "volume": 28538800,
+      "volRatio20": 0.69,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -8078,7 +8078,7 @@
       "distMa125": -3.04,
       "distMa200": -2.77,
       "rsi14": 53.3,
-      "volume": 3079116,
+      "volume": 3081000,
       "volRatio20": 0.52,
       "panicMeta": {
         "level": "correction",
@@ -8153,8 +8153,8 @@
       "distMa125": -31.62,
       "distMa200": -31.59,
       "rsi14": 46,
-      "volume": 10674575,
-      "volRatio20": 0.79,
+      "volume": 11696400,
+      "volRatio20": 0.87,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -8228,7 +8228,7 @@
       "distMa125": -34.1,
       "distMa200": -33.22,
       "rsi14": 49.3,
-      "volume": 75476016,
+      "volume": 76046800,
       "volRatio20": 0.73,
       "panicMeta": {
         "level": "extreme",
@@ -8303,7 +8303,7 @@
       "distMa125": -18.58,
       "distMa200": -18.97,
       "rsi14": 50.7,
-      "volume": 9150969,
+      "volume": 9163900,
       "volRatio20": 0.74,
       "panicMeta": {
         "level": "extreme",
@@ -8378,7 +8378,7 @@
       "distMa125": -16.84,
       "distMa200": -10.67,
       "rsi14": 57.6,
-      "volume": 16001792,
+      "volume": 16113600,
       "volRatio20": 0.57,
       "panicMeta": {
         "level": "extreme",
@@ -8453,7 +8453,7 @@
       "distMa125": 9.81,
       "distMa200": 8.36,
       "rsi14": 57.1,
-      "volume": 3022744,
+      "volume": 3024100,
       "volRatio20": 0.57,
       "panicMeta": {
         "level": "correction",
@@ -8528,8 +8528,8 @@
       "distMa125": -11.85,
       "distMa200": -16,
       "rsi14": 54.4,
-      "volume": 9716279,
-      "volRatio20": 0.57,
+      "volume": 10378700,
+      "volRatio20": 0.61,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -8603,8 +8603,8 @@
       "distMa125": -7.21,
       "distMa200": -14.14,
       "rsi14": 55.6,
-      "volume": 7895056,
-      "volRatio20": 0.8,
+      "volume": 8092800,
+      "volRatio20": 0.82,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -8678,8 +8678,8 @@
       "distMa125": 16.57,
       "distMa200": 13.46,
       "rsi14": 60.7,
-      "volume": 823990,
-      "volRatio20": 0.95,
+      "volume": 961500,
+      "volRatio20": 1.1,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -8753,8 +8753,8 @@
       "distMa125": -44.84,
       "distMa200": -43.78,
       "rsi14": 45.1,
-      "volume": 6432842,
-      "volRatio20": 0.7,
+      "volume": 6484700,
+      "volRatio20": 0.71,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -8828,7 +8828,7 @@
       "distMa125": -22.99,
       "distMa200": -15.59,
       "rsi14": 53,
-      "volume": 4707863,
+      "volume": 4745200,
       "volRatio20": 0.93,
       "panicMeta": {
         "level": "extreme",
@@ -8903,7 +8903,7 @@
       "distMa125": -12.53,
       "distMa200": -15.01,
       "rsi14": 59.2,
-      "volume": 2569396,
+      "volume": 2577900,
       "volRatio20": 0.61,
       "panicMeta": {
         "level": "extreme",
@@ -8978,8 +8978,8 @@
       "distMa125": 2.43,
       "distMa200": -4.12,
       "rsi14": 61.6,
-      "volume": 4617613,
-      "volRatio20": 0.6,
+      "volume": 5286600,
+      "volRatio20": 0.68,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -9053,8 +9053,8 @@
       "distMa125": -17.33,
       "distMa200": -16.2,
       "rsi14": 54.4,
-      "volume": 24427938,
-      "volRatio20": 0.7,
+      "volume": 24500500,
+      "volRatio20": 0.71,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -9128,7 +9128,7 @@
       "distMa125": -19.66,
       "distMa200": -26.64,
       "rsi14": 53.1,
-      "volume": 3767547,
+      "volume": 3780700,
       "volRatio20": 0.65,
       "panicMeta": {
         "level": "extreme",
@@ -9203,7 +9203,7 @@
       "distMa125": -26.6,
       "distMa200": -28.37,
       "rsi14": 50.7,
-      "volume": 2927776,
+      "volume": 2938100,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "extreme",
@@ -9278,7 +9278,7 @@
       "distMa125": 5.02,
       "distMa200": 10.81,
       "rsi14": 48.5,
-      "volume": 2235612,
+      "volume": 2236100,
       "volRatio20": 0.62,
       "panicMeta": {
         "level": "correction",
@@ -9353,7 +9353,7 @@
       "distMa125": -18.53,
       "distMa200": -26.93,
       "rsi14": 51.3,
-      "volume": 3551046,
+      "volume": 3562900,
       "volRatio20": 1.01,
       "panicMeta": {
         "level": "extreme",
@@ -9428,8 +9428,8 @@
       "distMa125": -11.2,
       "distMa200": -13.16,
       "rsi14": 54.2,
-      "volume": 37465317,
-      "volRatio20": 1,
+      "volume": 37730500,
+      "volRatio20": 1.01,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -9503,8 +9503,8 @@
       "distMa125": 13.24,
       "distMa200": 14.96,
       "rsi14": 66.5,
-      "volume": 13984784,
-      "volRatio20": 0.91,
+      "volume": 14068500,
+      "volRatio20": 0.92,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -9578,8 +9578,8 @@
       "distMa125": -9.59,
       "distMa200": -18.57,
       "rsi14": 57.2,
-      "volume": 39270510,
-      "volRatio20": 0.93,
+      "volume": 45936500,
+      "volRatio20": 1.08,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -9653,7 +9653,7 @@
       "distMa125": -1.43,
       "distMa200": -6.41,
       "rsi14": 57.3,
-      "volume": 5010834,
+      "volume": 5011400,
       "volRatio20": 0.91,
       "panicMeta": {
         "level": "extreme",
@@ -9728,8 +9728,8 @@
       "distMa125": 19.33,
       "distMa200": 22.81,
       "rsi14": 60.9,
-      "volume": 10335060,
-      "volRatio20": 0.77,
+      "volume": 11183600,
+      "volRatio20": 0.83,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -9803,7 +9803,7 @@
       "distMa125": 7.77,
       "distMa200": 6.68,
       "rsi14": 68.1,
-      "volume": 18572413,
+      "volume": 18577300,
       "volRatio20": 0.81,
       "panicMeta": {
         "level": "near-high",
@@ -9878,7 +9878,7 @@
       "distMa125": 0.95,
       "distMa200": -2.77,
       "rsi14": 63.5,
-      "volume": 37403668,
+      "volume": 37411000,
       "volRatio20": 0.77,
       "panicMeta": {
         "level": "correction",
@@ -9953,7 +9953,7 @@
       "distMa125": 8.29,
       "distMa200": 4.19,
       "rsi14": 56.4,
-      "volume": 23928705,
+      "volume": 23935500,
       "volRatio20": 0.73,
       "panicMeta": {
         "level": "bear",
@@ -10028,7 +10028,7 @@
       "distMa125": 13.07,
       "distMa200": 17.76,
       "rsi14": 50.4,
-      "volume": 828562,
+      "volume": 829000,
       "volRatio20": 0.63,
       "panicMeta": {
         "level": "pullback",
@@ -10103,7 +10103,7 @@
       "distMa125": -20.61,
       "distMa200": -22.89,
       "rsi14": 65.8,
-      "volume": 5582250,
+      "volume": 5609100,
       "volRatio20": 1.29,
       "panicMeta": {
         "level": "extreme",
@@ -10178,7 +10178,7 @@
       "distMa125": 2.84,
       "distMa200": -13.11,
       "rsi14": 56.3,
-      "volume": 11493406,
+      "volume": 11496700,
       "volRatio20": 0.74,
       "panicMeta": {
         "level": "extreme",
@@ -10253,8 +10253,8 @@
       "distMa125": 57.47,
       "distMa200": 55.43,
       "rsi14": 78,
-      "volume": 19606172,
-      "volRatio20": 1.67,
+      "volume": 19840600,
+      "volRatio20": 1.69,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -10374,7 +10374,7 @@
       "distMa125": -6.04,
       "distMa200": -4.72,
       "rsi14": 44.4,
-      "volume": 3609770,
+      "volume": 3613200,
       "volRatio20": 0.89,
       "panicMeta": {
         "level": "bear",
@@ -10449,8 +10449,8 @@
       "distMa125": 8.74,
       "distMa200": 8.97,
       "rsi14": 59.1,
-      "volume": 33841071,
-      "volRatio20": 1.08,
+      "volume": 34185000,
+      "volRatio20": 1.09,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -10524,7 +10524,7 @@
       "distMa125": -2.93,
       "distMa200": -0.51,
       "rsi14": 54.8,
-      "volume": 11181351,
+      "volume": 11184600,
       "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
@@ -10599,8 +10599,8 @@
       "distMa125": 5.92,
       "distMa200": 7.85,
       "rsi14": 60.7,
-      "volume": 39482080,
-      "volRatio20": 0.9,
+      "volume": 41440100,
+      "volRatio20": 0.95,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -10674,8 +10674,8 @@
       "distMa125": 5.94,
       "distMa200": 3.3,
       "rsi14": 54.6,
-      "volume": 26261861,
-      "volRatio20": 0.72,
+      "volume": 27044200,
+      "volRatio20": 0.74,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -10749,8 +10749,8 @@
       "distMa125": -0.67,
       "distMa200": -0.28,
       "rsi14": 37.2,
-      "volume": 3456137,
-      "volRatio20": 0.73,
+      "volume": 3626300,
+      "volRatio20": 0.76,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -10824,8 +10824,8 @@
       "distMa125": 6.67,
       "distMa200": 2.22,
       "rsi14": 55.2,
-      "volume": 4507629,
-      "volRatio20": 1.03,
+      "volume": 4555500,
+      "volRatio20": 1.04,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -10899,7 +10899,7 @@
       "distMa125": 2.26,
       "distMa200": -1.05,
       "rsi14": 39.8,
-      "volume": 2514516,
+      "volume": 2514700,
       "volRatio20": 0.85,
       "panicMeta": {
         "level": "extreme",
@@ -10974,8 +10974,8 @@
       "distMa125": -12.42,
       "distMa200": -11.96,
       "rsi14": 49,
-      "volume": 4589870,
-      "volRatio20": 0.64,
+      "volume": 4591900,
+      "volRatio20": 0.65,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -11049,8 +11049,8 @@
       "distMa125": -4.17,
       "distMa200": -7.99,
       "rsi14": 47,
-      "volume": 5735999,
-      "volRatio20": 0.74,
+      "volume": 5760900,
+      "volRatio20": 0.75,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -11124,8 +11124,8 @@
       "distMa125": -13.85,
       "distMa200": -15.29,
       "rsi14": 38.2,
-      "volume": 18859599,
-      "volRatio20": 0.84,
+      "volume": 21935400,
+      "volRatio20": 0.96,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -11199,7 +11199,7 @@
       "distMa125": 20.53,
       "distMa200": 30.07,
       "rsi14": 66.9,
-      "volume": 22234523,
+      "volume": 22318600,
       "volRatio20": 1.34,
       "panicMeta": {
         "level": "near-high",
@@ -11262,9 +11262,9 @@
       "change5d": -6.17,
       "change20d": -1.61,
       "high52w": 68.49,
-      "low52w": 31.34,
+      "low52w": 31.33,
       "drawdown52w": -52.71,
-      "rangePos52w": 2.8,
+      "rangePos52w": 2.9,
       "ma20": 34.68,
       "ma50": 36.36,
       "ma125": 38.35,
@@ -11274,7 +11274,7 @@
       "distMa125": -15.53,
       "distMa200": -21.66,
       "rsi14": 38,
-      "volume": 37233985,
+      "volume": 37406800,
       "volRatio20": 1.38,
       "panicMeta": {
         "level": "extreme",
@@ -11349,7 +11349,7 @@
       "distMa125": 0.23,
       "distMa200": 1.71,
       "rsi14": 45.3,
-      "volume": 6552218,
+      "volume": 6555100,
       "volRatio20": 0.8,
       "panicMeta": {
         "level": "pullback",
@@ -11424,7 +11424,7 @@
       "distMa125": 4.91,
       "distMa200": 6.86,
       "rsi14": 47.6,
-      "volume": 13658930,
+      "volume": 13659600,
       "volRatio20": 0.79,
       "panicMeta": {
         "level": "correction",
@@ -11499,8 +11499,8 @@
       "distMa125": 9.72,
       "distMa200": 18.79,
       "rsi14": 54.6,
-      "volume": 2951245,
-      "volRatio20": 0.61,
+      "volume": 3071500,
+      "volRatio20": 0.63,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -11574,7 +11574,7 @@
       "distMa125": -7.68,
       "distMa200": -2.49,
       "rsi14": 53.4,
-      "volume": 2908649,
+      "volume": 2908900,
       "volRatio20": 0.65,
       "panicMeta": {
         "level": "extreme",
@@ -11649,7 +11649,7 @@
       "distMa125": 6.02,
       "distMa200": 8.19,
       "rsi14": 41.1,
-      "volume": 1250326,
+      "volume": 1250300,
       "volRatio20": 0.74,
       "panicMeta": {
         "level": "pullback",
@@ -11724,7 +11724,7 @@
       "distMa125": -2.56,
       "distMa200": -3.51,
       "rsi14": 37.9,
-      "volume": 4203439,
+      "volume": 4203500,
       "volRatio20": 0.63,
       "panicMeta": {
         "level": "correction",
@@ -11799,7 +11799,7 @@
       "distMa125": -4.08,
       "distMa200": -7.54,
       "rsi14": 36.6,
-      "volume": 179285,
+      "volume": 179300,
       "volRatio20": 0.8,
       "panicMeta": {
         "level": "bear",
@@ -11874,8 +11874,8 @@
       "distMa125": 9.69,
       "distMa200": 12.59,
       "rsi14": 65,
-      "volume": 13770072,
-      "volRatio20": 1.31,
+      "volume": 14123500,
+      "volRatio20": 1.34,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -11949,8 +11949,8 @@
       "distMa125": -3.91,
       "distMa200": -4.08,
       "rsi14": 60.5,
-      "volume": 67418823,
-      "volRatio20": 1.14,
+      "volume": 67894500,
+      "volRatio20": 1.15,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -12024,8 +12024,8 @@
       "distMa125": -4.71,
       "distMa200": -7.12,
       "rsi14": 65.1,
-      "volume": 45319616,
-      "volRatio20": 1.37,
+      "volume": 45499300,
+      "volRatio20": 1.38,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -12099,8 +12099,8 @@
       "distMa125": -16.59,
       "distMa200": -25.08,
       "rsi14": 35.3,
-      "volume": 4623845,
-      "volRatio20": 1.11,
+      "volume": 4646900,
+      "volRatio20": 1.12,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -12174,8 +12174,8 @@
       "distMa125": -13.89,
       "distMa200": -19.59,
       "rsi14": 42.6,
-      "volume": 3191038,
-      "volRatio20": 0.68,
+      "volume": 3255400,
+      "volRatio20": 0.69,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -12249,7 +12249,7 @@
       "distMa125": -13.84,
       "distMa200": -13.1,
       "rsi14": 37.2,
-      "volume": 2137782,
+      "volume": 2156500,
       "volRatio20": 0.66,
       "panicMeta": {
         "level": "bear",
@@ -12324,7 +12324,7 @@
       "distMa125": 5.61,
       "distMa200": 5.07,
       "rsi14": 45.2,
-      "volume": 2226486,
+      "volume": 2228200,
       "volRatio20": 1.13,
       "panicMeta": {
         "level": "pullback",
@@ -12399,7 +12399,7 @@
       "distMa125": 18.54,
       "distMa200": 18.28,
       "rsi14": 65.2,
-      "volume": 6378128,
+      "volume": 6379300,
       "volRatio20": 0.77,
       "panicMeta": {
         "level": "correction",
@@ -12474,8 +12474,8 @@
       "distMa125": -19.87,
       "distMa200": -23.47,
       "rsi14": 48.9,
-      "volume": 10314831,
-      "volRatio20": 0.84,
+      "volume": 10336200,
+      "volRatio20": 0.85,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -12549,8 +12549,8 @@
       "distMa125": 5.36,
       "distMa200": 2.37,
       "rsi14": 42.1,
-      "volume": 19126015,
-      "volRatio20": 0.78,
+      "volume": 19210600,
+      "volRatio20": 0.79,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -12624,7 +12624,7 @@
       "distMa125": 5.22,
       "distMa200": 4.5,
       "rsi14": 41.7,
-      "volume": 1872185,
+      "volume": 1883800,
       "volRatio20": 0.74,
       "panicMeta": {
         "level": "pullback",
@@ -12699,7 +12699,7 @@
       "distMa125": 11.65,
       "distMa200": 14.17,
       "rsi14": 54.8,
-      "volume": 6454504,
+      "volume": 6460000,
       "volRatio20": 0.68,
       "panicMeta": {
         "level": "near-high",
@@ -12774,8 +12774,8 @@
       "distMa125": 3.3,
       "distMa200": 8.55,
       "rsi14": 39.9,
-      "volume": 14285614,
-      "volRatio20": 0.69,
+      "volume": 14662500,
+      "volRatio20": 0.71,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -12849,8 +12849,8 @@
       "distMa125": -0.29,
       "distMa200": -4.02,
       "rsi14": 46.6,
-      "volume": 9117046,
-      "volRatio20": 0.93,
+      "volume": 9685700,
+      "volRatio20": 0.99,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -12924,8 +12924,8 @@
       "distMa125": -5.24,
       "distMa200": -1.57,
       "rsi14": 41.6,
-      "volume": 3664612,
-      "volRatio20": 0.56,
+      "volume": 3858200,
+      "volRatio20": 0.59,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -12999,7 +12999,7 @@
       "distMa125": 5.08,
       "distMa200": 6.96,
       "rsi14": 48.6,
-      "volume": 7576608,
+      "volume": 7626800,
       "volRatio20": 0.92,
       "panicMeta": {
         "level": "pullback",
@@ -13074,7 +13074,7 @@
       "distMa125": 2.83,
       "distMa200": 11.02,
       "rsi14": 42,
-      "volume": 4516435,
+      "volume": 4520600,
       "volRatio20": 1.08,
       "panicMeta": {
         "level": "correction",
@@ -13149,7 +13149,7 @@
       "distMa125": -0.09,
       "distMa200": 1.9,
       "rsi14": 36,
-      "volume": 8090939,
+      "volume": 8095300,
       "volRatio20": 0.83,
       "panicMeta": {
         "level": "pullback",
@@ -13224,8 +13224,8 @@
       "distMa125": 1.98,
       "distMa200": 4.29,
       "rsi14": 40.8,
-      "volume": 6192851,
-      "volRatio20": 1.08,
+      "volume": 7832200,
+      "volRatio20": 1.35,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -13299,7 +13299,7 @@
       "distMa125": 6.74,
       "distMa200": 14.07,
       "rsi14": 42.2,
-      "volume": 2274371,
+      "volume": 2274500,
       "volRatio20": 0.62,
       "panicMeta": {
         "level": "correction",
@@ -13374,7 +13374,7 @@
       "distMa125": 8.93,
       "distMa200": 5.35,
       "rsi14": 48.6,
-      "volume": 5146329,
+      "volume": 5149900,
       "volRatio20": 0.7,
       "panicMeta": {
         "level": "correction",
@@ -13449,8 +13449,8 @@
       "distMa125": -4.79,
       "distMa200": -2.88,
       "rsi14": 43.3,
-      "volume": 4927345,
-      "volRatio20": 1.23,
+      "volume": 5100500,
+      "volRatio20": 1.27,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -13524,8 +13524,8 @@
       "distMa125": 0.15,
       "distMa200": -4.37,
       "rsi14": 35.7,
-      "volume": 1943491,
-      "volRatio20": 0.96,
+      "volume": 2006200,
+      "volRatio20": 0.99,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -13599,8 +13599,8 @@
       "distMa125": 9.5,
       "distMa200": 13.27,
       "rsi14": 57.9,
-      "volume": 4260220,
-      "volRatio20": 0.78,
+      "volume": 4294300,
+      "volRatio20": 0.79,
       "panicMeta": {
         "level": "near-high",
         "label": "高位强势区",
@@ -13674,8 +13674,8 @@
       "distMa125": -9.65,
       "distMa200": -6.09,
       "rsi14": 42.6,
-      "volume": 8323296,
-      "volRatio20": 0.97,
+      "volume": 9125500,
+      "volRatio20": 1.05,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -13749,7 +13749,7 @@
       "distMa125": 12.11,
       "distMa200": 20.22,
       "rsi14": 57.6,
-      "volume": 4792252,
+      "volume": 4795700,
       "volRatio20": 0.7,
       "panicMeta": {
         "level": "near-high",
@@ -13824,7 +13824,7 @@
       "distMa125": 11.02,
       "distMa200": 18.1,
       "rsi14": 53.5,
-      "volume": 3032324,
+      "volume": 3032400,
       "volRatio20": 0.98,
       "panicMeta": {
         "level": "near-high",
@@ -13899,7 +13899,7 @@
       "distMa125": -15.79,
       "distMa200": -13.45,
       "rsi14": 46.5,
-      "volume": 39760230,
+      "volume": 39996700,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "extreme",
@@ -13974,7 +13974,7 @@
       "distMa125": -7.04,
       "distMa200": -5.07,
       "rsi14": 46.3,
-      "volume": 13388925,
+      "volume": 13402100,
       "volRatio20": 0.95,
       "panicMeta": {
         "level": "correction",
@@ -14049,8 +14049,8 @@
       "distMa125": -13.67,
       "distMa200": -13.17,
       "rsi14": 48,
-      "volume": 1410875,
-      "volRatio20": 0.58,
+      "volume": 1445200,
+      "volRatio20": 0.59,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -14124,7 +14124,7 @@
       "distMa125": -14.67,
       "distMa200": -13.23,
       "rsi14": 46.2,
-      "volume": 5256234,
+      "volume": 5258600,
       "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
@@ -14199,7 +14199,7 @@
       "distMa125": 0.94,
       "distMa200": 4,
       "rsi14": 48,
-      "volume": 866162,
+      "volume": 866300,
       "volRatio20": 1.13,
       "panicMeta": {
         "level": "correction",
@@ -14274,8 +14274,8 @@
       "distMa125": -7.68,
       "distMa200": -6.6,
       "rsi14": 42.9,
-      "volume": 3285756,
-      "volRatio20": 1.13,
+      "volume": 3905000,
+      "volRatio20": 1.32,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -14349,7 +14349,7 @@
       "distMa125": -13.55,
       "distMa200": -12.74,
       "rsi14": 43.2,
-      "volume": 10455840,
+      "volume": 10470800,
       "volRatio20": 0.83,
       "panicMeta": {
         "level": "extreme",
@@ -14424,8 +14424,8 @@
       "distMa125": -5.03,
       "distMa200": -2.36,
       "rsi14": 55.9,
-      "volume": 7432956,
-      "volRatio20": 0.68,
+      "volume": 9468300,
+      "volRatio20": 0.86,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -14499,7 +14499,7 @@
       "distMa125": 7.45,
       "distMa200": 10.56,
       "rsi14": 54.6,
-      "volume": 1317572,
+      "volume": 1318500,
       "volRatio20": 0.78,
       "panicMeta": {
         "level": "correction",
@@ -14574,8 +14574,8 @@
       "distMa125": 1.67,
       "distMa200": 5.21,
       "rsi14": 45.2,
-      "volume": 2552415,
-      "volRatio20": 0.92,
+      "volume": 2639800,
+      "volRatio20": 0.95,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -14649,8 +14649,8 @@
       "distMa125": 0.84,
       "distMa200": 3.83,
       "rsi14": 40.5,
-      "volume": 1498693,
-      "volRatio20": 0.75,
+      "volume": 1509300,
+      "volRatio20": 0.76,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -14724,7 +14724,7 @@
       "distMa125": -6.48,
       "distMa200": -4.86,
       "rsi14": 49.1,
-      "volume": 3992389,
+      "volume": 3995100,
       "volRatio20": 0.85,
       "panicMeta": {
         "level": "extreme",
@@ -14799,7 +14799,7 @@
       "distMa125": -3.75,
       "distMa200": -3.04,
       "rsi14": 53.2,
-      "volume": 4074184,
+      "volume": 4074900,
       "volRatio20": 0.75,
       "panicMeta": {
         "level": "extreme",
@@ -14874,8 +14874,8 @@
       "distMa125": -0.08,
       "distMa200": 7.17,
       "rsi14": 46.4,
-      "volume": 7318591,
-      "volRatio20": 0.74,
+      "volume": 7426000,
+      "volRatio20": 0.75,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -14949,7 +14949,7 @@
       "distMa125": -6.41,
       "distMa200": -1.3,
       "rsi14": 42.9,
-      "volume": 4221411,
+      "volume": 4222900,
       "volRatio20": 0.7,
       "panicMeta": {
         "level": "correction",
@@ -15024,7 +15024,7 @@
       "distMa125": -36.9,
       "distMa200": -41.34,
       "rsi14": 41.4,
-      "volume": 9026432,
+      "volume": 9068100,
       "volRatio20": 0.85,
       "panicMeta": {
         "level": "extreme",
@@ -15099,7 +15099,7 @@
       "distMa125": -21.76,
       "distMa200": -16.75,
       "rsi14": 52.8,
-      "volume": 15090397,
+      "volume": 15148000,
       "volRatio20": 0.78,
       "panicMeta": {
         "level": "extreme",
@@ -15174,7 +15174,7 @@
       "distMa125": -19.61,
       "distMa200": -20.84,
       "rsi14": 45.9,
-      "volume": 49368267,
+      "volume": 49570100,
       "volRatio20": 0.91,
       "panicMeta": {
         "level": "extreme",
@@ -15249,8 +15249,8 @@
       "distMa125": 5.26,
       "distMa200": 14,
       "rsi14": 37.9,
-      "volume": 3047438,
-      "volRatio20": 0.97,
+      "volume": 3278000,
+      "volRatio20": 1.04,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -15324,7 +15324,7 @@
       "distMa125": -11.03,
       "distMa200": -7,
       "rsi14": 43.3,
-      "volume": 5718182,
+      "volume": 5722800,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "bear",
@@ -15399,7 +15399,7 @@
       "distMa125": -3.78,
       "distMa200": 0.62,
       "rsi14": 36.4,
-      "volume": 5768049,
+      "volume": 5774200,
       "volRatio20": 0.68,
       "panicMeta": {
         "level": "correction",
@@ -15474,8 +15474,8 @@
       "distMa125": 6.56,
       "distMa200": 15.63,
       "rsi14": 49.5,
-      "volume": 4276523,
-      "volRatio20": 0.69,
+      "volume": 5301500,
+      "volRatio20": 0.84,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -15549,7 +15549,7 @@
       "distMa125": -2.81,
       "distMa200": 3.75,
       "rsi14": 41,
-      "volume": 6468334,
+      "volume": 6479700,
       "volRatio20": 0.53,
       "panicMeta": {
         "level": "correction",
@@ -15624,7 +15624,7 @@
       "distMa125": 13.81,
       "distMa200": 25.29,
       "rsi14": 59.8,
-      "volume": 1514737,
+      "volume": 1515200,
       "volRatio20": 0.8,
       "panicMeta": {
         "level": "near-high",
@@ -15699,8 +15699,8 @@
       "distMa125": 1.31,
       "distMa200": 4.87,
       "rsi14": 51.2,
-      "volume": 6776160,
-      "volRatio20": 0.91,
+      "volume": 9382200,
+      "volRatio20": 1.24,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -15774,7 +15774,7 @@
       "distMa125": 6.61,
       "distMa200": 2.4,
       "rsi14": 55.2,
-      "volume": 1977489,
+      "volume": 1978200,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "extreme",
@@ -15849,7 +15849,7 @@
       "distMa125": 10.8,
       "distMa200": 17.43,
       "rsi14": 60.6,
-      "volume": 3546417,
+      "volume": 3561700,
       "volRatio20": 1.09,
       "panicMeta": {
         "level": "near-high",
@@ -15924,7 +15924,7 @@
       "distMa125": 11.45,
       "distMa200": 19.6,
       "rsi14": 51.8,
-      "volume": 2196868,
+      "volume": 2198400,
       "volRatio20": 0.71,
       "panicMeta": {
         "level": "near-high",
@@ -15999,7 +15999,7 @@
       "distMa125": -4.85,
       "distMa200": -3.61,
       "rsi14": 34.3,
-      "volume": 41378322,
+      "volume": 41415600,
       "volRatio20": 1.06,
       "panicMeta": {
         "level": "correction",
@@ -16074,8 +16074,8 @@
       "distMa125": -6.12,
       "distMa200": -7.21,
       "rsi14": 37.7,
-      "volume": 2660917,
-      "volRatio20": 1,
+      "volume": 2884600,
+      "volRatio20": 1.07,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -16149,7 +16149,7 @@
       "distMa125": 0.81,
       "distMa200": -9.03,
       "rsi14": 56.3,
-      "volume": 15093596,
+      "volume": 15123900,
       "volRatio20": 0.97,
       "panicMeta": {
         "level": "extreme",
@@ -16224,7 +16224,7 @@
       "distMa125": 1.09,
       "distMa200": 6.81,
       "rsi14": 46.8,
-      "volume": 1122716,
+      "volume": 1123200,
       "volRatio20": 0.77,
       "panicMeta": {
         "level": "pullback",
@@ -16299,7 +16299,7 @@
       "distMa125": 25.67,
       "distMa200": 32.95,
       "rsi14": 62,
-      "volume": 575082,
+      "volume": 575200,
       "volRatio20": 0.65,
       "panicMeta": {
         "level": "near-high",
@@ -16374,8 +16374,8 @@
       "distMa125": 3.72,
       "distMa200": 8,
       "rsi14": 34.3,
-      "volume": 5690749,
-      "volRatio20": 0.69,
+      "volume": 5759100,
+      "volRatio20": 0.7,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -16449,7 +16449,7 @@
       "distMa125": -9.79,
       "distMa200": -7.56,
       "rsi14": 38.1,
-      "volume": 14478054,
+      "volume": 14480000,
       "volRatio20": 0.91,
       "panicMeta": {
         "level": "correction",
@@ -16524,7 +16524,7 @@
       "distMa125": 53.21,
       "distMa200": 105.76,
       "rsi14": 55.6,
-      "volume": 8412029,
+      "volume": 8423100,
       "volRatio20": 0.78,
       "panicMeta": {
         "level": "correction",
@@ -16601,8 +16601,8 @@
       "distMa125": 6.99,
       "distMa200": null,
       "rsi14": 59.9,
-      "volume": 95728785,
-      "volRatio20": 0.83,
+      "volume": 96906700,
+      "volRatio20": 0.84,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -16676,8 +16676,8 @@
       "distMa125": 4.16,
       "distMa200": 7.62,
       "rsi14": 59.3,
-      "volume": 4754794,
-      "volRatio20": 1.02,
+      "volume": 5516300,
+      "volRatio20": 1.17,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -16751,7 +16751,7 @@
       "distMa125": 2.66,
       "distMa200": 5.29,
       "rsi14": 58,
-      "volume": 3564082,
+      "volume": 3566100,
       "volRatio20": 0.86,
       "panicMeta": {
         "level": "pullback",
@@ -16826,8 +16826,8 @@
       "distMa125": -23.4,
       "distMa200": -25.97,
       "rsi14": 51.7,
-      "volume": 2338632,
-      "volRatio20": 0.68,
+      "volume": 2384500,
+      "volRatio20": 0.69,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -16901,7 +16901,7 @@
       "distMa125": 3.21,
       "distMa200": 1.04,
       "rsi14": 54.6,
-      "volume": 1714749,
+      "volume": 1741100,
       "volRatio20": 0.61,
       "panicMeta": {
         "level": "correction",
@@ -16976,7 +16976,7 @@
       "distMa125": -2.74,
       "distMa200": 1.61,
       "rsi14": 41,
-      "volume": 2759638,
+      "volume": 2759800,
       "volRatio20": 0.9,
       "panicMeta": {
         "level": "correction",
@@ -17051,7 +17051,7 @@
       "distMa125": -14.2,
       "distMa200": -14.19,
       "rsi14": 50.1,
-      "volume": 2021324,
+      "volume": 2022200,
       "volRatio20": 0.69,
       "panicMeta": {
         "level": "extreme",
@@ -17126,7 +17126,7 @@
       "distMa125": 8.3,
       "distMa200": 8.29,
       "rsi14": 54.4,
-      "volume": 885736,
+      "volume": 886100,
       "volRatio20": 0.75,
       "panicMeta": {
         "level": "correction",
@@ -17201,8 +17201,8 @@
       "distMa125": -17.68,
       "distMa200": -21.12,
       "rsi14": 47.1,
-      "volume": 8690841,
-      "volRatio20": 1.07,
+      "volume": 8707800,
+      "volRatio20": 1.08,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -17276,7 +17276,7 @@
       "distMa125": -2.35,
       "distMa200": 1.58,
       "rsi14": 45.4,
-      "volume": 847263,
+      "volume": 847400,
       "volRatio20": 0.65,
       "panicMeta": {
         "level": "correction",
@@ -17351,7 +17351,7 @@
       "distMa125": 6.24,
       "distMa200": 7.55,
       "rsi14": 54.3,
-      "volume": 4524329,
+      "volume": 4525400,
       "volRatio20": 0.86,
       "panicMeta": {
         "level": "pullback",
@@ -17426,7 +17426,7 @@
       "distMa125": -2.47,
       "distMa200": -2.08,
       "rsi14": 46.7,
-      "volume": 1198625,
+      "volume": 1198800,
       "volRatio20": 0.89,
       "panicMeta": {
         "level": "correction",
@@ -17501,7 +17501,7 @@
       "distMa125": 5.44,
       "distMa200": 0.3,
       "rsi14": 54.6,
-      "volume": 803692,
+      "volume": 803900,
       "volRatio20": 1.01,
       "panicMeta": {
         "level": "extreme",
@@ -17576,8 +17576,8 @@
       "distMa125": 3.11,
       "distMa200": 5.22,
       "rsi14": 58.3,
-      "volume": 846528,
-      "volRatio20": 0.76,
+      "volume": 1335900,
+      "volRatio20": 1.18,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -17651,7 +17651,7 @@
       "distMa125": -11.31,
       "distMa200": -12.04,
       "rsi14": 43.1,
-      "volume": 1771853,
+      "volume": 1771900,
       "volRatio20": 1.2,
       "panicMeta": {
         "level": "bear",
@@ -17726,8 +17726,8 @@
       "distMa125": 4.24,
       "distMa200": 3.07,
       "rsi14": 58.4,
-      "volume": 965011,
-      "volRatio20": 0.62,
+      "volume": 1243600,
+      "volRatio20": 0.79,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -17801,8 +17801,8 @@
       "distMa125": -7.46,
       "distMa200": -19.74,
       "rsi14": 57.5,
-      "volume": 28119190,
-      "volRatio20": 1.63,
+      "volume": 28308300,
+      "volRatio20": 1.64,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -17876,7 +17876,7 @@
       "distMa125": -4.33,
       "distMa200": -1.44,
       "rsi14": 70.3,
-      "volume": 1412587,
+      "volume": 1415600,
       "volRatio20": 0.91,
       "panicMeta": {
         "level": "extreme",
@@ -17951,7 +17951,7 @@
       "distMa125": -2.85,
       "distMa200": -1.05,
       "rsi14": 44.8,
-      "volume": 13434646,
+      "volume": 13446700,
       "volRatio20": 0.89,
       "panicMeta": {
         "level": "correction",
@@ -18026,8 +18026,8 @@
       "distMa125": 0.21,
       "distMa200": 2.77,
       "rsi14": 46.4,
-      "volume": 6433054,
-      "volRatio20": 0.76,
+      "volume": 6577500,
+      "volRatio20": 0.77,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -18101,7 +18101,7 @@
       "distMa125": 2.16,
       "distMa200": 4.83,
       "rsi14": 48,
-      "volume": 7144870,
+      "volume": 7157700,
       "volRatio20": 1,
       "panicMeta": {
         "level": "correction",
@@ -18176,8 +18176,8 @@
       "distMa125": -8.88,
       "distMa200": -10.6,
       "rsi14": 45.8,
-      "volume": 8767664,
-      "volRatio20": 0.8,
+      "volume": 10326600,
+      "volRatio20": 0.94,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -18251,7 +18251,7 @@
       "distMa125": -10.41,
       "distMa200": -10.97,
       "rsi14": 40,
-      "volume": 7532673,
+      "volume": 7585500,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "bear",
@@ -18326,7 +18326,7 @@
       "distMa125": -1.61,
       "distMa200": 0.68,
       "rsi14": 45.8,
-      "volume": 2928117,
+      "volume": 2928600,
       "volRatio20": 0.71,
       "panicMeta": {
         "level": "correction",
@@ -18401,7 +18401,7 @@
       "distMa125": -1.84,
       "distMa200": -4.86,
       "rsi14": 45.5,
-      "volume": 8449788,
+      "volume": 8451700,
       "volRatio20": 0.78,
       "panicMeta": {
         "level": "correction",
@@ -18476,7 +18476,7 @@
       "distMa125": -11.03,
       "distMa200": -12.96,
       "rsi14": 56.8,
-      "volume": 2167617,
+      "volume": 2185300,
       "volRatio20": 0.6,
       "panicMeta": {
         "level": "extreme",
@@ -18551,8 +18551,8 @@
       "distMa125": 6.22,
       "distMa200": 2.85,
       "rsi14": 62.7,
-      "volume": 3075124,
-      "volRatio20": 0.72,
+      "volume": 3174000,
+      "volRatio20": 0.74,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -18626,7 +18626,7 @@
       "distMa125": 4.02,
       "distMa200": 0.82,
       "rsi14": 65.3,
-      "volume": 8865520,
+      "volume": 8877600,
       "volRatio20": 1.81,
       "panicMeta": {
         "level": "correction",
@@ -18701,8 +18701,8 @@
       "distMa125": 0.54,
       "distMa200": -0.62,
       "rsi14": 44.6,
-      "volume": 4706951,
-      "volRatio20": 0.73,
+      "volume": 5000400,
+      "volRatio20": 0.78,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -18776,7 +18776,7 @@
       "distMa125": 1.28,
       "distMa200": 0.38,
       "rsi14": 40.8,
-      "volume": 3659393,
+      "volume": 3659500,
       "volRatio20": 0.82,
       "panicMeta": {
         "level": "pullback",
@@ -18851,8 +18851,8 @@
       "distMa125": 0.17,
       "distMa200": 0,
       "rsi14": 43.9,
-      "volume": 1881413,
-      "volRatio20": 0.81,
+      "volume": 1890800,
+      "volRatio20": 0.82,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -18926,7 +18926,7 @@
       "distMa125": -19.63,
       "distMa200": -18.99,
       "rsi14": 45.6,
-      "volume": 10374111,
+      "volume": 10419500,
       "volRatio20": 0.71,
       "panicMeta": {
         "level": "extreme",
@@ -19001,8 +19001,8 @@
       "distMa125": -3.93,
       "distMa200": -3.3,
       "rsi14": 47.9,
-      "volume": 4786611,
-      "volRatio20": 0.67,
+      "volume": 5047300,
+      "volRatio20": 0.7,
       "panicMeta": {
         "level": "bear",
         "label": "技术熊市区",
@@ -19076,7 +19076,7 @@
       "distMa125": 12.22,
       "distMa200": 11.58,
       "rsi14": 68,
-      "volume": 3269712,
+      "volume": 3269800,
       "volRatio20": 1.16,
       "panicMeta": {
         "level": "near-high",
@@ -19123,7 +19123,7 @@
     "score": 40.1,
     "rating": "fear",
     "ratingZh": "恐慌",
-    "timestamp": "2026-12-21T21:19:02+00:00",
+    "timestamp": "2026-12-21T23:59:53+00:00",
     "previousClose": 38.6,
     "previous1Week": 25.8,
     "previous1Month": 18.6,
@@ -19371,32 +19371,32 @@
       },
       {
         "date": "2026-10-26",
-        "score": 29.8,
-        "rating": "fear"
+        "score": 21,
+        "rating": "extreme fear"
       },
       {
         "date": "2026-10-27",
-        "score": 32.9,
+        "score": 31.2,
         "rating": "fear"
       },
       {
         "date": "2026-10-28",
-        "score": 34.4,
+        "score": 34.1,
         "rating": "fear"
       },
       {
         "date": "2026-10-29",
-        "score": 30.8,
+        "score": 30.3,
         "rating": "fear"
       },
       {
         "date": "2026-10-30",
-        "score": 26.3,
+        "score": 27.7,
         "rating": "fear"
       },
       {
         "date": "2026-11-02",
-        "score": 19.4,
+        "score": 19.5,
         "rating": "extreme fear"
       },
       {
@@ -19406,7 +19406,7 @@
       },
       {
         "date": "2026-11-04",
-        "score": 34.2,
+        "score": 34.3,
         "rating": "fear"
       },
       {
@@ -19421,22 +19421,22 @@
       },
       {
         "date": "2026-11-09",
-        "score": 31.5,
+        "score": 31.6,
         "rating": "fear"
       },
       {
         "date": "2026-11-10",
-        "score": 37.4,
+        "score": 37.5,
         "rating": "fear"
       },
       {
         "date": "2026-11-11",
-        "score": 35.9,
+        "score": 36,
         "rating": "fear"
       },
       {
         "date": "2026-11-12",
-        "score": 40.3,
+        "score": 40.5,
         "rating": "fear"
       },
       {
@@ -19456,12 +19456,12 @@
       },
       {
         "date": "2026-11-18",
-        "score": 29.9,
+        "score": 30,
         "rating": "fear"
       },
       {
         "date": "2026-11-19",
-        "score": 15.9,
+        "score": 16,
         "rating": "extreme fear"
       },
       {
@@ -19496,12 +19496,12 @@
       },
       {
         "date": "2026-11-30",
-        "score": 30,
+        "score": 30.1,
         "rating": "fear"
       },
       {
         "date": "2026-12-01",
-        "score": 32.5,
+        "score": 32.4,
         "rating": "fear"
       },
       {
@@ -19511,7 +19511,7 @@
       },
       {
         "date": "2026-12-03",
-        "score": 41.9,
+        "score": 42,
         "rating": "fear"
       },
       {
@@ -19521,7 +19521,7 @@
       },
       {
         "date": "2026-12-07",
-        "score": 31.3,
+        "score": 31.4,
         "rating": "fear"
       },
       {
@@ -19536,12 +19536,12 @@
       },
       {
         "date": "2026-12-10",
-        "score": 24.5,
+        "score": 24.6,
         "rating": "extreme fear"
       },
       {
         "date": "2026-12-11",
-        "score": 27.8,
+        "score": 27.9,
         "rating": "fear"
       },
       {
@@ -19556,7 +19556,7 @@
       },
       {
         "date": "2026-12-16",
-        "score": 28.2,
+        "score": 28.3,
         "rating": "fear"
       },
       {
@@ -19624,7 +19624,7 @@
         "score": 50,
         "rating": "neutral",
         "ratingZh": "中性",
-        "latestValue": 17.01
+        "latestValue": 17
       },
       {
         "key": "junk_bond_demand",
@@ -19710,33 +19710,283 @@
     ],
     "items": [
       {
-        "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
-        "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-        "description": "The moves kicked off a holiday-shortened trading week after all the major averages rallied in the final three days of last week.",
+        "title": "Stock futures tick higher as investors assess the tech rally&apos;s staying power: Live updates",
+        "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+        "description": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025.",
         "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T21:20:45.000Z",
+        "publishedAt": "2026-12-22T02:55:09.000Z",
+        "date": "2026-12-22",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+        "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+        "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T02:53:49.000Z",
+        "date": "2026-12-22",
+        "category": "消费与地缘",
+        "tickers": [],
+        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
+      },
+      {
+        "title": "Trump says Democrats gave Iran a &apos;Hope Certificate&apos; after Senate defense bill vote",
+        "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+        "description": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T02:52:26.000Z",
+        "date": "2026-12-22",
+        "category": "消费与地缘",
+        "tickers": [],
+        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
+      },
+      {
+        "title": "China&apos;s record-low bond yields are stoking worries of a Japan-style stagnation",
+        "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "description": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T02:48:32.000Z",
+        "date": "2026-12-22",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "Kevin Durant &apos;shocked and saddened&apos; after Nike terminates lifetime deal",
+        "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+        "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T02:43:08.000Z",
+        "date": "2026-12-22",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "The price of risk: Insurers&apos; 2027 outlook amid hurricanes, war and El Niño",
+        "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+        "description": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T01:14:14.000Z",
+        "date": "2026-12-22",
+        "category": "消费与地缘",
+        "tickers": [],
+        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
+      },
+      {
+        "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+        "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+        "description": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+        "source": "CNBC 金融",
+        "publishedAt": "2026-12-22T01:08:17.000Z",
+        "date": "2026-12-22",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "S&P 500 Today: Index Closes Up 1.46% at 7,301.33, Capping Its Best Three-Day Run Since April 2025 - BBN Times",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPejN1cVB0UW90cTl6alZtb0lrY0JpenRzX1h3ZlNmY2NlMlQwbmxtVG5rdVRwOGRkM3hDMjJjczJEZGx5MF9mZEEwYnJHTE5zdGhGVjRqWmZDQXlQU2traE1FUzZmMkpKWlI0MmZWQXFhTUdxNmQtNkRxMGt5NHJrWDE5TldXbFBDWVM2UUpIQ1BFRi1raEJOSV9MWkE1S2F4QnJSSkM0bTZXY0V0SW1vOTBRQm1Hc05sU0JUblU1WUdUa0twUXZ5UjlWd3ZGczA?oc=5",
+        "description": "S&P 500 Today: Index Closes Up 1.46% at 7,301.33, Capping Its Best Three-Day Run Since April 2025 &nbsp;&nbsp; BBN Times",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-22T00:33:59.000Z",
+        "date": "2026-12-22",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "description": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T00:32:05.000Z",
+        "date": "2026-12-22",
+        "category": "AI与前沿科技",
+        "tickers": [
+          "AMZN"
+        ],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+        "link": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+        "description": "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
+        "source": "CNBC 科技",
+        "publishedAt": "2026-12-22T00:12:34.000Z",
+        "date": "2026-12-22",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Tuesday&apos;s big stock stories: What’s likely to move the market in the next trading session",
+        "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+        "description": "The S&P 500 closed higher for a fourth straight session on Monday as the tech sector extended its winning run.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-21T23:33:10.000Z",
         "date": "2026-12-21",
         "category": "市场综合",
         "tickers": [],
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-        "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-        "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+        "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+        "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+        "description": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
         "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T21:13:10.000Z",
+        "publishedAt": "2026-12-21T23:25:01.000Z",
+        "date": "2026-12-21",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+        "description": "Wall Street and oil gain as investors eye AI, inflation risks &nbsp;&nbsp; Reuters",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T23:16:37.000Z",
+        "date": "2026-12-21",
+        "category": "宏观与美联储",
+        "tickers": [],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
+      },
+      {
+        "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+        "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+        "description": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+        "source": "CNBC 科技",
+        "publishedAt": "2026-12-21T22:51:35.000Z",
+        "date": "2026-12-21",
+        "category": "AI与前沿科技",
+        "tickers": [
+          "ANT"
+        ],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
+        "description": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% &nbsp;&nbsp; 조선일보",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T22:41:37.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "SpaceX launches Starship in bid for first full rocket recovery",
+        "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+        "description": "SpaceX launched its giant Starship rocket, aiming to pull off an unprecedented feat by returning both stages of the spacecraft to their launch site.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-21T22:25:09.000Z",
+        "date": "2026-12-21",
+        "category": "AI与前沿科技",
+        "tickers": [
+          "SPCX"
+        ],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’ - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSTk4bGplWW8tYkxRVGVaVE9Na2ZGX295eDd3MkdxaTN6Y2JDTWFYcU9fMldMWENxVTlPVzlybzRJdWNiakZVZ3JIVHVPbkNzbTRnX3dKa3dfTnVfNzloaFh5enJPNzN6dE5MXzJtUkVtN0NuTFRjV09DQ0JyMmN3dTlsb1gzVEsxUnVrd2V4RjNxSWtSS2lZLThVdUhfYk11REpvaVRRQXozZU1LTklZdEI3cUN2NXlQWW5JWmk4RkQyUVJvUWFoSnNUUUNZN2F0WUp0R0FyeTNINFIyUTVha0ZsNWVJUjFW?oc=5",
+        "description": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’ &nbsp;&nbsp; TradingView",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T22:17:20.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-21T22:08:11.000Z",
+        "date": "2026-12-21",
+        "category": "AI与前沿科技",
+        "tickers": [
+          "NVDA"
+        ],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "Christmas tree indicator points to cautious consumer spending",
+        "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+        "description": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-21T21:47:30.000Z",
         "date": "2026-12-21",
         "category": "消费与地缘",
         "tickers": [],
         "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
       },
       {
-        "title": "S&P 500 rises and eats into December loss - Business Post",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWtua1JVSThfSFBEeXhZZVcxSTFLZVA4cGJPRmgzeURuMWZERHk2dm4wZ2k4SzlhUFpZd2g5ckRjdUVjcGpQTEJKb25QVzZKdjJqRmN2NW5jYWdPd2pOTG5qRG9ObFAyNzJROHpiS1N2bGZXbGVsSlBrODlhcm04TkFlTQ?oc=5",
-        "description": "S&P 500 rises and eats into December loss &nbsp;&nbsp; Business Post",
+        "title": "S&P 500 Closes 0.66% Higher at 7,349.16 on AI Strength - AD HOC NEWS",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFNydlFWYXVCRnpVSHJpemJ5TXZFSHZoQ3N0N0paTDFxVjJFVTFUMHRweXgyb0Q4V2phZ0Vnck9CNmpyWXc5STFqZzRLeXBqLXQzYmEySVZrdFQ3XzNwNURuemRlZVZOR2doWHZDeS1KWl90cll4QmZkMTd0NTRobEhNVDJ2blRXTlVMUUxPOHNGTnowUDc5U2diZm5WNFhBLXZ0SkpDMXptd21BbHZnSHVoNjhPaWNNUmNyRW9LcjFhdEdoNkE?oc=5",
+        "description": "S&P 500 Closes 0.66% Higher at 7,349.16 on AI Strength &nbsp;&nbsp; AD HOC NEWS",
         "source": "Google News 美股",
-        "publishedAt": "2026-12-21T21:11:15.000Z",
+        "publishedAt": "2026-12-21T21:45:38.000Z",
+        "date": "2026-12-21",
+        "category": "AI与前沿科技",
+        "tickers": [],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "5% yields no barrier as Big Tech drives S&P 500 to two-week high - www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmwtUzlNU0VxRmJ0Vm9TMG9iRVdnQ2dmR1N4R2JiV1dOMU9ZbXRMRWp2TndyYlczRExVNmdvWDhIaURoX0JUOHZFTEFWaFRTel9DaFMyT0VkMmx0MllzNGlPaWxVUi1YS0NaTllBc1BERHVlaUZOZ1pCWTZjQ3poWEZNRkFNaUZHakZrVXZWb3VEWmpmekdaR2p2MFFlS1FvOGcxdk5iXzl0UnNYYkRhZE9pRXduNURDRGtQRVFOTHNaQQ?oc=5",
+        "description": "5% yields no barrier as Big Tech drives S&P 500 to two-week high &nbsp;&nbsp; www.tmgm.com",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T21:43:24.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Big Tech lifts S&P 500 to a two-week high despite 5% yields - www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEw3dWNUTW9BRTk4czFBb19Bd2tHSFBiOGZrWDNTY3FWNlktNGQ1ZEh2OUxLLV94WEx6Ym5nYjZRQ29BMDFOOTcyVjZCWDBkT1diZnRheHZ3RG1RUjNYZENfY1kzN2ZMMkpfdlZNdFdHUkhmYlZQUE1GMUx5Ri1qdXZzeS1iV1Q0RU1CMTVrbmoyR0hxNGREWjEyZmlLZXE5SXBIZHZFQUN1UEItdUhGRTBxeGpiM04xV09pbUEzRVZPVzNC?oc=5",
+        "description": "Big Tech lifts S&P 500 to a two-week high despite 5% yields &nbsp;&nbsp; www.tmgm.com",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T21:41:22.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Big Tech lifts S&P 500 to a two-week high despite 5% yields - FXStreet",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1RZbW9RdWZqZlAxMmhwaUFnQlFPb3dmcTZVM0s4TFpNZUVBMkx4VHQ1aWpWUWZ1amJpRjhiZXdqSUNfcVpESld5WHh3Y2ptTDUxSV9PeDQwbmVvUGFaVHZoTFpRZ3dqenRQSWpTZVg4M3VRdlozcUI5ZkF5VFBEMVd6c3BJUUlTRENlM1YtYVY4RUdEMXBkZ2JuUkNxdFFERGc?oc=5",
+        "description": "Big Tech lifts S&P 500 to a two-week high despite 5% yields &nbsp;&nbsp; FXStreet",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T21:36:51.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "S&P 500 rises for fourth session as tech stocks lead holiday week rally - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSGxtWks0anBOaDdkakxlY1JPRllUejRaZkZ5QV9UcEhycVM2SnFUUzVoVFlLQVhIcm1qQnh3NkY4X1djUlIwRFVKcXNjN2F2Tllwbm5acjZCd1lLZHRPbmtuaWNHSGxtYU4tM1pWNFdlVC11TmJXZjFpbFd1WWgzVUdSc0F6cGt6Z3kweTEtV3lOVEFxTVVDcl9rcDYtc2dQOFY2MjNvUHplQk5POWlRUF9iNnZWSXdRMzlpRFdyU1FSR1ZvUUtn?oc=5",
+        "description": "S&P 500 rises for fourth session as tech stocks lead holiday week rally &nbsp;&nbsp; TradingView",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T21:23:05.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+        "description": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap &nbsp;&nbsp; Bloomberg.com",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T21:14:21.000Z",
         "date": "2026-12-21",
         "category": "市场综合",
         "tickers": [],
@@ -19789,19 +20039,6 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-        "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-        "description": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T20:57:21.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "ANT"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
         "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
         "link": "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html",
         "description": "The lawsuit seeks a court order ending DraftKings' operation of daily fantasy sports games in California as well as financial penalties, restitution and more.",
@@ -19827,7 +20064,7 @@
         "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here&apos;s his holiday letter to employees",
         "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
         "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-        "source": "CNBC 要闻",
+        "source": "CNBC 科技",
         "publishedAt": "2026-12-21T20:09:14.000Z",
         "date": "2026-12-21",
         "category": "AI与前沿科技",
@@ -19857,30 +20094,6 @@
         "category": "AI与前沿科技",
         "tickers": [
           "AMZN"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Christmas tree indicator points to cautious consumer spending",
-        "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-        "description": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T20:02:08.000Z",
-        "date": "2026-12-21",
-        "category": "消费与地缘",
-        "tickers": [],
-        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
-      },
-      {
-        "title": "AI chip export control bills up for House vote in Nvidia scandal&apos;s wake",
-        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-        "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T19:56:26.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "NVDA"
         ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       },
@@ -19973,21 +20186,10 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Wall Street higher as investors eye AI, inflation risks - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-        "description": "Wall Street higher as investors eye AI, inflation risks &nbsp;&nbsp; Reuters",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T18:51:56.000Z",
-        "date": "2026-12-21",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
         "title": "Timothée Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
         "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
         "description": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-        "source": "CNBC 科技",
+        "source": "CNBC 要闻",
         "publishedAt": "2026-12-21T18:45:08.000Z",
         "date": "2026-12-21",
         "category": "AI与前沿科技",
@@ -20006,17 +20208,6 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Dow and S&P 500 Rise as Christmas Trading Week Begins - Peradaban.id",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12eUdDTzR5XzRSVVBqR2M4TFNnbkEyQVd4bXZFdE5sckczTmp1Y1lFbG9HU2ItRlpBX21rZlI1cEZpTnZpTzZVM1BYQXIwLXZWaUY2NlJKRkxQd3lHVGUtcw?oc=5",
-        "description": "Dow and S&P 500 Rise as Christmas Trading Week Begins &nbsp;&nbsp; Peradaban.id",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T18:28:00.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
         "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
         "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
         "description": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
@@ -20028,203 +20219,6 @@
           "JPM"
         ],
         "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
-      },
-      {
-        "title": "Stock Market Today: S&P 500, Nasdaq Extend Rally Ahead of Inflation Data - Coinpaper",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5",
-        "description": "Stock Market Today: S&P 500, Nasdaq Extend Rally Ahead of Inflation Data &nbsp;&nbsp; Coinpaper",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T17:57:23.000Z",
-        "date": "2026-12-21",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
-        "title": "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-        "link": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
-        "description": "Auction houses posted record sales this year, as a surge in millionaires and billionaires boosted demand for everything from whisky to dinosaur fossils.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T17:51:04.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
-        "link": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
-        "description": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T17:34:35.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "ANT"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "S&P 500's Rare Three-Day Surge: 10 Charts Show Hope, and Reasons for Caution - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2cG1Wb2hzWHBzNDd2Um8yNDZ1X3haNjdWNEdrZDZIbkl4ckNwSVdlRVgxV3YzOXJMTEFsSVB2eFk2eDNZQ0F6czl5TXZIUzF2N3FTcENYVmttb0FHN2QwamJCRWpXSlEwNTJfNi1hdi04cEpNcnc?oc=5",
-        "description": "S&P 500's Rare Three-Day Surge: 10 Charts Show Hope, and Reasons for Caution &nbsp;&nbsp; BigGo Finance",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T17:25:00.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Why is the US stock market rising today? 5 reasons Wall Street rallies before Christmas as Dow, S&P 500 an - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNeVVNSHM1VFBhcEtOOVlvZ0ZhdGY1VWJ2YTRJajFwZ1pyX21GZ2l4WS1WNTBxWjNwSmtOLXJmN1FCX0JFZkdzdUhxMmZwR1pLMkY4RDNpbjNNS0lkanItYnRDT3hvVEVZOHN6U3hOOEVZTWZ2TmpkVGNqTnIyZ3BXeVU3VTNoZDZ4RHljdi14MWpHNW9ZMnMxSmRfU3R4ZEt0OWhYdHhPcXlfT3RNejVtZkxiZjRreGhYdTBlc0ZBWm94ZWY5NF83Vi1XTVFFWlR6YzE4LS1QMDkwc2owcm1nZUE4dE1iYTNuWXlhUmxkS29INzBHTUlEc2otVXJkeEpseXppanNEbjl4NmprWU9xWTA1eWRuSXhSV0N4V0c3NUFYUDdCeTVWX1lGYTdTSTdTR2s1NlNhTFdwSWdH0gHCAkFVX3lxTE0zR1hjb0JWT0NrNVVQWkJXTllCWTc4R0J0SEhUeUhzUFRsWkpsM2ppNy1Pa0pwM25aRmNBRFNzVmRCYTlpaEl2RnpOVGFfSFFBVTd0bjcwUHA1anpxRkxxZTRaZXhsdlI2akg1aFpjUG03UW55X2tHa1A0d21rRjRZMUpZcjZSX3g4b01pbnpKVVVjU2xDSlJfb0FaM0R5OFg3RFVycFd2UmlJblBlb2JJSDJuZmM5RDZLNnllSGcyZGl6TXFtNE92UUpGYk03MERaOUt2SVhwRmxweXg2S2dRb3RiZks4NmVkejBQbFhUVzFQbmh0NEhqYmRudTFnS1plTXZhWFItbTdNSE9fSTk1VFFlZEFBNnBBVDV2UkJFMTM4aHp6SjdvRVZoRUswTE91cWFKbHQ4RVRPSGM1ZWdwc2c?oc=5",
-        "description": "Why is the US stock market rising today? 5 reasons Wall Street rallies before Christmas as Dow, S&P 500 an &nbsp;&nbsp; The Economic Times",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T17:00:32.000Z",
-        "date": "2026-12-21",
-        "category": "金融与债市",
-        "tickers": [],
-        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
-      },
-      {
-        "title": "US stocks climb as megacap rally offsets chip weakness, S&P 500 hits multi week high - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1NuOVhaUzlJRFFaQk1yRzZYcnM2VDBpcDItUmllYTRjSnlrSU9haVc0aHVPY2t1SF81UDJRNUNEemdkTHRicUtLSFFudE9uWXQ3dHBNclB2NFNEaFNyY2VYY0lYb2hELVcxRkNaa0Q1YWRFTUZIbDRpYl9FbzJKQjdrSjBaUHNIbm9SVEFBaE81dGdXTlpWUElyT1pLdEpoRjEyU1ZLVjhRZ1FrdkZrUGFvMWdZWnhSUjdFUWRrdi1xM0RmZTA0OGxIWGtFSFhkdE1OTV9wdWVnOERhel9lbk1xeUhjVmlWVGlMMXFHQTc2alVGdi1hVGhsSHZ1b3M2SHfSAYcCQVVfeXFMT0k5bnpFTGhxWmozc0RncmhmYUhYTzRjUHJzR29CYk5lRWtjalZVTEQ0OEtZN0RvVHpJVmFURmVCX1hGTi1IS2VNVmw4c2VkVXhvMGZIRGdRSDlpbzQ2YXBBMnpNcTVWelBSWmxzNHNCdVlHVGVFQVBvRDNPWUdPWHR5VUlmVnp2TUZ2dE9Zc1JLTTRmM0NZYjVNYVNXYUlHM2tSQWpTbW1qM1FMaEJwUEVkTmpOVVFsMVJxQzB6d2lfRURxVWZDSEo0NHpLelRkSG4tSHZWX0NxSDBLT1E3NTlqRGVqWDBXVl9xZ3k2LTE5V0RYMERCZ2xzYlhlRGlpZ3Zydy1pUFk?oc=5",
-        "description": "US stocks climb as megacap rally offsets chip weakness, S&P 500 hits multi week high &nbsp;&nbsp; The Economic Times",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T16:26:11.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-        "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-        "description": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T16:02:38.000Z",
-        "date": "2026-12-21",
-        "category": "消费与地缘",
-        "tickers": [],
-        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
-      },
-      {
-        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-        "description": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T15:53:48.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "AMZN"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "S&P 500 set for longest winning run since October - The Edge Singapore",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1BtVHliSVk0anRQa0o4NHI5MkhwTmdCVWFVN3BQcEpuRkNJTUtWSVhQOE9JLWVlN2s0Rk50cHc0NjhfTmJ5bjhnSVlKbFpENmlKX18xdVVhS3ljOElQR3dPQlYxaEkxNEdGOE9oNmRYN05nWlBtMlZJRW9XVXk2d2NKbDllWjA5VXBJRnJlRQ?oc=5",
-        "description": "S&P 500 set for longest winning run since October &nbsp;&nbsp; The Edge Singapore",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T15:22:09.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Stock Market Today: S&P 500 Adds 0.45% as AI Lifts Mood - JournalArta",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVl90THYzMTFsaEpiaTkyekZhbTh3eEdZejRHN0FoRGFtNVVpZXBlNmhzRGVUT1ByRlJZTlV0SjNZX251UlM2aW9jSWstTFVLZVhlYWJfRXhnZEl4aldLZzFveWlSZms4NkhiRDdhVVBSeXJIQTZRZWl2dUFiNFJ1UGNBcVZ3eVRweGo4SjA0d2xQVURMSWc?oc=5",
-        "description": "Stock Market Today: S&P 500 Adds 0.45% as AI Lifts Mood &nbsp;&nbsp; JournalArta",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T15:17:51.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Microsoft CEO warns AI could impose a &apos;permanent tax&apos; on businesses defending against cyberattacks",
-        "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-        "description": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T15:16:25.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "MSFT"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-        "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-        "description": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T15:09:00.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-        "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-        "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T14:37:49.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Duke signs jersey patch deal with AI startup Serval",
-        "link": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-        "description": "The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T14:00:02.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
-        "description": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN &nbsp;&nbsp; Benzinga",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T13:47:00.000Z",
-        "date": "2026-12-21",
-        "category": "宏观与美联储",
-        "tickers": [
-          "NVDA"
-        ],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
-        "title": "McGlone Says S&P 500’s Third 50% Drawdown Could Gain Momentum in 2027 - www.tokenpost.com",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9raHo5TFlmem9rZFdhUDNTQi1tZUxMRl9TYWVRYjZqaUpTYk9vdXAwV2dFRmdhaXEwTDBsd0tVcmlCRzNrLWFCSThxZXdYTDBiTU93V1NvY1k?oc=5",
-        "description": "McGlone Says S&P 500’s Third 50% Drawdown Could Gain Momentum in 2027 &nbsp;&nbsp; www.tokenpost.com",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T13:40:41.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-        "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-        "description": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T13:15:01.000Z",
-        "date": "2026-12-21",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "ANT"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       }
     ]
   }
