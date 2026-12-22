@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2026-12-22T03:10:09.048Z",
-  "durationMs": 95610,
+  "generatedAt": "2026-12-22T04:05:30.178Z",
+  "durationMs": 113900,
   "sources": {
     "quotes": {
       "ok": true,
@@ -465,25 +465,25 @@
       "tradingDaysCount": 252,
       "currency": "USD",
       "exchange": "NYB",
-      "marketTime": "2026-12-22T02:58:32.000Z",
-      "price": 106.28,
+      "marketTime": "2026-12-22T03:53:35.000Z",
+      "price": 106.27,
       "prevClose": 106.16,
-      "change1d": 0.12,
-      "change5d": 0.53,
-      "change20d": 1.88,
+      "change1d": 0.11,
+      "change5d": 0.52,
+      "change20d": 1.87,
       "high52w": 106.65,
       "low52w": 95.55,
-      "drawdown52w": -0.35,
-      "rangePos52w": 96.6,
+      "drawdown52w": -0.36,
+      "rangePos52w": 96.5,
       "ma20": 105.18,
       "ma50": 103.54,
       "ma125": 101.68,
       "ma200": 100.77,
-      "distMa20": 1.04,
-      "distMa50": 2.65,
-      "distMa125": 4.52,
-      "distMa200": 5.46,
-      "rsi14": 67.3,
+      "distMa20": 1.03,
+      "distMa50": 2.64,
+      "distMa125": 4.51,
+      "distMa200": 5.45,
+      "rsi14": 67.2,
       "volume": 0,
       "volRatio20": null,
       "panicMeta": {
@@ -521,7 +521,7 @@
         106.05,
         106.29,
         106.16,
-        106.28
+        106.27
       ]
     },
     {
@@ -536,27 +536,27 @@
       "tradingDaysCount": 252,
       "currency": "USD",
       "exchange": "CMX",
-      "marketTime": "2026-12-22T02:58:30.000Z",
-      "price": 3626,
+      "marketTime": "2026-12-22T03:53:30.000Z",
+      "price": 3629.7,
       "prevClose": 3635.9,
-      "change1d": -0.27,
-      "change5d": -3,
-      "change20d": -0.7,
+      "change1d": -0.17,
+      "change5d": -2.9,
+      "change20d": -0.59,
       "high52w": 5586.2,
       "low52w": 3425.2,
-      "drawdown52w": -35.09,
-      "rangePos52w": 9.3,
-      "ma20": 3693.93,
-      "ma50": 3870.61,
-      "ma125": 4114.95,
-      "ma200": 4296.54,
-      "distMa20": -1.84,
-      "distMa50": -6.32,
-      "distMa125": -11.88,
-      "distMa200": -15.61,
-      "rsi14": 40.4,
-      "volume": 12750,
-      "volRatio20": 0.09,
+      "drawdown52w": -35.02,
+      "rangePos52w": 9.5,
+      "ma20": 3694.12,
+      "ma50": 3870.68,
+      "ma125": 4114.98,
+      "ma200": 4296.56,
+      "distMa20": -1.74,
+      "distMa50": -6.23,
+      "distMa125": -11.79,
+      "distMa200": -15.52,
+      "rsi14": 40.6,
+      "volume": 15825,
+      "volRatio20": 0.11,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -592,7 +592,7 @@
         3734.6,
         3677.9,
         3635.9,
-        3626
+        3629.7
       ]
     }
   ],
@@ -19710,6 +19710,17 @@
     ],
     "items": [
       {
+        "title": "Kevin Durant &apos;shocked and saddened&apos; after Nike terminates lifetime deal",
+        "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+        "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-22T03:10:35.000Z",
+        "date": "2026-12-22",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
         "title": "Stock futures tick higher as investors assess the tech rally&apos;s staying power: Live updates",
         "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
         "description": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025.",
@@ -19752,17 +19763,6 @@
         "category": "金融与债市",
         "tickers": [],
         "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
-      },
-      {
-        "title": "Kevin Durant &apos;shocked and saddened&apos; after Nike terminates lifetime deal",
-        "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-        "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-22T02:43:08.000Z",
-        "date": "2026-12-22",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
         "title": "The price of risk: Insurers&apos; 2027 outlook amid hurricanes, war and El Niño",
@@ -19842,6 +19842,17 @@
         "category": "金融与债市",
         "tickers": [],
         "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "S&P 500 posts best four-day rally since April 2025 - The Edge Singapore",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX2xpbmJEdTNfRE1ZZlZ0WjdEWjZuRlk0TzYxWUE3eFQxLVFKQjE2RzJBTXlvZE1JZGpYZ01VNGRVUjdUbzkxTk9YRkRuWFBpU2ZyYXZ2YU5ZTE1wTXU4V1hJSDhSSktuQ01WUGpXS3N4LURMcWZjNDBldnM2d2Ntcm5kM2dYVTJjWW40VlNNRXFtWXVmaFE?oc=5",
+        "description": "S&P 500 posts best four-day rally since April 2025 &nbsp;&nbsp; The Edge Singapore",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T23:18:36.000Z",
+        "date": "2026-12-21",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
         "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
@@ -19976,17 +19987,6 @@
         "description": "S&P 500 rises for fourth session as tech stocks lead holiday week rally &nbsp;&nbsp; TradingView",
         "source": "Google News 美股",
         "publishedAt": "2026-12-21T21:23:05.000Z",
-        "date": "2026-12-21",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
-        "description": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap &nbsp;&nbsp; Bloomberg.com",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-21T21:14:21.000Z",
         "date": "2026-12-21",
         "category": "市场综合",
         "tickers": [],
@@ -20208,17 +20208,15 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-        "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-        "description": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-21T18:27:13.000Z",
+        "title": "Dow and S&P 500 Rise as Christmas Trading Week Begins - Peradaban.id",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12eUdDTzR5XzRSVVBqR2M4TFNnbkEyQVd4bXZFdE5sckczTmp1Y1lFbG9HU2ItRlpBX21rZlI1cEZpTnZpTzZVM1BYQXIwLXZWaUY2NlJKRkxQd3lHVGUtcw?oc=5",
+        "description": "Dow and S&P 500 Rise as Christmas Trading Week Begins &nbsp;&nbsp; Peradaban.id",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-21T18:28:00.000Z",
         "date": "2026-12-21",
-        "category": "金融与债市",
-        "tickers": [
-          "JPM"
-        ],
-        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       }
     ]
   }
