@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2026-12-24T23:44:29.169Z",
-  "durationMs": 100751,
+  "generatedAt": "2026-12-25T03:20:01.844Z",
+  "durationMs": 96292,
   "sources": {
     "quotes": {
       "ok": true,
@@ -628,7 +628,7 @@
       "distMa125": -1.61,
       "distMa200": 0.43,
       "rsi14": 56.8,
-      "volume": 27997541,
+      "volume": 27997500,
       "volRatio20": 0.54,
       "panicMeta": {
         "level": "pullback",
@@ -699,7 +699,7 @@
       "distMa125": -2.84,
       "distMa200": -1.12,
       "rsi14": 56.6,
-      "volume": 18437086,
+      "volume": 18437100,
       "volRatio20": 0.42,
       "panicMeta": {
         "level": "correction",
@@ -770,7 +770,7 @@
       "distMa125": -2.69,
       "distMa200": -0.8,
       "rsi14": 53.5,
-      "volume": 1342605,
+      "volume": 1342600,
       "volRatio20": 0.51,
       "panicMeta": {
         "level": "pullback",
@@ -841,7 +841,7 @@
       "distMa125": -5.61,
       "distMa200": -4.39,
       "rsi14": 49.3,
-      "volume": 8416226,
+      "volume": 8416200,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "correction",
@@ -912,7 +912,7 @@
       "distMa125": -1.62,
       "distMa200": 0.39,
       "rsi14": 56.2,
-      "volume": 4003667,
+      "volume": 4003700,
       "volRatio20": 0.99,
       "panicMeta": {
         "level": "pullback",
@@ -983,7 +983,7 @@
       "distMa125": 0.92,
       "distMa200": 3.37,
       "rsi14": 56.1,
-      "volume": 4313160,
+      "volume": 4313200,
       "volRatio20": 0.48,
       "panicMeta": {
         "level": "near-high",
@@ -1054,7 +1054,7 @@
       "distMa125": -17.79,
       "distMa200": -16.96,
       "rsi14": 54.4,
-      "volume": 47955907,
+      "volume": 47955900,
       "volRatio20": 0.54,
       "panicMeta": {
         "level": "extreme",
@@ -1125,7 +1125,7 @@
       "distMa125": -5.45,
       "distMa200": -16.21,
       "rsi14": 40.7,
-      "volume": 18229655,
+      "volume": 18229700,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "extreme",
@@ -1196,7 +1196,7 @@
       "distMa125": -6.66,
       "distMa200": -3.53,
       "rsi14": 53.9,
-      "volume": 3610134,
+      "volume": 3610100,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "correction",
@@ -1267,7 +1267,7 @@
       "distMa125": -16.63,
       "distMa200": -15.24,
       "rsi14": 48.7,
-      "volume": 4497731,
+      "volume": 4497700,
       "volRatio20": 0.48,
       "panicMeta": {
         "level": "extreme",
@@ -1338,7 +1338,7 @@
       "distMa125": -14.99,
       "distMa200": -13.24,
       "rsi14": 50.2,
-      "volume": 11293101,
+      "volume": 11293100,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "extreme",
@@ -1409,7 +1409,7 @@
       "distMa125": -0.33,
       "distMa200": 3.03,
       "rsi14": 54.3,
-      "volume": 12018740,
+      "volume": 12018700,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "pullback",
@@ -1480,7 +1480,7 @@
       "distMa125": 4.92,
       "distMa200": 10.86,
       "rsi14": 52.7,
-      "volume": 3405934,
+      "volume": 3405900,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "pullback",
@@ -1551,7 +1551,7 @@
       "distMa125": 2.98,
       "distMa200": 3.04,
       "rsi14": 56.3,
-      "volume": 2779402,
+      "volume": 2779400,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "near-high",
@@ -1622,7 +1622,7 @@
       "distMa125": 7.44,
       "distMa200": 6.05,
       "rsi14": 69.6,
-      "volume": 3155207,
+      "volume": 3155200,
       "volRatio20": 0.51,
       "panicMeta": {
         "level": "near-high",
@@ -1693,7 +1693,7 @@
       "distMa125": -1.79,
       "distMa200": -1.56,
       "rsi14": 57.3,
-      "volume": 2826764,
+      "volume": 2826800,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "pullback",
@@ -1764,7 +1764,7 @@
       "distMa125": 2.92,
       "distMa200": 4.35,
       "rsi14": 47.6,
-      "volume": 4363834,
+      "volume": 4363800,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "pullback",
@@ -1835,7 +1835,7 @@
       "distMa125": 0.12,
       "distMa200": 2.79,
       "rsi14": 53.5,
-      "volume": 10345279,
+      "volume": 10345300,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "correction",
@@ -1906,7 +1906,7 @@
       "distMa125": 1.24,
       "distMa200": -0.71,
       "rsi14": 56.5,
-      "volume": 6449502,
+      "volume": 6449500,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "pullback",
@@ -1977,7 +1977,7 @@
       "distMa125": 3.31,
       "distMa200": 3.55,
       "rsi14": 65,
-      "volume": 3007486,
+      "volume": 3007500,
       "volRatio20": 0.44,
       "panicMeta": {
         "level": "near-high",
@@ -2048,7 +2048,7 @@
       "distMa125": -2.72,
       "distMa200": -2.52,
       "rsi14": 47.4,
-      "volume": 3982224,
+      "volume": 3982200,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "pullback",
@@ -2119,7 +2119,7 @@
       "distMa125": 3.26,
       "distMa200": 8.85,
       "rsi14": 59.5,
-      "volume": 1924770,
+      "volume": 1924800,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "pullback",
@@ -2190,7 +2190,7 @@
       "distMa125": 19.95,
       "distMa200": 32.57,
       "rsi14": 69.5,
-      "volume": 1511701,
+      "volume": 1511700,
       "volRatio20": 0.47,
       "panicMeta": {
         "level": "near-high",
@@ -2261,7 +2261,7 @@
       "distMa125": -6.13,
       "distMa200": -9.48,
       "rsi14": 58.4,
-      "volume": 589889,
+      "volume": 589900,
       "volRatio20": 0.49,
       "panicMeta": {
         "level": "bear",
@@ -2332,7 +2332,7 @@
       "distMa125": -3.35,
       "distMa200": -1.13,
       "rsi14": 57.9,
-      "volume": 926153,
+      "volume": 926200,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "correction",
@@ -2403,7 +2403,7 @@
       "distMa125": 2.06,
       "distMa200": 1.38,
       "rsi14": 62.7,
-      "volume": 705566,
+      "volume": 705600,
       "volRatio20": 0.42,
       "panicMeta": {
         "level": "correction",
@@ -2545,7 +2545,7 @@
       "distMa125": -14.38,
       "distMa200": -12.96,
       "rsi14": 30.3,
-      "volume": 5633220,
+      "volume": 5633200,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "bear",
@@ -2616,7 +2616,7 @@
       "distMa125": -6.18,
       "distMa200": -6.67,
       "rsi14": 41.1,
-      "volume": 2335623,
+      "volume": 2335600,
       "volRatio20": 1.29,
       "panicMeta": {
         "level": "bear",
@@ -2687,7 +2687,7 @@
       "distMa125": -2.63,
       "distMa200": -0.99,
       "rsi14": 44.3,
-      "volume": 1366471,
+      "volume": 1366500,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "correction",
@@ -2758,7 +2758,7 @@
       "distMa125": -15.25,
       "distMa200": -24.23,
       "rsi14": 50.8,
-      "volume": 562221,
+      "volume": 562200,
       "volRatio20": 0.66,
       "panicMeta": {
         "level": "extreme",
@@ -2829,7 +2829,7 @@
       "distMa125": -19.21,
       "distMa200": -27.95,
       "rsi14": 52.6,
-      "volume": 1988684,
+      "volume": 1988700,
       "volRatio20": 0.51,
       "panicMeta": {
         "level": "extreme",
@@ -2900,7 +2900,7 @@
       "distMa125": -3.03,
       "distMa200": -0.31,
       "rsi14": 51.1,
-      "volume": 888350,
+      "volume": 888400,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "correction",
@@ -2971,7 +2971,7 @@
       "distMa125": -9.16,
       "distMa200": -9.52,
       "rsi14": 35.8,
-      "volume": 871688,
+      "volume": 871700,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "extreme",
@@ -3042,7 +3042,7 @@
       "distMa125": -28.38,
       "distMa200": -29.3,
       "rsi14": 41.5,
-      "volume": 66728140,
+      "volume": 66728100,
       "volRatio20": 0.79,
       "panicMeta": {
         "level": "extreme",
@@ -3113,7 +3113,7 @@
       "distMa125": -24.53,
       "distMa200": -24.49,
       "rsi14": 46,
-      "volume": 8264299,
+      "volume": 8264300,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "extreme",
@@ -3184,7 +3184,7 @@
       "distMa125": -2.22,
       "distMa200": -4.22,
       "rsi14": 40,
-      "volume": 15262663,
+      "volume": 15262700,
       "volRatio20": 0.45,
       "panicMeta": {
         "level": "correction",
@@ -3255,7 +3255,7 @@
       "distMa125": -1.06,
       "distMa200": -2.29,
       "rsi14": 43.9,
-      "volume": 3014338,
+      "volume": 3014300,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "pullback",
@@ -3326,7 +3326,7 @@
       "distMa125": -2.16,
       "distMa200": -3,
       "rsi14": 49.8,
-      "volume": 14497119,
+      "volume": 14497100,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "pullback",
@@ -3397,7 +3397,7 @@
       "distMa125": -1.64,
       "distMa200": -3.07,
       "rsi14": 42.9,
-      "volume": 6955845,
+      "volume": 6955800,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "pullback",
@@ -3468,7 +3468,7 @@
       "distMa125": -11.18,
       "distMa200": -14.89,
       "rsi14": 42.5,
-      "volume": 2932909,
+      "volume": 2932900,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "extreme",
@@ -3539,7 +3539,7 @@
       "distMa125": -24.97,
       "distMa200": -32.66,
       "rsi14": 41.9,
-      "volume": 7671006,
+      "volume": 7671000,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -3681,7 +3681,7 @@
       "distMa125": -21.02,
       "distMa200": -22.56,
       "rsi14": 44.4,
-      "volume": 986270,
+      "volume": 986300,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -3752,7 +3752,7 @@
       "distMa125": -7.89,
       "distMa200": -9.53,
       "rsi14": 48,
-      "volume": 13984844,
+      "volume": 13984800,
       "volRatio20": 0.64,
       "panicMeta": {
         "level": "extreme",
@@ -3823,7 +3823,7 @@
       "distMa125": 1.96,
       "distMa200": 4.99,
       "rsi14": 53,
-      "volume": 15192275,
+      "volume": 15192300,
       "volRatio20": 0.54,
       "panicMeta": {
         "level": "near-high",
@@ -3894,7 +3894,7 @@
       "distMa125": -8.47,
       "distMa200": -12.87,
       "rsi14": 56.1,
-      "volume": 8770524,
+      "volume": 8770500,
       "volRatio20": 0.44,
       "panicMeta": {
         "level": "extreme",
@@ -3965,7 +3965,7 @@
       "distMa125": -5.76,
       "distMa200": -7.83,
       "rsi14": 53.1,
-      "volume": 13015647,
+      "volume": 13015600,
       "volRatio20": 0.62,
       "panicMeta": {
         "level": "bear",
@@ -4036,7 +4036,7 @@
       "distMa125": -3.88,
       "distMa200": -2.27,
       "rsi14": 52.8,
-      "volume": 1002726,
+      "volume": 1002700,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "correction",
@@ -4107,7 +4107,7 @@
       "distMa125": -10.12,
       "distMa200": -10.2,
       "rsi14": 46.1,
-      "volume": 11083607,
+      "volume": 11083600,
       "volRatio20": 0.42,
       "panicMeta": {
         "level": "bear",
@@ -4184,7 +4184,7 @@
       "distMa125": 4.12,
       "distMa200": 10.68,
       "rsi14": 53,
-      "volume": 12929927,
+      "volume": 12929900,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "near-high",
@@ -4259,7 +4259,7 @@
       "distMa125": -2.86,
       "distMa200": 3.59,
       "rsi14": 49.7,
-      "volume": 7264202,
+      "volume": 7264200,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "correction",
@@ -4336,7 +4336,7 @@
       "distMa125": null,
       "distMa200": null,
       "rsi14": 70.5,
-      "volume": 104027107,
+      "volume": 104027100,
       "volRatio20": 0.59,
       "panicMeta": {
         "level": "near-high",
@@ -4406,7 +4406,7 @@
       "distMa125": -8.61,
       "distMa200": -18.91,
       "rsi14": 58.1,
-      "volume": 9224696,
+      "volume": 9224700,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "extreme",
@@ -4481,7 +4481,7 @@
       "distMa125": 22.01,
       "distMa200": 30.99,
       "rsi14": 68.7,
-      "volume": 7639912,
+      "volume": 7639900,
       "volRatio20": 0.4,
       "panicMeta": {
         "level": "near-high",
@@ -4556,7 +4556,7 @@
       "distMa125": -23.93,
       "distMa200": -19.98,
       "rsi14": 26.9,
-      "volume": 3993796,
+      "volume": 3993800,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -4631,7 +4631,7 @@
       "distMa125": 20.18,
       "distMa200": 24.92,
       "rsi14": 76.5,
-      "volume": 9261996,
+      "volume": 9262000,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "near-high",
@@ -4706,7 +4706,7 @@
       "distMa125": -30.82,
       "distMa200": -27.26,
       "rsi14": 37.3,
-      "volume": 6882609,
+      "volume": 6882600,
       "volRatio20": 0.36,
       "panicMeta": {
         "level": "extreme",
@@ -4781,7 +4781,7 @@
       "distMa125": 16.79,
       "distMa200": 15.6,
       "rsi14": 66,
-      "volume": 1722487,
+      "volume": 1722500,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "correction",
@@ -4856,7 +4856,7 @@
       "distMa125": 12.83,
       "distMa200": 17.55,
       "rsi14": 45.5,
-      "volume": 1235188,
+      "volume": 1235200,
       "volRatio20": 0.2,
       "panicMeta": {
         "level": "bear",
@@ -4931,7 +4931,7 @@
       "distMa125": -8.18,
       "distMa200": -14.11,
       "rsi14": 48.6,
-      "volume": 1167948,
+      "volume": 1167900,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "extreme",
@@ -5006,7 +5006,7 @@
       "distMa125": -13.24,
       "distMa200": -12.95,
       "rsi14": 43.9,
-      "volume": 2193980,
+      "volume": 2194000,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "extreme",
@@ -5081,7 +5081,7 @@
       "distMa125": 34.29,
       "distMa200": 59.68,
       "rsi14": 72.2,
-      "volume": 2876195,
+      "volume": 2876200,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "near-high",
@@ -5156,7 +5156,7 @@
       "distMa125": 14.32,
       "distMa200": 35.08,
       "rsi14": 58.8,
-      "volume": 3407426,
+      "volume": 3407400,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "pullback",
@@ -5218,9 +5218,9 @@
       "change1d": 1.17,
       "change5d": 6.77,
       "change20d": 43.02,
-      "high52w": 236.19,
+      "high52w": 236.23,
       "low52w": 115.42,
-      "drawdown52w": -0.7,
+      "drawdown52w": -0.72,
       "rangePos52w": 98.6,
       "ma20": 202.96,
       "ma50": 189.35,
@@ -5231,7 +5231,7 @@
       "distMa125": 23.33,
       "distMa200": 33.4,
       "rsi14": 69.4,
-      "volume": 3493697,
+      "volume": 3493700,
       "volRatio20": 0.47,
       "panicMeta": {
         "level": "near-high",
@@ -5306,7 +5306,7 @@
       "distMa125": 39.22,
       "distMa200": 25.12,
       "rsi14": 74.1,
-      "volume": 2168188,
+      "volume": 2168200,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -5381,7 +5381,7 @@
       "distMa125": -2.34,
       "distMa200": 15.47,
       "rsi14": 54.7,
-      "volume": 1353066,
+      "volume": 1353100,
       "volRatio20": 0.19,
       "panicMeta": {
         "level": "bear",
@@ -5456,7 +5456,7 @@
       "distMa125": -15.1,
       "distMa200": -6.24,
       "rsi14": 53.4,
-      "volume": 963927,
+      "volume": 963900,
       "volRatio20": 0.17,
       "panicMeta": {
         "level": "extreme",
@@ -5531,7 +5531,7 @@
       "distMa125": 28.29,
       "distMa200": 44.43,
       "rsi14": 63.7,
-      "volume": 1172445,
+      "volume": 1172400,
       "volRatio20": 0.19,
       "panicMeta": {
         "level": "near-high",
@@ -5606,7 +5606,7 @@
       "distMa125": 25.06,
       "distMa200": 42.55,
       "rsi14": 73,
-      "volume": 2230073,
+      "volume": 2230100,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "near-high",
@@ -5681,7 +5681,7 @@
       "distMa125": 43.56,
       "distMa200": 61.85,
       "rsi14": 63.9,
-      "volume": 559762,
+      "volume": 559800,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "pullback",
@@ -5756,7 +5756,7 @@
       "distMa125": -6.47,
       "distMa200": 4.73,
       "rsi14": 43.5,
-      "volume": 783360,
+      "volume": 783400,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "extreme",
@@ -5906,7 +5906,7 @@
       "distMa125": -19.6,
       "distMa200": -14.13,
       "rsi14": 47.7,
-      "volume": 463007,
+      "volume": 463000,
       "volRatio20": 0.21,
       "panicMeta": {
         "level": "extreme",
@@ -5981,7 +5981,7 @@
       "distMa125": -25.83,
       "distMa200": -25.89,
       "rsi14": 32.6,
-      "volume": 506018,
+      "volume": 506000,
       "volRatio20": 0.44,
       "panicMeta": {
         "level": "extreme",
@@ -6056,7 +6056,7 @@
       "distMa125": -6.61,
       "distMa200": -6.25,
       "rsi14": 38.5,
-      "volume": 623524,
+      "volume": 623500,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "extreme",
@@ -6131,7 +6131,7 @@
       "distMa125": -0.95,
       "distMa200": -3.48,
       "rsi14": 45.6,
-      "volume": 908754,
+      "volume": 908800,
       "volRatio20": 0.4,
       "panicMeta": {
         "level": "bear",
@@ -6206,7 +6206,7 @@
       "distMa125": -13.78,
       "distMa200": -15.11,
       "rsi14": 38.7,
-      "volume": 1092709,
+      "volume": 1092700,
       "volRatio20": 0.46,
       "panicMeta": {
         "level": "extreme",
@@ -6281,7 +6281,7 @@
       "distMa125": -15.34,
       "distMa200": -0.57,
       "rsi14": 55.3,
-      "volume": 2907066,
+      "volume": 2907100,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -6356,7 +6356,7 @@
       "distMa125": -3.22,
       "distMa200": 12.03,
       "rsi14": 58.4,
-      "volume": 9055085,
+      "volume": 9055100,
       "volRatio20": 0.49,
       "panicMeta": {
         "level": "extreme",
@@ -6431,7 +6431,7 @@
       "distMa125": 11.54,
       "distMa200": 24.17,
       "rsi14": 64,
-      "volume": 6431989,
+      "volume": 6432000,
       "volRatio20": 0.5,
       "panicMeta": {
         "level": "pullback",
@@ -6506,7 +6506,7 @@
       "distMa125": 9.77,
       "distMa200": 17.13,
       "rsi14": 44,
-      "volume": 205215,
+      "volume": 205200,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "correction",
@@ -6581,7 +6581,7 @@
       "distMa125": -29.73,
       "distMa200": -35.37,
       "rsi14": 43.5,
-      "volume": 167661,
+      "volume": 167700,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "extreme",
@@ -6656,7 +6656,7 @@
       "distMa125": 18.67,
       "distMa200": 23.89,
       "rsi14": 67.6,
-      "volume": 348607,
+      "volume": 348600,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "near-high",
@@ -6731,7 +6731,7 @@
       "distMa125": -1.71,
       "distMa200": 2.83,
       "rsi14": 52.6,
-      "volume": 3820614,
+      "volume": 3820600,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "correction",
@@ -6806,7 +6806,7 @@
       "distMa125": -24.38,
       "distMa200": -29.98,
       "rsi14": 47.1,
-      "volume": 2258398,
+      "volume": 2258400,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "extreme",
@@ -6881,7 +6881,7 @@
       "distMa125": 27.34,
       "distMa200": 56.72,
       "rsi14": 60.8,
-      "volume": 978833,
+      "volume": 978800,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "pullback",
@@ -6956,7 +6956,7 @@
       "distMa125": 17.85,
       "distMa200": 33.65,
       "rsi14": 50.9,
-      "volume": 621119,
+      "volume": 621100,
       "volRatio20": 0.18,
       "panicMeta": {
         "level": "correction",
@@ -7031,7 +7031,7 @@
       "distMa125": -5.76,
       "distMa200": -4.83,
       "rsi14": 47.2,
-      "volume": 762960,
+      "volume": 763000,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "bear",
@@ -7106,7 +7106,7 @@
       "distMa125": -20.93,
       "distMa200": -12.75,
       "rsi14": 42.9,
-      "volume": 597708,
+      "volume": 597700,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "extreme",
@@ -7181,7 +7181,7 @@
       "distMa125": 8.38,
       "distMa200": 17.95,
       "rsi14": 56.8,
-      "volume": 1746575,
+      "volume": 1746600,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "near-high",
@@ -7256,7 +7256,7 @@
       "distMa125": 25.95,
       "distMa200": 48.61,
       "rsi14": 57.8,
-      "volume": 4619333,
+      "volume": 4619300,
       "volRatio20": 0.48,
       "panicMeta": {
         "level": "near-high",
@@ -7331,7 +7331,7 @@
       "distMa125": -27.93,
       "distMa200": -28.39,
       "rsi14": 47.4,
-      "volume": 116821516,
+      "volume": 116821500,
       "volRatio20": 0.44,
       "panicMeta": {
         "level": "extreme",
@@ -7406,7 +7406,7 @@
       "distMa125": 10.73,
       "distMa200": 7.85,
       "rsi14": 66.3,
-      "volume": 9754935,
+      "volume": 9754900,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "correction",
@@ -7481,7 +7481,7 @@
       "distMa125": -14.67,
       "distMa200": -13.39,
       "rsi14": 47.2,
-      "volume": 4008874,
+      "volume": 4008900,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "extreme",
@@ -7556,7 +7556,7 @@
       "distMa125": -17.09,
       "distMa200": -15.51,
       "rsi14": 47.2,
-      "volume": 676226,
+      "volume": 676200,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "extreme",
@@ -7631,7 +7631,7 @@
       "distMa125": -5.97,
       "distMa200": 5.03,
       "rsi14": 52,
-      "volume": 9151990,
+      "volume": 9152000,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "extreme",
@@ -7706,7 +7706,7 @@
       "distMa125": -3.73,
       "distMa200": -4.78,
       "rsi14": 51.2,
-      "volume": 3425995,
+      "volume": 3426000,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "extreme",
@@ -7781,7 +7781,7 @@
       "distMa125": 4.04,
       "distMa200": 7.06,
       "rsi14": 53.8,
-      "volume": 2066356,
+      "volume": 2066400,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "correction",
@@ -7856,7 +7856,7 @@
       "distMa125": -33.35,
       "distMa200": -32.82,
       "rsi14": 41.6,
-      "volume": 2477731,
+      "volume": 2477700,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "extreme",
@@ -7931,7 +7931,7 @@
       "distMa125": -22.91,
       "distMa200": -22.98,
       "rsi14": 52.4,
-      "volume": 2016601,
+      "volume": 2016600,
       "volRatio20": 0.36,
       "panicMeta": {
         "level": "extreme",
@@ -8006,7 +8006,7 @@
       "distMa125": -14.43,
       "distMa200": -6.15,
       "rsi14": 49.9,
-      "volume": 15601336,
+      "volume": 15601300,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "extreme",
@@ -8081,7 +8081,7 @@
       "distMa125": -5.15,
       "distMa200": -5.27,
       "rsi14": 50.5,
-      "volume": 1412815,
+      "volume": 1412800,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "correction",
@@ -8156,7 +8156,7 @@
       "distMa125": -34.72,
       "distMa200": -35.79,
       "rsi14": 41.6,
-      "volume": 3762393,
+      "volume": 3762400,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "extreme",
@@ -8231,7 +8231,7 @@
       "distMa125": -35.19,
       "distMa200": -35.74,
       "rsi14": 46.4,
-      "volume": 39582188,
+      "volume": 39582200,
       "volRatio20": 0.43,
       "panicMeta": {
         "level": "extreme",
@@ -8306,7 +8306,7 @@
       "distMa125": -21.98,
       "distMa200": -23.58,
       "rsi14": 46,
-      "volume": 3437341,
+      "volume": 3437300,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "extreme",
@@ -8381,7 +8381,7 @@
       "distMa125": -22.64,
       "distMa200": -18.4,
       "rsi14": 49.5,
-      "volume": 7486107,
+      "volume": 7486100,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "extreme",
@@ -8456,7 +8456,7 @@
       "distMa125": 8.04,
       "distMa200": 6.03,
       "rsi14": 54.2,
-      "volume": 1563922,
+      "volume": 1563900,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "bear",
@@ -8531,7 +8531,7 @@
       "distMa125": -7.92,
       "distMa200": -12.96,
       "rsi14": 57.8,
-      "volume": 4704674,
+      "volume": 4704700,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "extreme",
@@ -8606,7 +8606,7 @@
       "distMa125": -9.06,
       "distMa200": -16.8,
       "rsi14": 52.3,
-      "volume": 3509244,
+      "volume": 3509200,
       "volRatio20": 0.4,
       "panicMeta": {
         "level": "extreme",
@@ -8681,7 +8681,7 @@
       "distMa125": 9.01,
       "distMa200": 5.82,
       "rsi14": 53.9,
-      "volume": 339463,
+      "volume": 339500,
       "volRatio20": 0.43,
       "panicMeta": {
         "level": "correction",
@@ -8756,7 +8756,7 @@
       "distMa125": -47.42,
       "distMa200": -47.41,
       "rsi14": 42.4,
-      "volume": 2710840,
+      "volume": 2710800,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "extreme",
@@ -8831,7 +8831,7 @@
       "distMa125": -27.74,
       "distMa200": -22.53,
       "rsi14": 48.1,
-      "volume": 1395793,
+      "volume": 1395800,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "extreme",
@@ -8906,7 +8906,7 @@
       "distMa125": -19.19,
       "distMa200": -21.94,
       "rsi14": 51.3,
-      "volume": 1679458,
+      "volume": 1679500,
       "volRatio20": 0.45,
       "panicMeta": {
         "level": "extreme",
@@ -8981,7 +8981,7 @@
       "distMa125": -6.23,
       "distMa200": -13.27,
       "rsi14": 52.2,
-      "volume": 2890435,
+      "volume": 2890400,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -9056,7 +9056,7 @@
       "distMa125": -13.29,
       "distMa200": -12.11,
       "rsi14": 57.9,
-      "volume": 14677703,
+      "volume": 14677700,
       "volRatio20": 0.48,
       "panicMeta": {
         "level": "extreme",
@@ -9131,7 +9131,7 @@
       "distMa125": -22.61,
       "distMa200": -29.9,
       "rsi14": 48.7,
-      "volume": 1373747,
+      "volume": 1373700,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "extreme",
@@ -9206,7 +9206,7 @@
       "distMa125": -32.66,
       "distMa200": -35.18,
       "rsi14": 43.6,
-      "volume": 1312742,
+      "volume": 1312700,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "extreme",
@@ -9281,7 +9281,7 @@
       "distMa125": 3.55,
       "distMa200": 9.08,
       "rsi14": 47.2,
-      "volume": 635413,
+      "volume": 635400,
       "volRatio20": 0.19,
       "panicMeta": {
         "level": "correction",
@@ -9356,7 +9356,7 @@
       "distMa125": -20.57,
       "distMa200": -30.17,
       "rsi14": 46.4,
-      "volume": 1242936,
+      "volume": 1242900,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -9431,7 +9431,7 @@
       "distMa125": -10,
       "distMa200": -12.28,
       "rsi14": 56,
-      "volume": 13247148,
+      "volume": 13247100,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -9506,7 +9506,7 @@
       "distMa125": 14.72,
       "distMa200": 17.03,
       "rsi14": 68.6,
-      "volume": 5385109,
+      "volume": 5385100,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "pullback",
@@ -9581,7 +9581,7 @@
       "distMa125": -5.71,
       "distMa200": -14.78,
       "rsi14": 64.2,
-      "volume": 18554143,
+      "volume": 18554100,
       "volRatio20": 0.46,
       "panicMeta": {
         "level": "extreme",
@@ -9656,7 +9656,7 @@
       "distMa125": 1.23,
       "distMa200": -3.63,
       "rsi14": 62.5,
-      "volume": 1670831,
+      "volume": 1670800,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "bear",
@@ -9731,7 +9731,7 @@
       "distMa125": 23.42,
       "distMa200": 27.41,
       "rsi14": 70,
-      "volume": 3525869,
+      "volume": 3525900,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "near-high",
@@ -9806,7 +9806,7 @@
       "distMa125": 9.86,
       "distMa200": 9.03,
       "rsi14": 73.1,
-      "volume": 8198872,
+      "volume": 8198900,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "near-high",
@@ -9881,7 +9881,7 @@
       "distMa125": 4.47,
       "distMa200": 1.02,
       "rsi14": 71.7,
-      "volume": 13091539,
+      "volume": 13091500,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "correction",
@@ -9956,7 +9956,7 @@
       "distMa125": 12.53,
       "distMa200": 8.93,
       "rsi14": 63.8,
-      "volume": 9873806,
+      "volume": 9873800,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "correction",
@@ -10031,7 +10031,7 @@
       "distMa125": 14.18,
       "distMa200": 19.47,
       "rsi14": 54,
-      "volume": 322783,
+      "volume": 322800,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "pullback",
@@ -10106,7 +10106,7 @@
       "distMa125": -18.63,
       "distMa200": -21.47,
       "rsi14": 67.2,
-      "volume": 1972754,
+      "volume": 1972800,
       "volRatio20": 0.47,
       "panicMeta": {
         "level": "extreme",
@@ -10181,7 +10181,7 @@
       "distMa125": 3.59,
       "distMa200": -11.94,
       "rsi14": 55.8,
-      "volume": 8810122,
+      "volume": 8810100,
       "volRatio20": 0.58,
       "panicMeta": {
         "level": "extreme",
@@ -10256,7 +10256,7 @@
       "distMa125": 54.49,
       "distMa200": 53.76,
       "rsi14": 73.2,
-      "volume": 4792003,
+      "volume": 4792000,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "correction",
@@ -10377,7 +10377,7 @@
       "distMa125": -5.16,
       "distMa200": -4.13,
       "rsi14": 45.4,
-      "volume": 849098,
+      "volume": 849100,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "bear",
@@ -10452,7 +10452,7 @@
       "distMa125": 8.78,
       "distMa200": 9.45,
       "rsi14": 59.3,
-      "volume": 10596131,
+      "volume": 10596100,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "extreme",
@@ -10527,7 +10527,7 @@
       "distMa125": -2.2,
       "distMa200": 0.14,
       "rsi14": 55.4,
-      "volume": 3541438,
+      "volume": 3541400,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "extreme",
@@ -10602,7 +10602,7 @@
       "distMa125": 7.31,
       "distMa200": 9.3,
       "rsi14": 63.7,
-      "volume": 13949829,
+      "volume": 13949800,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "near-high",
@@ -10677,7 +10677,7 @@
       "distMa125": 6.44,
       "distMa200": 3.85,
       "rsi14": 55.3,
-      "volume": 13762933,
+      "volume": 13762900,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "correction",
@@ -10752,7 +10752,7 @@
       "distMa125": 0.92,
       "distMa200": 1.3,
       "rsi14": 43,
-      "volume": 1090880,
+      "volume": 1090900,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "correction",
@@ -10827,7 +10827,7 @@
       "distMa125": 8.57,
       "distMa200": 4.46,
       "rsi14": 61.8,
-      "volume": 1344930,
+      "volume": 1344900,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "correction",
@@ -10902,7 +10902,7 @@
       "distMa125": 4.06,
       "distMa200": 0.88,
       "rsi14": 45.5,
-      "volume": 744976,
+      "volume": 745000,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "extreme",
@@ -10977,7 +10977,7 @@
       "distMa125": -11.06,
       "distMa200": -10.77,
       "rsi14": 51.4,
-      "volume": 2105887,
+      "volume": 2105900,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "extreme",
@@ -11052,7 +11052,7 @@
       "distMa125": -1.63,
       "distMa200": -5.61,
       "rsi14": 52.6,
-      "volume": 1758841,
+      "volume": 1758800,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "correction",
@@ -11127,7 +11127,7 @@
       "distMa125": -11.67,
       "distMa200": -13.31,
       "rsi14": 44.6,
-      "volume": 6633220,
+      "volume": 6633200,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "extreme",
@@ -11202,7 +11202,7 @@
       "distMa125": 23.61,
       "distMa200": 34.11,
       "rsi14": 70.4,
-      "volume": 5942261,
+      "volume": 5942300,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "near-high",
@@ -11277,7 +11277,7 @@
       "distMa125": -12.75,
       "distMa200": -18.8,
       "rsi14": 43.3,
-      "volume": 8595823,
+      "volume": 8595800,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "extreme",
@@ -11352,7 +11352,7 @@
       "distMa125": 3.31,
       "distMa200": 4.8,
       "rsi14": 53.5,
-      "volume": 2166530,
+      "volume": 2166500,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "near-high",
@@ -11427,7 +11427,7 @@
       "distMa125": 7.77,
       "distMa200": 9.97,
       "rsi14": 52.4,
-      "volume": 4287430,
+      "volume": 4287400,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "correction",
@@ -11502,7 +11502,7 @@
       "distMa125": 8.78,
       "distMa200": 17.85,
       "rsi14": 53.8,
-      "volume": 1068874,
+      "volume": 1068900,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "pullback",
@@ -11577,7 +11577,7 @@
       "distMa125": -6.67,
       "distMa200": -1.53,
       "rsi14": 55.1,
-      "volume": 1318348,
+      "volume": 1318300,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "extreme",
@@ -11652,7 +11652,7 @@
       "distMa125": 6.47,
       "distMa200": 8.49,
       "rsi14": 44.3,
-      "volume": 685528,
+      "volume": 685500,
       "volRatio20": 0.42,
       "panicMeta": {
         "level": "pullback",
@@ -11727,7 +11727,7 @@
       "distMa125": 0.84,
       "distMa200": -0.03,
       "rsi14": 49.8,
-      "volume": 2345029,
+      "volume": 2345000,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "correction",
@@ -11802,7 +11802,7 @@
       "distMa125": 0.01,
       "distMa200": -3.36,
       "rsi14": 47.2,
-      "volume": 81266,
+      "volume": 81300,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "bear",
@@ -11877,7 +11877,7 @@
       "distMa125": 9.59,
       "distMa200": 12.56,
       "rsi14": 63.4,
-      "volume": 2149672,
+      "volume": 2149700,
       "volRatio20": 0.2,
       "panicMeta": {
         "level": "near-high",
@@ -11952,7 +11952,7 @@
       "distMa125": -1.72,
       "distMa200": -2.21,
       "rsi14": 63.7,
-      "volume": 19567490,
+      "volume": 19567500,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "extreme",
@@ -12027,7 +12027,7 @@
       "distMa125": -9.2,
       "distMa200": -11.59,
       "rsi14": 57.6,
-      "volume": 17539448,
+      "volume": 17539400,
       "volRatio20": 0.55,
       "panicMeta": {
         "level": "extreme",
@@ -12102,7 +12102,7 @@
       "distMa125": -10.4,
       "distMa200": -19.16,
       "rsi14": 47.6,
-      "volume": 1400599,
+      "volume": 1400600,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "extreme",
@@ -12177,7 +12177,7 @@
       "distMa125": -12.46,
       "distMa200": -18.49,
       "rsi14": 45,
-      "volume": 1726023,
+      "volume": 1726000,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "extreme",
@@ -12252,7 +12252,7 @@
       "distMa125": -14.81,
       "distMa200": -14.13,
       "rsi14": 36,
-      "volume": 1505497,
+      "volume": 1505500,
       "volRatio20": 0.49,
       "panicMeta": {
         "level": "bear",
@@ -12327,7 +12327,7 @@
       "distMa125": 9.23,
       "distMa200": 8.77,
       "rsi14": 57,
-      "volume": 440635,
+      "volume": 440600,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "near-high",
@@ -12402,7 +12402,7 @@
       "distMa125": 17.26,
       "distMa200": 17.25,
       "rsi14": 63.3,
-      "volume": 2322058,
+      "volume": 2322100,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "correction",
@@ -12477,7 +12477,7 @@
       "distMa125": -17.86,
       "distMa200": -21.79,
       "rsi14": 51.7,
-      "volume": 5580677,
+      "volume": 5580700,
       "volRatio20": 0.53,
       "panicMeta": {
         "level": "extreme",
@@ -12552,7 +12552,7 @@
       "distMa125": 7.82,
       "distMa200": 4.95,
       "rsi14": 52.4,
-      "volume": 14563347,
+      "volume": 14563300,
       "volRatio20": 0.61,
       "panicMeta": {
         "level": "pullback",
@@ -12627,7 +12627,7 @@
       "distMa125": 7.12,
       "distMa200": 6.58,
       "rsi14": 49.4,
-      "volume": 757495,
+      "volume": 757500,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "pullback",
@@ -12702,7 +12702,7 @@
       "distMa125": 13.4,
       "distMa200": 16.19,
       "rsi14": 63.2,
-      "volume": 2154456,
+      "volume": 2154500,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "near-high",
@@ -12777,7 +12777,7 @@
       "distMa125": 4.41,
       "distMa200": 9.75,
       "rsi14": 47.7,
-      "volume": 7077123,
+      "volume": 7077100,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "pullback",
@@ -12852,7 +12852,7 @@
       "distMa125": 3.41,
       "distMa200": -0.22,
       "rsi14": 57.5,
-      "volume": 3147797,
+      "volume": 3147800,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "correction",
@@ -12927,7 +12927,7 @@
       "distMa125": -3.34,
       "distMa200": 0.34,
       "rsi14": 48.1,
-      "volume": 1604322,
+      "volume": 1604300,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "correction",
@@ -13002,7 +13002,7 @@
       "distMa125": 7.21,
       "distMa200": 9.02,
       "rsi14": 54.9,
-      "volume": 3175954,
+      "volume": 3176000,
       "volRatio20": 0.41,
       "panicMeta": {
         "level": "near-high",
@@ -13077,7 +13077,7 @@
       "distMa125": 1.69,
       "distMa200": 9.7,
       "rsi14": 40.9,
-      "volume": 2193706,
+      "volume": 2193700,
       "volRatio20": 0.57,
       "panicMeta": {
         "level": "correction",
@@ -13152,7 +13152,7 @@
       "distMa125": 1.69,
       "distMa200": 3.65,
       "rsi14": 45.5,
-      "volume": 5560489,
+      "volume": 5560500,
       "volRatio20": 0.6,
       "panicMeta": {
         "level": "pullback",
@@ -13227,7 +13227,7 @@
       "distMa125": 3.8,
       "distMa200": 6.18,
       "rsi14": 49.3,
-      "volume": 1232019,
+      "volume": 1232000,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "pullback",
@@ -13302,7 +13302,7 @@
       "distMa125": 5.86,
       "distMa200": 13.58,
       "rsi14": 42.6,
-      "volume": 707211,
+      "volume": 707200,
       "volRatio20": 0.21,
       "panicMeta": {
         "level": "correction",
@@ -13377,7 +13377,7 @@
       "distMa125": 11.32,
       "distMa200": 8.23,
       "rsi14": 54.8,
-      "volume": 1668327,
+      "volume": 1668300,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "pullback",
@@ -13452,7 +13452,7 @@
       "distMa125": -2.8,
       "distMa200": -0.86,
       "rsi14": 48.9,
-      "volume": 946923,
+      "volume": 946900,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "correction",
@@ -13527,7 +13527,7 @@
       "distMa125": 1.03,
       "distMa200": -3.53,
       "rsi14": 38.8,
-      "volume": 583212,
+      "volume": 583200,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "bear",
@@ -13602,7 +13602,7 @@
       "distMa125": 10.95,
       "distMa200": 14.95,
       "rsi14": 64.2,
-      "volume": 1251978,
+      "volume": 1252000,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "near-high",
@@ -13677,7 +13677,7 @@
       "distMa125": -7.86,
       "distMa200": -4.48,
       "rsi14": 48.6,
-      "volume": 2155963,
+      "volume": 2156000,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "correction",
@@ -13739,10 +13739,10 @@
       "change1d": 1.51,
       "change5d": 5.61,
       "change20d": 5.42,
-      "high52w": 447.45,
+      "high52w": 447.54,
       "low52w": 293.89,
-      "drawdown52w": -0.01,
-      "rangePos52w": 100,
+      "drawdown52w": -0.03,
+      "rangePos52w": 99.9,
       "ma20": 431.23,
       "ma50": 421.1,
       "ma125": 388.5,
@@ -13752,7 +13752,7 @@
       "distMa125": 15.16,
       "distMa200": 23.64,
       "rsi14": 66.6,
-      "volume": 1999941,
+      "volume": 1999900,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "near-high",
@@ -13827,7 +13827,7 @@
       "distMa125": 14.67,
       "distMa200": 22.31,
       "rsi14": 65.2,
-      "volume": 970254,
+      "volume": 970300,
       "volRatio20": 0.34,
       "panicMeta": {
         "level": "near-high",
@@ -13902,7 +13902,7 @@
       "distMa125": -14.39,
       "distMa200": -12.4,
       "rsi14": 51,
-      "volume": 14152789,
+      "volume": 14152800,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "extreme",
@@ -13977,7 +13977,7 @@
       "distMa125": -5.02,
       "distMa200": -3.16,
       "rsi14": 52.4,
-      "volume": 3560033,
+      "volume": 3560000,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "correction",
@@ -14052,7 +14052,7 @@
       "distMa125": -13.35,
       "distMa200": -13.31,
       "rsi14": 48,
-      "volume": 513881,
+      "volume": 513900,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "extreme",
@@ -14127,7 +14127,7 @@
       "distMa125": -14.04,
       "distMa200": -13.15,
       "rsi14": 47.1,
-      "volume": 1457116,
+      "volume": 1457100,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "extreme",
@@ -14202,7 +14202,7 @@
       "distMa125": 2.75,
       "distMa200": 6,
       "rsi14": 54.5,
-      "volume": 197180,
+      "volume": 197200,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "pullback",
@@ -14277,7 +14277,7 @@
       "distMa125": -5.21,
       "distMa200": -4.37,
       "rsi14": 50.5,
-      "volume": 1095613,
+      "volume": 1095600,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "bear",
@@ -14352,7 +14352,7 @@
       "distMa125": -11.8,
       "distMa200": -11.53,
       "rsi14": 47.6,
-      "volume": 3907540,
+      "volume": 3907500,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "bear",
@@ -14427,7 +14427,7 @@
       "distMa125": -3.64,
       "distMa200": -0.83,
       "rsi14": 59.9,
-      "volume": 2515502,
+      "volume": 2515500,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "correction",
@@ -14502,7 +14502,7 @@
       "distMa125": 8.02,
       "distMa200": 11.46,
       "rsi14": 57.2,
-      "volume": 322792,
+      "volume": 322800,
       "volRatio20": 0.21,
       "panicMeta": {
         "level": "correction",
@@ -14577,7 +14577,7 @@
       "distMa125": 4.26,
       "distMa200": 7.81,
       "rsi14": 54.9,
-      "volume": 1117810,
+      "volume": 1117800,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "near-high",
@@ -14652,7 +14652,7 @@
       "distMa125": 2.84,
       "distMa200": 5.88,
       "rsi14": 49.7,
-      "volume": 383879,
+      "volume": 383900,
       "volRatio20": 0.2,
       "panicMeta": {
         "level": "pullback",
@@ -14727,7 +14727,7 @@
       "distMa125": -6.43,
       "distMa200": -4.87,
       "rsi14": 49.8,
-      "volume": 1745291,
+      "volume": 1745300,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "extreme",
@@ -14802,7 +14802,7 @@
       "distMa125": -3.41,
       "distMa200": -2.69,
       "rsi14": 53.9,
-      "volume": 1483828,
+      "volume": 1483800,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "extreme",
@@ -14877,7 +14877,7 @@
       "distMa125": 2.51,
       "distMa200": 10.21,
       "rsi14": 54.2,
-      "volume": 3416005,
+      "volume": 3416000,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "pullback",
@@ -14952,7 +14952,7 @@
       "distMa125": -5.28,
       "distMa200": -0.36,
       "rsi14": 45.7,
-      "volume": 1620330,
+      "volume": 1620300,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "correction",
@@ -15027,7 +15027,7 @@
       "distMa125": -33.2,
       "distMa200": -37.82,
       "rsi14": 46.4,
-      "volume": 5863513,
+      "volume": 5863500,
       "volRatio20": 0.58,
       "panicMeta": {
         "level": "extreme",
@@ -15102,7 +15102,7 @@
       "distMa125": -19.66,
       "distMa200": -14.95,
       "rsi14": 55.1,
-      "volume": 15538269,
+      "volume": 15538300,
       "volRatio20": 0.84,
       "panicMeta": {
         "level": "extreme",
@@ -15177,7 +15177,7 @@
       "distMa125": -17.21,
       "distMa200": -18.63,
       "rsi14": 49.5,
-      "volume": 23643562,
+      "volume": 23643600,
       "volRatio20": 0.45,
       "panicMeta": {
         "level": "extreme",
@@ -15252,7 +15252,7 @@
       "distMa125": 7.79,
       "distMa200": 16.56,
       "rsi14": 48.1,
-      "volume": 905769,
+      "volume": 905800,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "pullback",
@@ -15327,7 +15327,7 @@
       "distMa125": -10.21,
       "distMa200": -6.8,
       "rsi14": 45.8,
-      "volume": 2049338,
+      "volume": 2049300,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "bear",
@@ -15402,7 +15402,7 @@
       "distMa125": -2.55,
       "distMa200": 1.86,
       "rsi14": 42.7,
-      "volume": 1496921,
+      "volume": 1496900,
       "volRatio20": 0.19,
       "panicMeta": {
         "level": "correction",
@@ -15477,7 +15477,7 @@
       "distMa125": 8.13,
       "distMa200": 17.31,
       "rsi14": 56.8,
-      "volume": 1260134,
+      "volume": 1260100,
       "volRatio20": 0.22,
       "panicMeta": {
         "level": "near-high",
@@ -15552,7 +15552,7 @@
       "distMa125": -0.99,
       "distMa200": 5.62,
       "rsi14": 48,
-      "volume": 3656102,
+      "volume": 3656100,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "correction",
@@ -15627,7 +15627,7 @@
       "distMa125": 13.94,
       "distMa200": 25.74,
       "rsi14": 61.5,
-      "volume": 529703,
+      "volume": 529700,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "near-high",
@@ -15702,7 +15702,7 @@
       "distMa125": 3.37,
       "distMa200": 7.4,
       "rsi14": 57.7,
-      "volume": 2035302,
+      "volume": 2035300,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "correction",
@@ -15777,7 +15777,7 @@
       "distMa125": 8.49,
       "distMa200": 4.61,
       "rsi14": 58.9,
-      "volume": 735463,
+      "volume": 735500,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "extreme",
@@ -15852,7 +15852,7 @@
       "distMa125": 10.72,
       "distMa200": 17.56,
       "rsi14": 60.9,
-      "volume": 925203,
+      "volume": 925200,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "near-high",
@@ -15927,7 +15927,7 @@
       "distMa125": 12.21,
       "distMa200": 20.77,
       "rsi14": 55.7,
-      "volume": 855461,
+      "volume": 855500,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "near-high",
@@ -16002,7 +16002,7 @@
       "distMa125": -2.86,
       "distMa200": -1.36,
       "rsi14": 41.6,
-      "volume": 12224414,
+      "volume": 12224400,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "correction",
@@ -16077,7 +16077,7 @@
       "distMa125": -3.47,
       "distMa200": -4.53,
       "rsi14": 46.2,
-      "volume": 678669,
+      "volume": 678700,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "bear",
@@ -16152,7 +16152,7 @@
       "distMa125": 4.01,
       "distMa200": -5.33,
       "rsi14": 63.6,
-      "volume": 4609660,
+      "volume": 4609700,
       "volRatio20": 0.31,
       "panicMeta": {
         "level": "extreme",
@@ -16227,7 +16227,7 @@
       "distMa125": 1.19,
       "distMa200": 6.95,
       "rsi14": 48.1,
-      "volume": 448512,
+      "volume": 448500,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "pullback",
@@ -16302,7 +16302,7 @@
       "distMa125": 26.53,
       "distMa200": 34.79,
       "rsi14": 66.5,
-      "volume": 263908,
+      "volume": 263900,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "near-high",
@@ -16377,7 +16377,7 @@
       "distMa125": 8.21,
       "distMa200": 13.15,
       "rsi14": 48.5,
-      "volume": 1984103,
+      "volume": 1984100,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "pullback",
@@ -16452,7 +16452,7 @@
       "distMa125": -8.5,
       "distMa200": -6.17,
       "rsi14": 41.5,
-      "volume": 5240814,
+      "volume": 5240800,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "correction",
@@ -16527,7 +16527,7 @@
       "distMa125": 52.23,
       "distMa200": 105.08,
       "rsi14": 57.5,
-      "volume": 4088934,
+      "volume": 4088900,
       "volRatio20": 0.39,
       "panicMeta": {
         "level": "correction",
@@ -16604,7 +16604,7 @@
       "distMa125": 9.44,
       "distMa200": null,
       "rsi14": 62.2,
-      "volume": 44347471,
+      "volume": 44347500,
       "volRatio20": 0.4,
       "panicMeta": {
         "level": "extreme",
@@ -16679,7 +16679,7 @@
       "distMa125": 7.54,
       "distMa200": 10.82,
       "rsi14": 63.6,
-      "volume": 1635299,
+      "volume": 1635300,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "pullback",
@@ -16754,7 +16754,7 @@
       "distMa125": 5.37,
       "distMa200": 8.33,
       "rsi14": 65.1,
-      "volume": 1662988,
+      "volume": 1663000,
       "volRatio20": 0.43,
       "panicMeta": {
         "level": "pullback",
@@ -16829,7 +16829,7 @@
       "distMa125": -21.32,
       "distMa200": -24.86,
       "rsi14": 53.7,
-      "volume": 811520,
+      "volume": 811500,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "extreme",
@@ -16904,7 +16904,7 @@
       "distMa125": 5.47,
       "distMa200": 3.32,
       "rsi14": 59.1,
-      "volume": 783533,
+      "volume": 783500,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "pullback",
@@ -16979,7 +16979,7 @@
       "distMa125": -0.33,
       "distMa200": 4.08,
       "rsi14": 50.6,
-      "volume": 852762,
+      "volume": 852800,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "pullback",
@@ -17054,7 +17054,7 @@
       "distMa125": -14.25,
       "distMa200": -14.56,
       "rsi14": 49.6,
-      "volume": 596137,
+      "volume": 596100,
       "volRatio20": 0.22,
       "panicMeta": {
         "level": "extreme",
@@ -17129,7 +17129,7 @@
       "distMa125": 10.42,
       "distMa200": 11.05,
       "rsi14": 59.7,
-      "volume": 212394,
+      "volume": 212400,
       "volRatio20": 0.2,
       "panicMeta": {
         "level": "pullback",
@@ -17204,7 +17204,7 @@
       "distMa125": -16.58,
       "distMa200": -20.28,
       "rsi14": 48.7,
-      "volume": 2917220,
+      "volume": 2917200,
       "volRatio20": 0.37,
       "panicMeta": {
         "level": "extreme",
@@ -17279,7 +17279,7 @@
       "distMa125": -0.18,
       "distMa200": 3.77,
       "rsi14": 50.9,
-      "volume": 257854,
+      "volume": 257900,
       "volRatio20": 0.24,
       "panicMeta": {
         "level": "correction",
@@ -17354,7 +17354,7 @@
       "distMa125": 8.74,
       "distMa200": 10,
       "rsi14": 60.3,
-      "volume": 1414864,
+      "volume": 1414900,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "pullback",
@@ -17429,7 +17429,7 @@
       "distMa125": 0.37,
       "distMa200": 0.56,
       "rsi14": 54.7,
-      "volume": 306128,
+      "volume": 306100,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "pullback",
@@ -17504,7 +17504,7 @@
       "distMa125": 7.92,
       "distMa200": 3.47,
       "rsi14": 61.1,
-      "volume": 189211,
+      "volume": 189200,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "bear",
@@ -17579,7 +17579,7 @@
       "distMa125": 4.65,
       "distMa200": 6.92,
       "rsi14": 62.8,
-      "volume": 408269,
+      "volume": 408300,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "near-high",
@@ -17654,7 +17654,7 @@
       "distMa125": -10.52,
       "distMa200": -11.59,
       "rsi14": 44.8,
-      "volume": 418570,
+      "volume": 418600,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "bear",
@@ -17729,7 +17729,7 @@
       "distMa125": 5.23,
       "distMa200": 3.65,
       "rsi14": 59,
-      "volume": 362693,
+      "volume": 362700,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "correction",
@@ -17804,7 +17804,7 @@
       "distMa125": -13.57,
       "distMa200": -25.68,
       "rsi14": 49.7,
-      "volume": 7238516,
+      "volume": 7238500,
       "volRatio20": 0.44,
       "panicMeta": {
         "level": "extreme",
@@ -17879,7 +17879,7 @@
       "distMa125": -5.25,
       "distMa200": -2.26,
       "rsi14": 65.1,
-      "volume": 769756,
+      "volume": 769800,
       "volRatio20": 0.53,
       "panicMeta": {
         "level": "extreme",
@@ -17954,7 +17954,7 @@
       "distMa125": -0.53,
       "distMa200": 1.57,
       "rsi14": 52,
-      "volume": 4938963,
+      "volume": 4939000,
       "volRatio20": 0.35,
       "panicMeta": {
         "level": "correction",
@@ -18029,7 +18029,7 @@
       "distMa125": 2.42,
       "distMa200": 5.35,
       "rsi14": 53.4,
-      "volume": 2123329,
+      "volume": 2123300,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "correction",
@@ -18104,7 +18104,7 @@
       "distMa125": 4.56,
       "distMa200": 7.65,
       "rsi14": 54.5,
-      "volume": 2183058,
+      "volume": 2183100,
       "volRatio20": 0.32,
       "panicMeta": {
         "level": "correction",
@@ -18179,7 +18179,7 @@
       "distMa125": -6.33,
       "distMa200": -8.08,
       "rsi14": 51,
-      "volume": 3078762,
+      "volume": 3078800,
       "volRatio20": 0.3,
       "panicMeta": {
         "level": "bear",
@@ -18254,7 +18254,7 @@
       "distMa125": -7.75,
       "distMa200": -8.19,
       "rsi14": 47.7,
-      "volume": 2742658,
+      "volume": 2742700,
       "volRatio20": 0.33,
       "panicMeta": {
         "level": "bear",
@@ -18329,7 +18329,7 @@
       "distMa125": 1,
       "distMa200": 3.42,
       "rsi14": 52.7,
-      "volume": 867354,
+      "volume": 867400,
       "volRatio20": 0.23,
       "panicMeta": {
         "level": "correction",
@@ -18404,7 +18404,7 @@
       "distMa125": 0.35,
       "distMa200": -2.73,
       "rsi14": 53.2,
-      "volume": 2968643,
+      "volume": 2968600,
       "volRatio20": 0.29,
       "panicMeta": {
         "level": "correction",
@@ -18479,7 +18479,7 @@
       "distMa125": -11.32,
       "distMa200": -13.82,
       "rsi14": 55,
-      "volume": 819555,
+      "volume": 819600,
       "volRatio20": 0.26,
       "panicMeta": {
         "level": "extreme",
@@ -18554,7 +18554,7 @@
       "distMa125": 6.03,
       "distMa200": 3,
       "rsi14": 62.2,
-      "volume": 955474,
+      "volume": 955500,
       "volRatio20": 0.25,
       "panicMeta": {
         "level": "extreme",
@@ -18629,7 +18629,7 @@
       "distMa125": 4.19,
       "distMa200": 0.86,
       "rsi14": 64.7,
-      "volume": 1223321,
+      "volume": 1223300,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "correction",
@@ -18704,7 +18704,7 @@
       "distMa125": 3.06,
       "distMa200": 1.84,
       "rsi14": 57.1,
-      "volume": 1643840,
+      "volume": 1643800,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "pullback",
@@ -18779,7 +18779,7 @@
       "distMa125": 4.1,
       "distMa200": 3.21,
       "rsi14": 55.7,
-      "volume": 1570469,
+      "volume": 1570500,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "near-high",
@@ -18854,7 +18854,7 @@
       "distMa125": 1.78,
       "distMa200": 1.47,
       "rsi14": 50.4,
-      "volume": 598533,
+      "volume": 598500,
       "volRatio20": 0.28,
       "panicMeta": {
         "level": "pullback",
@@ -18929,7 +18929,7 @@
       "distMa125": -19.84,
       "distMa200": -19.34,
       "rsi14": 45.1,
-      "volume": 3513622,
+      "volume": 3513600,
       "volRatio20": 0.27,
       "panicMeta": {
         "level": "extreme",
@@ -19004,7 +19004,7 @@
       "distMa125": -2.39,
       "distMa200": -1.36,
       "rsi14": 51.4,
-      "volume": 2294308,
+      "volume": 2294300,
       "volRatio20": 0.36,
       "panicMeta": {
         "level": "correction",
@@ -19079,7 +19079,7 @@
       "distMa125": 14.68,
       "distMa200": 14.34,
       "rsi14": 73.6,
-      "volume": 613922,
+      "volume": 613900,
       "volRatio20": 0.22,
       "panicMeta": {
         "level": "near-high",
@@ -19126,7 +19126,7 @@
     "score": 54.3,
     "rating": "neutral",
     "ratingZh": "中性",
-    "timestamp": "2026-12-24T23:25:01+00:00",
+    "timestamp": "2026-12-24T23:59:55+00:00",
     "previousClose": 48.7,
     "previous1Week": 37.4,
     "previous1Month": 11,
@@ -19713,11 +19713,44 @@
     ],
     "items": [
       {
+        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-25T02:26:05.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "description": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+        "source": "CNBC 科技",
+        "publishedAt": "2026-12-25T01:00:01.000Z",
+        "date": "2026-12-25",
+        "category": "AI与前沿科技",
+        "tickers": [],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
         "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
         "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
         "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
         "source": "CNBC 要闻",
-        "publishedAt": "2026-12-24T23:09:22.000Z",
+        "publishedAt": "2026-12-25T00:22:25.000Z",
+        "date": "2026-12-25",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "Wall Street's 2027 U.S. Stock Outlook Deeply Divided, S&P 500 Targets Differ by 2000 Points - KuCoin",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVFyQ2JRZGN5cVRSaENMb1pLWkhSdjM5ZXhFRjNkdWpWaEpjWnpnVFlMMXJMX3A1Q2V1bGFuWVpwS1E3Y2ticnExckQ5NGtodENHTS1KVDBOWTRsQTBxLVkxMmY4LVUxSWktck1oZVB1UU5VNnk3OTloTjYxZVZDSG9mejFCS1lPdGdELUliN2tFQml1aGhRUTJQLUdoN2RqaWVzcFR2QmMxVFUxc3V0R0hUTmx3RFNVVFFsTlUxY2s?oc=5",
+        "description": "Wall Street's 2027 U.S. Stock Outlook Deeply Divided, S&P 500 Targets Differ by 2000 Points &nbsp;&nbsp; KuCoin",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-24T23:44:14.000Z",
         "date": "2026-12-24",
         "category": "金融与债市",
         "tickers": [],
@@ -20113,19 +20146,6 @@
         "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
       },
       {
-        "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-        "description": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution &nbsp;&nbsp; Reuters",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T00:33:24.000Z",
-        "date": "2026-12-24",
-        "category": "宏观与美联储",
-        "tickers": [
-          "NVDA"
-        ],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
         "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
         "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
         "description": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
@@ -20207,28 +20227,6 @@
           "NVDA"
         ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "S&P 500 unofficially closes up 58.02 points or 0.79% at 7,376.09 - scanx.trade",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHQ3dkU4ZGFWd3I2RGk5ZDBJTVBHOXN1Q3lFNE9GOXdKUnAzbHJOckF2eHZkZmZHdkpFM3lQeUhiSHVpck9yYTNyU3p2MzVvdkZ4TkRBbEpCTTVFN0x1aUFtSGVHc1EwODI2VUlGMVpoOExSeXk2eGtrRVlLdE13MWN1TmRCdW0xanBhMzJfTVJ6bmVydm1DaTF0d29xbjNrelUtRVcybkg1Z3J0SE1hRQ?oc=5",
-        "description": "S&P 500 unofficially closes up 58.02 points or 0.79% at 7,376.09 &nbsp;&nbsp; scanx.trade",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-23T21:17:06.000Z",
-        "date": "2026-12-23",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-        "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-23T21:02:02.000Z",
-        "date": "2026-12-23",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       }
     ]
   }
