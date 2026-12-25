@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2026-12-25T03:20:01.844Z",
-  "durationMs": 96292,
+  "generatedAt": "2026-12-25T19:16:10.810Z",
+  "durationMs": 115802,
   "sources": {
     "quotes": {
       "ok": true,
@@ -58,8 +58,8 @@
       "distMa125": -1.51,
       "distMa200": 0.54,
       "rsi14": 57.1,
-      "volume": 1107468000,
-      "volRatio20": 0.21,
+      "volume": 2065920000,
+      "volRatio20": 0.39,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -129,8 +129,8 @@
       "distMa125": -2.12,
       "distMa200": -0.52,
       "rsi14": 57.7,
-      "volume": 6177668000,
-      "volRatio20": 0.67,
+      "volume": 6351610000,
+      "volRatio20": 0.69,
       "panicMeta": {
         "level": "pullback",
         "label": "温和回撤",
@@ -200,7 +200,7 @@
       "distMa125": -2.61,
       "distMa200": -0.67,
       "rsi14": 54,
-      "volume": 233653745,
+      "volume": 233650000,
       "volRatio20": 0.38,
       "panicMeta": {
         "level": "pullback",
@@ -271,8 +271,8 @@
       "distMa125": -5.44,
       "distMa200": -4.24,
       "rsi14": 49.9,
-      "volume": 0,
-      "volRatio20": 0,
+      "volume": 2065920000,
+      "volRatio20": 0.39,
       "panicMeta": {
         "level": "correction",
         "label": "明显回调区",
@@ -320,19 +320,19 @@
       "unit": "vix",
       "_group": "index",
       "ok": true,
-      "tradingDaysCount": 255,
+      "tradingDaysCount": 254,
       "currency": "USD",
       "exchange": "CXI",
       "marketTime": "2026-12-24T18:15:00.000Z",
       "price": 14.82,
       "prevClose": 15.68,
-      "change1d": -5.48,
+      "change1d": 0,
       "change5d": -27.28,
       "change20d": -44.7,
       "high52w": 40.03,
-      "low52w": 13.38,
+      "low52w": 13.52,
       "drawdown52w": -62.98,
-      "rangePos52w": 5.4,
+      "rangePos52w": 4.9,
       "ma20": 20.76,
       "ma50": 21.36,
       "ma125": 18.14,
@@ -483,7 +483,7 @@
       "distMa50": 2.29,
       "distMa125": 4.23,
       "distMa200": 5.18,
-      "rsi14": 62.9,
+      "rsi14": 62.8,
       "volume": 0,
       "volRatio20": null,
       "panicMeta": {
@@ -555,8 +555,8 @@
       "distMa125": -11.23,
       "distMa200": -14.81,
       "rsi14": 42.9,
-      "volume": 61849,
-      "volRatio20": 0.46,
+      "volume": 89293,
+      "volRatio20": 0.66,
       "panicMeta": {
         "level": "extreme",
         "label": "深跌恐慌区",
@@ -19713,6 +19713,153 @@
     ],
     "items": [
       {
+        "title": "S&P 500 Laggards: What Went Wrong For FICO, Coinbase, Intuit And Lululemon? - TalkMarkets - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SSDlyVzJnVW81RlYwWWs4TlFiRFJiTmEyWlJtV0k3WWVsYU1nak9XQXhmX1p4NWRJcEJJ?oc=5",
+        "description": "S&P 500 Laggards: What Went Wrong For FICO, Coinbase, Intuit And Lululemon? - TalkMarkets &nbsp;&nbsp; Howl.link",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T18:58:00.000Z",
+        "date": "2026-12-25",
+        "category": "金融与债市",
+        "tickers": [
+          "FICO"
+        ],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFQzdHFJOXV0TXlId2d2ZmcwLTB1dHFmYnNSTnN4QjZxa3ZCOHFsR3dDM3l4WnFEZFZFSmxTUnhNV2xzZjJJWXVvZlhraER6cmV6ODQwZUV5R09HVUVHVTRrRXRkT2lxa0dIM0hGZjQxQUZCQ2VTLWc5cFZUMERiR0ttZDVhVDdkNFh3empGcWhoRERqZ0pvNEMzdkNiaEVMRFFRVlpVVVZMTDZN?oc=5",
+        "description": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows &nbsp;&nbsp; 24/7 Wall St.",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T18:32:00.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+        "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+        "description": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-25T16:38:12.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-25T12:00:01.000Z",
+        "date": "2026-12-25",
+        "category": "AI与前沿科技",
+        "tickers": [],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "S&P 500 Futures Rise 0.66% to 7,490.25 as China Truce Lifts Wall Street: What to Expect When Markets Reopen After Christmas - BBN Times",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdjR0Y1Q4R0M0MjdHT1U5MVMxcjQzSDN4Mm1GVVFqZ1RySllObmRlX2RGN1pvV3MzZlQzQ1lIRUREUGNIQzF3QkhaZVdqTnI5eHJVTTVBTDNyRW9aRzUzODl1Vnp3VlNrQmZSSGJVcjRldkNLWFlkanduOVV4LS1NMFNfMGx2cW9pWlVGUWw3TXZONDZyS2UyMlFLQk14OTRHMU5jbTcxNUlKa2cwZmQ1enhKSU1jYnRjWXVaUzRhS1dfaXFJNEtrbXdjby0xNXZXaHMzc05OeEt4OGZ0V0VLSHVFMnFJY3NYeHY3VQ?oc=5",
+        "description": "S&P 500 Futures Rise 0.66% to 7,490.25 as China Truce Lifts Wall Street: What to Expect When Markets Reopen After Christmas &nbsp;&nbsp; BBN Times",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T10:21:56.000Z",
+        "date": "2026-12-25",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver? - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFpSb0pjSk5mZnI1YUdDazlNM2NkLW1JZkRjUGp0MFpSVE1xX3c2NXZVVVRZbHJmTnVsWW9SSVF6bnpEbFF3YmtJdHZpTjU1YXVaSkx3dXJQZ2JQbGota1I3eE42ckpmOFRPb2xheE5lTVk2UUJ0OWtyZ05uWlVKNVNyTC0xcmkyU2dfdWxtcXRuR2xvZllLdWxEeG16QmQxa1FKczRaWndZZ2ZlSUYtRG8xNFEydUhTUjBsZElIZk51ckVWdGNNeElFaHg4WGg4OHQ5QTJmYng?oc=5",
+        "description": "SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver? &nbsp;&nbsp; TradingView",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T09:01:56.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
+        "description": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns &nbsp;&nbsp; BeInCrypto",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T05:56:39.000Z",
+        "date": "2026-12-25",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+        "link": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+        "description": "The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-25T05:49:54.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+        "link": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+        "description": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
+        "source": "CNBC 要闻",
+        "publishedAt": "2026-12-25T05:23:17.000Z",
+        "date": "2026-12-25",
+        "category": "AI与前沿科技",
+        "tickers": [],
+        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "Citi S&P 500 için 2027 tahmini 8.300 seviyesi - Borsatek",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50eTN0UWlYRVRyVDdIUjVXU1llemZYdGdpUFBTeURqdzZzRU1TclVXQzNOT1F6cF81bXBCZmxhRlhyMlFYb3RzSTBoT0hoVjZfWGdPeVotNDZ2aHFjdFc2aV9KRURXNVA3aXc?oc=5",
+        "description": "Citi S&P 500 için 2027 tahmini 8.300 seviyesi &nbsp;&nbsp; Borsatek",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T04:54:55.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "Wall St rises on Nvidia despite inflation jitters - KLSE Screener",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDRHWjJLczdhNWJremtIZFZaZHJhUXQ4WDhuUVhjZzllcEdLTjN4OHZCbWdTaDlrWDJwN2w5VUNleW5jbFRvWjNuc1lab19tQ3MtZWNiRmMxcHE5TDdHQUVaaEx6RHM2WGJMVllRcUJGMjRSTlM5OW9ubXNDS0NfeEtTTzVVUl8wYXBQc2RjS0pFVzBwdnM5YWFmVzEtZDVy?oc=5",
+        "description": "Wall St rises on Nvidia despite inflation jitters &nbsp;&nbsp; KLSE Screener",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T04:36:19.000Z",
+        "date": "2026-12-25",
+        "category": "宏观与美联储",
+        "tickers": [
+          "NVDA"
+        ],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
+      },
+      {
+        "title": "Wall Street's 2027 US Stock Outlook Is Its Second Most Divided Since the Financial Crisis: S&P 500 Targets Span 2,000 Points, and Rate Paths Diverge Too - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ELXo5SlBKZnJybVV0cmR5Vk5JRXN1N2xKYUhvRFZvUmp0dFdWalBaN282QmpsQkxvREJINXl3TnMtVG94TTNDRFdJR0haeVNPYUxTQmVfQWhsQWIzbTBUWEtlNi01WDBJUHNLdTFrcHV5WUFoemc?oc=5",
+        "description": "Wall Street's 2027 US Stock Outlook Is Its Second Most Divided Since the Financial Crisis: S&P 500 Targets Span 2,000 Points, and Rate Paths Diverge Too &nbsp;&nbsp; BigGo Finance",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T04:25:00.000Z",
+        "date": "2026-12-25",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "Berkshire gained 3.3% in 2022 as the S&P 500 fe... - Pluang",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1NYZUx2ZzBqTlprSFBpOWFOM2JyRW51NmdEc1g0Q0hwMlZOTm1fSWNLaEJFNjZ2M21uQm5mVi1fNHRsZkpmd0g2SFpobkJtYkxHcWtXaFBTeWRrLVlUNll1N0xfVVhiNVJNaEdkNGZNQmF6UDNFUllqdEV1VDRDOXNPUjlYNVk?oc=5",
+        "description": "Berkshire gained 3.3% in 2022 as the S&P 500 fe... &nbsp;&nbsp; Pluang",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-25T03:54:15.000Z",
+        "date": "2026-12-25",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
         "title": "Copper faces a $332 billion mining investment gap even as prices slide",
         "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
         "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
@@ -19834,6 +19981,17 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
+        "title": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 - The Dark Side Of The Boom",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0NwaHI4ZzU4ZlZrd1VGUWdHZFA0YlZwUm9vSlBxRHd0aDVDNW9CeHM2bFlsMExVdUFwZmhVNTlCSWFPTWVKcEFrZTNyQ3VoTzNEMEp6VUU4REYxZTRuT2MteTlNMHJCdnZfWXN0cktfOUgxb2dMcUVxTEF4azFiVmRRcU9aT3c?oc=5",
+        "description": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 &nbsp;&nbsp; The Dark Side Of The Boom",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-24T16:59:33.000Z",
+        "date": "2026-12-24",
+        "category": "宏观与美联储",
+        "tickers": [],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
+      },
+      {
         "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - Forex.com",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
         "description": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. &nbsp;&nbsp; Forex.com",
@@ -19885,14 +20043,28 @@
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       },
       {
-        "title": "S&P 500's Rare Three-Day Surge: 10 Charts Show Hope, and Reasons for Caution - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2cG1Wb2hzWHBzNDd2Um8yNDZ1X3haNjdWNEdrZDZIbkl4ckNwSVdlRVgxV3YzOXJMTEFsSVB2eFk2eDNZQ0F6czl5TXZIUzF2N3FTcENYVmttb0FHN2QwamJCRWpXSlEwNTJfNi1hdi04cEpNcnc?oc=5",
-        "description": "S&P 500's Rare Three-Day Surge: 10 Charts Show Hope, and Reasons for Caution &nbsp;&nbsp; BigGo Finance",
+        "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests - AOL.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ0szNDg2QVg2UklZWGJfblFzQ3dON2lyWnFvQkZXdXBacDhwU3FvS0g5NVcwa2pZNHEwZHcxM1ZhclZFRHRrZ2JBNXFkS2JtM2xQaDJuTkxHU29idERBZU5pTC1oODRIUzFWYllCUnhLaFN0bmwtdWJoVVd1blFYMVRB?oc=5",
+        "description": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests &nbsp;&nbsp; AOL.co.uk",
         "source": "Google News 美股",
-        "publishedAt": "2026-12-24T15:54:45.000Z",
+        "publishedAt": "2026-12-24T16:09:02.000Z",
         "date": "2026-12-24",
         "category": "市场综合",
         "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "S&P 500 Could Fall To 6,800 In 2027, Warns Piper Sandler’s Craig Johnson — Why NVDA, CSCO Matter - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZnM5VWhiLTdqUDhWb1ZLN2xWSmp1Zm1vck1pMy0yQXRGNjNmZ2tjMGtVc0gtYnRBVk9ISU1QamIxT0FNbGxvbHJIYWhtRzVJcmNENVFiMHdXU0l4NjFGUUpFaWdyQjl2Rnppdkp5V0l2VThXSzVtODJVMF9rdXFlVVE5MEhLa1lHTzB1SjVScWgydnRCVGx2eFdScVNpLTh6Z19TZGlQczRyQnJSM09IQTM1ZlVoVWwxMVlBay1lOVNhNHNLblpGWA?oc=5",
+        "description": "S&P 500 Could Fall To 6,800 In 2027, Warns Piper Sandler’s Craig Johnson — Why NVDA, CSCO Matter &nbsp;&nbsp; Stocktwits",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-24T16:08:36.000Z",
+        "date": "2026-12-24",
+        "category": "市场综合",
+        "tickers": [
+          "CSCO",
+          "NVDA"
+        ],
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
@@ -19929,6 +20101,28 @@
         "category": "消费与地缘",
         "tickers": [],
         "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
+      },
+      {
+        "title": "US Market today, December 24: Wall Street opens higher on Christmas Eve as Dow, S&P 500 and Nasdaq extend gains - Business Upturn",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNlZjNUFxVlloY0Rma0pFOVVpWUZ3NExJTmN3dHNmcXZreS1jc195ZVpaYk45N2laajk2c0hUUjRrcGdORDJLWUdwUWJnR1FLbG1SVlpBOXd5aFRZeHFOVzc0WnE3NHJaWUh5aGE3eHEtc2RTMTcxSmpnWG4wUnVvVmJobnVyVTNZdDU2MUFqcDR0SFpWbjVCaUtqWUM2c0YzMzFLVXF0MElVLV9YdU9vQy1XZl85cUNoLWxwNWQ5UzZqSGxXa0FobVdGSjVMNnZnVWZ0QUFNRFRkSkx2cmdGcXNHa0ZFc01BZ0dxTjBR?oc=5",
+        "description": "US Market today, December 24: Wall Street opens higher on Christmas Eve as Dow, S&P 500 and Nasdaq extend gains &nbsp;&nbsp; Business Upturn",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-24T14:46:00.000Z",
+        "date": "2026-12-24",
+        "category": "金融与债市",
+        "tickers": [],
+        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+      },
+      {
+        "title": "ProShares UltraPro S&P 500: What Investors Should Watch as UPRO Draws Market Attention - kalkine.ca",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWkJpOG5SQzU1TWJiOXhkTjF3NE4yNnFUWl9qa0pEUWpQc1U1Z2hjc2MxNlkxUWxYUDNOVjRzenNoc2kwWTRkM2MyVTI5eVplVFFVUjR2clVxaFJEeXZvQXZidHlDMF93aDd1bmdfMm9ZTEZXSjRkU25USVI4T0lCTlhldDM1NGxvZ3Y4aFZJcm5Odm4xY3R0NHFxYnpSUEM3eksxZmlFX0VYc2gwajRzQ1dtakUxSlJTaUgtMjNTeWVKZ2QzUGtfVC1R?oc=5",
+        "description": "ProShares UltraPro S&P 500: What Investors Should Watch as UPRO Draws Market Attention &nbsp;&nbsp; kalkine.ca",
+        "source": "Google News 美股",
+        "publishedAt": "2026-12-24T14:34:00.000Z",
+        "date": "2026-12-24",
+        "category": "市场综合",
+        "tickers": [],
+        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
         "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
@@ -19988,19 +20182,6 @@
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       },
       {
-        "title": "S&P 500 laggards: What Went Wrong for FICO, Coinbase, Intuit and Lululemon? - Invezz",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeTRTdDRXMFNtV2lManVIb3lFaXlERm5JTkRtSGtwR0JBTFFPaEtzTTFIckxyeG44TV8yLS05Q3BFVG5NN3ZMYXJfQkpQOGUwOWVYNWVUdUhxN0VzTFlNMWlvZm1oRWxabkVaTWdwSWJQOUhFMVoxVThkTnVTcmczWW8xN3g3dWlWUUwzYXdaWUJRX19JeDQ1N0NDbEQyX3RDTGRlejdjdFdjQQ?oc=5",
-        "description": "S&P 500 laggards: What Went Wrong for FICO, Coinbase, Intuit and Lululemon? &nbsp;&nbsp; Invezz",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T13:06:44.000Z",
-        "date": "2026-12-24",
-        "category": "金融与债市",
-        "tickers": [
-          "FICO"
-        ],
-        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
-      },
-      {
         "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Climb on U.S.-China Trade Truce - CoinCodex",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODFxUFBqYURKcVhjVzJYOU5rd2RxenEtdjlNVXVOem9QbkxuSlNTLTA3dmZTRHRsRDVTUDQyY3pRQ2ZnNHhVcWw0N3NoY0IyZi1vU21wdldRaDRTWGd0TkVxVVduRklOa0NzazRmNmlqN2hZQVlYamdnQUJ2ZDk1b2h3Mmk3S3Y0VVBJVEkxLVBualRZaHdiaF9HZlB1UDQ2TnNWeHlRbHYyTDNaMkxUMg?oc=5",
         "description": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Climb on U.S.-China Trade Truce &nbsp;&nbsp; CoinCodex",
@@ -20042,190 +20223,6 @@
         "date": "2026-12-24",
         "category": "AI与前沿科技",
         "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "The S&P 500 Just Had Its Worst December Start Since 2018. History Says Here's What Tends to Happen in January. - AOL.com",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hYmF1RUc4a3gzMEtJYTZQZzdoUEFUR3c5SFpxQjIxM2hiRThjdG9yVjY5aHVGRUxoSGxWbjlhNmNnQUtLcFM0bGZBQkR1Vm1tR05ZSjB2eTliS1JNblNqQ05WZUkxOUJZa0lHSkFYbXFqdw?oc=5",
-        "description": "The S&P 500 Just Had Its Worst December Start Since 2018. History Says Here's What Tends to Happen in January. &nbsp;&nbsp; AOL.com",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T10:20:02.000Z",
-        "date": "2026-12-24",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Market Movers blog: US markets begin fresh rally despite rise in inflation - Investment Week",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-        "description": "Market Movers blog: US markets begin fresh rally despite rise in inflation &nbsp;&nbsp; Investment Week",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T08:23:08.000Z",
-        "date": "2026-12-24",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
-        "title": "Nasdaq Reclaims 25,000, Dow Tops 50,000, S&P 500 Nears 7,400: Christmas Rally Is So Back - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNlVlc2pLOEEwUEhneU11a18yek1mQTZFN1RWOVlZOENkamtGemtmY2xJeXcxazl3UzBQYXlQOHh6QXdHUzFLSEJURDZmWnNtWEFULVVsbFZLNXhmSlhWRnNRTTkzUGM3SldTNllTSlpyNWlueXhqanR1cWllQzI1cGh6X3MzTkY3ZFRSY1hVaElRYUpiU1lOZ041UUo0OHZjb3BPZVdqZVJacDQzZmFaZ0RKc21lNUlIR0p5d3ppc21HbE81elRKZmVZWDBBTGtZdXNyTmtzWjhMRlRYMXU4bA?oc=5",
-        "description": "Nasdaq Reclaims 25,000, Dow Tops 50,000, S&P 500 Nears 7,400: Christmas Rally Is So Back &nbsp;&nbsp; TradingView",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T07:44:00.000Z",
-        "date": "2026-12-24",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-        "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-        "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-        "source": "CNBC 科技",
-        "publishedAt": "2026-12-24T06:41:17.000Z",
-        "date": "2026-12-24",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-        "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-        "description": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-24T06:07:43.000Z",
-        "date": "2026-12-24",
-        "category": "消费与地缘",
-        "tickers": [],
-        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
-      },
-      {
-        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-        "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-        "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-24T06:00:02.000Z",
-        "date": "2026-12-24",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX2lZaWRPY0pvdWZGRGR6VHNHc0psNE5BZ1YwRXhvcjExVzRPMGlEbjV6QjZfejUtQmVLQzV3WjJzYnpXbVBrYlBsNVZ1QzVjUkpWQzc0ZmFaczhYSnZBOFhTUmVEd29QN2VSUXpwQW1aZHpSTkY4RUdib2FTTFZCakZrMFFERWNqMXFWVXF1Wkx0S3RhV3NHYURZQkRrdUZURjB3bXlaTEVkZEMzWUtiY2hSWnNXYmpIQVJhZmdJa2I1QTNRai1DS3BLN0ZyZnpHbkstVDVmaFd6OFZyampLeDltLXlRa1ZRbENtMW5kWG4tWVY5VGo3cnVtX0l3WlByQ3JMbk04OUpiYV9EdWJyUzA3SlZkdFZDVy1laXZ3?oc=5",
-        "description": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus &nbsp;&nbsp; TradingView",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T03:01:00.000Z",
-        "date": "2026-12-24",
-        "category": "消费与地缘",
-        "tickers": [
-          "DIS"
-        ],
-        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
-      },
-      {
-        "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
-        "description": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues &nbsp;&nbsp; Livemint",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T01:12:05.000Z",
-        "date": "2026-12-24",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "S&P 500 Futures Rise 0.18% to 7,455.25 as US-China Trade Truce Is Extended: What to Expect Before the Christmas Eve Close - BBN Times",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWDZhYk9YRHhfXzMxMlg0MjFBQXZXVk42WHJtbFdwOUtxMlNnQ0hTZFYteVN3VWZzeU5HN0N5el9xX1VWUDJPQnVNUkNneEpZTnpZMlh3T3ZGT0k3N2VfWXMtVXlJMkZSX0I4X0dsWTRRV0lPWHhodmZ5QVdTbWJUajlEMnFJNUMzTlg5eWJpSll4anZ6MXBBbnNxVnBJWmd3d1VHSDNGZ1BPTlNWb2JiSENSbFpzVnhmX2RVeXAxc3BPRkdMb2x5cE8yUWpIZkJRVFZuUWtfVzNUcVVGQUZoRmU4T2ZXNDVtM2ZhU2M2ZXQ?oc=5",
-        "description": "S&P 500 Futures Rise 0.18% to 7,455.25 as US-China Trade Truce Is Extended: What to Expect Before the Christmas Eve Close &nbsp;&nbsp; BBN Times",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-24T00:42:32.000Z",
-        "date": "2026-12-24",
-        "category": "消费与地缘",
-        "tickers": [],
-        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
-      },
-      {
-        "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-        "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-        "description": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-24T00:27:47.000Z",
-        "date": "2026-12-24",
-        "category": "市场综合",
-        "tickers": [],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-        "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-        "description": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-        "source": "CNBC 科技",
-        "publishedAt": "2026-12-23T23:58:09.000Z",
-        "date": "2026-12-23",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-        "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-        "description": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-23T22:19:53.000Z",
-        "date": "2026-12-23",
-        "category": "市场综合",
-        "tickers": [
-          "SNAP"
-        ],
-        "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
-      },
-      {
-        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-        "description": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-23T22:12:49.000Z",
-        "date": "2026-12-23",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-        "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-        "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-23T21:55:01.000Z",
-        "date": "2026-12-23",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "SPCX"
-        ],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "S&P 500 Closes 0.82% Higher at 7,378.44 on Chip Rebound - AD HOC NEWS",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjVMWHd2cXVZSjF0TFVmc0prY05BTTJpalRENnNIcEx4dzVYSy1TdFR6Sm9vNWxRVGQ5akg5Sml1Y3gtZnp2b1pRdDVHNUhkNjVNbkw0STRVeGtkTGtnc2toUy1vTG1RLW1teXcxQldDWnpjb0VUMElyWTVYTTZTSWJfUWFkeS10T0hoemtFMS03VmxieVVXRmFuOUdMeHYwVVAxbUdfSW4ySXFKU2I1MnlycWdpQXBYMGpTZV90MVpsZDlFb2dz?oc=5",
-        "description": "S&P 500 Closes 0.82% Higher at 7,378.44 on Chip Rebound &nbsp;&nbsp; AD HOC NEWS",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-23T21:44:51.000Z",
-        "date": "2026-12-23",
-        "category": "AI与前沿科技",
-        "tickers": [],
-        "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
-      },
-      {
-        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-        "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-        "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-        "source": "CNBC 要闻",
-        "publishedAt": "2026-12-23T21:37:12.000Z",
-        "date": "2026-12-23",
-        "category": "AI与前沿科技",
-        "tickers": [
-          "NVDA"
-        ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       }
     ]
