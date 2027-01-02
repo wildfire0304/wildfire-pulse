@@ -1,8 +1,8 @@
 {
   "brand": "Wildfire Pulse",
   "brandZh": "野火看盘",
-  "generatedAt": "2027-01-02T01:53:17.219Z",
-  "durationMs": 100029,
+  "generatedAt": "2027-01-02T03:38:45.148Z",
+  "durationMs": 99669,
   "sources": {
     "quotes": {
       "ok": true,
@@ -19796,17 +19796,6 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "S&P 500 Futures Slip 0.14% to 7,469 as 10-Year Treasury Yield Hits 5.10%: What to Expect Before the Fed Minutes - BBN Times",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1Uzd2xpRlN3bmc5U2ZaQnFGdFFIOFJydTlaMU0tUlNqLV81OGJTVlEwUG11dDFDWTFMWEhTUnJGM0ZaS2laN0VHNTg5NEJ4UUc4UGZRMmZoT0oyRVFxakxKSW9qVFJnaEFBU3RUc0tXTDdNS1hGT1NzUGRYVXJwV0NWY1B5dnFzelhtdDhuRzhINDk0djFFNk5aOUo2S2hGQjBKeVNkVy1qQmphbjhwZmcyOVlRMzNkcl9iU0JveGFpZncySkp4SWhTX3hhU3ZXZlFFcUxmdHdiQnM?oc=5",
-        "description": "S&P 500 Futures Slip 0.14% to 7,469 as 10-Year Treasury Yield Hits 5.10%: What to Expect Before the Fed Minutes &nbsp;&nbsp; BBN Times",
-        "source": "Google News 美股",
-        "publishedAt": "2027-01-01T20:37:03.000Z",
-        "date": "2027-01-01",
-        "category": "宏观与美联储",
-        "tickers": [],
-        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
         "title": "The author expects the Dow, S&P 500 and Nasdaq-... - Pluang",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXJJN3VvRU9Da3pSR2VlZThDb0ZudE1fVjFJYWdwUmVGbHpXaEwya2M3YW4zSktCQm92Zk5sb3RqWFJGQlBVd3NkdTk0SnctT3RYUENfOWVJb25zNUpQVjhTRDVmME5kaHVFaWJSQ1FjWmJ2RXF2WkZ0QUM4Y3dndFlOeWo1UVQ1aElmaw?oc=5",
         "description": "The author expects the Dow, S&P 500 and Nasdaq-... &nbsp;&nbsp; Pluang",
@@ -19816,6 +19805,17 @@
         "category": "市场综合",
         "tickers": [],
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
+      },
+      {
+        "title": "How Are Dow, S&P 500, Nasdaq Futures Reacting To Oil Prices Nearing $100 A Barrel? - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQThBY0dMcGIwcDBDSUhmbm5tMDhOWHlyUHdCX095N3ZMa192MlA3c0Rpb3F4M3R3Y19XYlJrLVdUb0Eya1dPWkdkNFRXa0w1RGJtR2JsZXpjSmoxZm5DM0VVNHhZellJempVT3dRVTZkSEc5OTEtOUd4YmthQ2M1UlBuUHdIMVRzZTRLVmM1STVIWXItZk9CN3YtZmJTT3ZXQXFPRzQtcjFVc2laMTBFWkFKY1IyRWNMX0d2YUFuVm1YYmQybkxYclYwSml2NkpmRlplSkFrT1I0MzVYclI1YVJiWGZjaU0zcUZuc0lqeHgwQ0Y4Tng5N2VJTnozRjQtaDBn?oc=5",
+        "description": "How Are Dow, S&P 500, Nasdaq Futures Reacting To Oil Prices Nearing $100 A Barrel? &nbsp;&nbsp; Stocktwits",
+        "source": "Google News 美股",
+        "publishedAt": "2027-01-01T17:29:35.000Z",
+        "date": "2027-01-01",
+        "category": "消费与地缘",
+        "tickers": [],
+        "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
       },
       {
         "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
@@ -19842,6 +19842,22 @@
           "ANT"
         ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
+      },
+      {
+        "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZnI2SmZoOWlEVVdJNzRHOTUwSFpVcEctNFFMNjZleDllTndEZEdEWEZoSkUzQV9YUzI4RGNiVzlHTy1EQnRRUjYwcU54ejN1MTloZFBadmFSd3RoNnBSZjQtRnpLai1qcnVocE1XUTBpVVB6d0pyTXIzclk2Q1pfZ09YOGFaUXJWQ0NvcEdET0JTd0NaNXF6dlVhQjdVUUpMYzV3X3RsYmc2V05tQVVrVTc2MjFpYUFickgxQkppUDZudUZ5ZThFUDFpMjlRZEp0RWxmaENqMjVGVVdYaG40ZE5LVF81ZkZDZWg3MHZuN3JDVU9HTkF3YWpmWjBLOXdMcUczX3BnR0JYUHlhckg4LUZzOHdjS01Nc1picU1HYWlHbHo3dWxQWTFCTkRGcFFIclotbQ?oc=5",
+        "description": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus &nbsp;&nbsp; Stocktwits",
+        "source": "Google News 美股",
+        "publishedAt": "2027-01-01T17:03:24.000Z",
+        "date": "2027-01-01",
+        "category": "宏观与美联储",
+        "tickers": [
+          "ANT",
+          "NVDA",
+          "INTC",
+          "UBER"
+        ],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       },
       {
         "title": "Nasdaq, S&P 500 Futures Rebound After Fed Rate Hike: NVDA, NBIS, SNAP, SPCX, BE, GNRC Stocks In Focus - Stocktwits",
@@ -19896,15 +19912,20 @@
         "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       },
       {
-        "title": "Bitcoin Opens 2027 Below $50,000 After Plunging 43.6% for the Year - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zYnkxWXZwVG1LckQ4cDlQSzlPaUg4dFFzU3pyaUVsendIc0xxV1BBczJMSWwwazVMcm1pWWlNeVlFYmJhMUVSa0QzeXR5ZTgtcEllcUUwNVBHUW5kYnhjZWdTdG1vZ2lsTF8wdVZIUFZpRHRKNEE?oc=5",
-        "description": "Bitcoin Opens 2027 Below $50,000 After Plunging 43.6% for the Year &nbsp;&nbsp; BigGo Finance",
+        "title": "S&P 500, Nasdaq Jump On Chipmaker Strength As Investors Eye October Fed Decision — ORCL, HOOD, JBLU, RIVN, SMCI In Focus - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2VGUzNPTzJabUpIeGxJVDZvU2ExSGhpNmt0M1pxbndwZWlWclViXzUwSU5JTjZZdTNERWNqSC1uNmdlUXYtcFBSSXF3VXZuLW1ZU28yU19od1ZwdUNHUlBqQms2QVpSSmhtREhueHY3TmxBYmJWaldnR18wMU5SaXBDa3VuODZYaWs4WEN6YWo3clRXb184b01vbFBQdGVtRlRuQlBMYVZNVERJM0tWOXVCQTRoM0tHenlEVmpmX0JVeE00d0x1b2xFN1BvSDFYY3lsSFMteUZ4VkREeE5fQw?oc=5",
+        "description": "S&P 500, Nasdaq Jump On Chipmaker Strength As Investors Eye October Fed Decision — ORCL, HOOD, JBLU, RIVN, SMCI In Focus &nbsp;&nbsp; Stocktwits",
         "source": "Google News 美股",
-        "publishedAt": "2027-01-01T13:25:00.000Z",
+        "publishedAt": "2027-01-01T13:09:24.000Z",
         "date": "2027-01-01",
-        "category": "金融与债市",
-        "tickers": [],
-        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+        "category": "宏观与美联储",
+        "tickers": [
+          "ORCL",
+          "SMCI",
+          "RIVN",
+          "HOOD"
+        ],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       },
       {
         "title": "S&P 500, Nasdaq Futures Dip As Weaker-Than-Expected Alphabet Earnings Reignite AI Spending Worries — GOOGL, MSFT, ORCL, NVDA, MRVL In Focus - Stocktwits",
@@ -19923,15 +19944,16 @@
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       },
       {
-        "title": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Key Tech Results, Fed Rate Decision: SKHY, HOOD, BA, ENPH In Focus - Stocktwits",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObFp1Y3UzVnRsZHplcmdJZGRQUzByY0JoZ29CVHJEdDdxMkp2YVpvaWNPTnNPZnBGd1ZlY2JBN2VKc3NrN3Z3MmJBTGxCUWxTWC1Zcnd5UHJJaXhtT3ZUSHFLVVlxNHkzVW5qZGRaSFA0aUVhQUJTSTVvamg0VExhMWdySzZTMlA4TjNTY3VfUmwybXdCYUVOeV83TTAwSmZicjQxSWVyVWlrZmF6YWQyUFoxTGpGRFNqSVRaa2NiTHBRNlI2LXdoMUdhM3pEWDA2MEZIN0xGUWJ1WkNDQ0tZbHpTRGdfRGFPV3NyVU1MQmZ2RUoyRDI0QW5LS3lIQzlr?oc=5",
-        "description": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Key Tech Results, Fed Rate Decision: SKHY, HOOD, BA, ENPH In Focus &nbsp;&nbsp; Stocktwits",
+        "title": "Why Are Nasdaq, S&P 500 Futures Edging Higher Premarket Ahead Of CPI? SPCX, SMCI, CRWV, NBIS, MU Stocks In Focus - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN09oalhBTWtoYlJ3QjNGb0x4WjdyR294MDgxQ083R240VmtGUHFLQml3c0pSb3JybUwwN0d1NFNKc0pTRFo0WFB1UGZad2RrU0p6NjRIbXA3SEllNEY3UUJ3R2p6QV9KS3Q2YnVoeDBzNWE5cVFyNDNNM0pTN2Q1c3NQWjA3YmRZNWYtSll3YWR1dkNnbFlNOG1KdUJ6YV9ZTjRGblhJLUhQZVBiTVJ3RmxkTnpHSEdMQVNWdWg1VnEtWGdRMXpGbkRMdUFGQQ?oc=5",
+        "description": "Why Are Nasdaq, S&P 500 Futures Edging Higher Premarket Ahead Of CPI? SPCX, SMCI, CRWV, NBIS, MU Stocks In Focus &nbsp;&nbsp; Stocktwits",
         "source": "Google News 美股",
-        "publishedAt": "2027-01-01T11:34:01.000Z",
+        "publishedAt": "2027-01-01T11:42:34.000Z",
         "date": "2027-01-01",
         "category": "宏观与美联储",
         "tickers": [
-          "HOOD"
+          "SMCI",
+          "SPCX"
         ],
         "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       },
@@ -19947,17 +19969,17 @@
         "plainCue": "关联美国消费韧性、大宗商品价格或地缘供给冲击。"
       },
       {
-        "title": "Dow, S&P 500, Nasdaq Futures Climb As Tech Stocks Get A Boost From Anthropic IPO Listing: SOFI, BB, PYPL, CLS In Focus - Stocktwits",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONUtWNEZySmZNeFc3b1dHSHljbWxwRFRQaVZhenZOaDgwMHV1TzJNSzBHQkRHQW9qSzN1Ym1UcE5pVkxpakRCcXZjUEhqVWk3NHNvLUVxVHJPS0pLUnczYTlUYVh3ei10dXVra3FLeXhuU01oak4zNGg0YkZ2eE85NG10Y3c2akZpZmM5LW44ZFhaUzNjRTJQbVlMd1JLNlFIeW5qcmdhbndaSGR3dFZOVmtWZGt5SUtEZllkVURpVFZnbTJVb0ZiR2JpUDZxZkM2MkpMNThhRVJnT25rbXdjampqdGFVN0E0SmUxenpxenl5bVBRZEJIZEt3TVNnOXBZYUE?oc=5",
-        "description": "Dow, S&P 500, Nasdaq Futures Climb As Tech Stocks Get A Boost From Anthropic IPO Listing: SOFI, BB, PYPL, CLS In Focus &nbsp;&nbsp; Stocktwits",
+        "title": "S&P 500, Nasdaq End Lower But Dow Rebounds As Traders Rotate Out Of AI — NVDA, SPCX, PANW In Focus - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVngweGxWRl9IMU9mMjBQZ1ZWNVY1bHVaME51c0V1ZkpWTFl2WW9vbGJqYWdaeVdRLW5ORms1aUJOUkJhQ1VJbEZjcGhmWGdlTFhDN0RkSWJFbWZrMnBXUmtWclF6bUtVcUZQd3MtMkN1VnEwYVFIc3JoYUJETktiRDlqNW5wbXBLMC12c2Y4QU5nTEN2SWhvcTNnZ2s1dFdQa0hGM2VTNXdwcWhtMnBuSzctSVlqRDZyUVhzYXlCN1V5X0pFRzR0TnpGRTIzeEZhLTRNX2VNamNSRFg2a09qNDRydnhnSVNaZmVaTi15THJac0U?oc=5",
+        "description": "S&P 500, Nasdaq End Lower But Dow Rebounds As Traders Rotate Out Of AI — NVDA, SPCX, PANW In Focus &nbsp;&nbsp; Stocktwits",
         "source": "Google News 美股",
-        "publishedAt": "2027-01-01T10:44:14.000Z",
+        "publishedAt": "2027-01-01T10:15:51.000Z",
         "date": "2027-01-01",
         "category": "AI与前沿科技",
         "tickers": [
-          "PYPL",
-          "SOFI",
-          "ANT"
+          "PANW",
+          "NVDA",
+          "SPCX"
         ],
         "plainCue": "AI 算力、大模型或商业航天核心变量，重点看资本开支（CapEx）与商业化落地进度。"
       },
@@ -20123,15 +20145,17 @@
         "plainCue": "只看公开事实本身，结合大盘恐慌水位判断市场是情绪宣泄还是逻辑反转。"
       },
       {
-        "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5",
-        "description": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day &nbsp;&nbsp; Nasdaq",
+        "title": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Key Tech Results, Fed Rate Decision: SKHY, HOOD, BA, ENPH In Focus - Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObFp1Y3UzVnRsZHplcmdJZGRQUzByY0JoZ29CVHJEdDdxMkp2YVpvaWNPTnNPZnBGd1ZlY2JBN2VKc3NrN3Z3MmJBTGxCUWxTWC1Zcnd5UHJJaXhtT3ZUSHFLVVlxNHkzVW5qZGRaSFA0aUVhQUJTSTVvamg0VExhMWdySzZTMlA4TjNTY3VfUmwybXdCYUVOeV83TTAwSmZicjQxSWVyVWlrZmF6YWQyUFoxTGpGRFNqSVRaa2NiTHBRNlI2LXdoMUdhM3pEWDA2MEZIN0xGUWJ1WkNDQ0tZbHpTRGdfRGFPV3NyVU1MQmZ2RUoyRDI0QW5LS3lIQzlr?oc=5",
+        "description": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Key Tech Results, Fed Rate Decision: SKHY, HOOD, BA, ENPH In Focus &nbsp;&nbsp; Stocktwits",
         "source": "Google News 美股",
-        "publishedAt": "2026-12-31T21:49:00.000Z",
+        "publishedAt": "2026-12-31T21:51:45.000Z",
         "date": "2026-12-31",
-        "category": "金融与债市",
-        "tickers": [],
-        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
+        "category": "宏观与美联储",
+        "tickers": [
+          "HOOD"
+        ],
+        "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
       },
       {
         "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
@@ -20233,17 +20257,6 @@
         "category": "宏观与美联储",
         "tickers": [],
         "plainCue": "涉及利率、通胀或关税预期，直接影响 10 年期美债收益率与成长股估值分母。"
-      },
-      {
-        "title": "Wall Street Forecasts S&P 500 Gains in 2027 - Peradaban.id",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YMVRrZUJYVzI5dEJQSWpEZGppelVhSUxtQUN2aGZfLVI0RlhOYThIbmZOSDVSTEdhaGdTSFN2akFHQlBPV1l0WTlSRUdZYjYwR2JwNHpDMGoxRWdnWVRHTTR0Wmc?oc=5",
-        "description": "Wall Street Forecasts S&P 500 Gains in 2027 &nbsp;&nbsp; Peradaban.id",
-        "source": "Google News 美股",
-        "publishedAt": "2026-12-31T18:53:00.000Z",
-        "date": "2026-12-31",
-        "category": "金融与债市",
-        "tickers": [],
-        "plainCue": "反映华尔街流动性、信用利差与机构风险偏好变化。"
       }
     ]
   }
